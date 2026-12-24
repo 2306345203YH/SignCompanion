@@ -1,0 +1,10 @@
+Siyuan Jing (2026). CSL-Robust, version 1. Figshare.
+https://doi.org/10.6084/m9.figshare.34992793.v1
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Selected recordings from CSL-Robust-T (01–10) were sampled, cropped and
+converted to landmark features for classifier training. The model includes
+derived templates and coefficients. The greeting classifier uses 01–08
+only, including composite sequences. Original recordings are not included.
+The author does not sponsor or endorse this application.

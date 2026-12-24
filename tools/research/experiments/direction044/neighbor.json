@@ -1,0 +1,368 @@
+{
+  "before": "b1b87ec009f3786e34da569cbefda428a47996599db9fcc368d2180fa4156869",
+  "after": "a2df4aaf0522ddc7126acbda9fa263d63720b464203dda5da10f92a7c7997a01",
+  "folds": [
+    "c4f93951dfd5e6d951568ec5e708e4ee67a723f0acc1ac0445dee9332bf3dfc2",
+    "d290c9b28b8552c30ce689badd0dde8a26f76d4ed353273d30d1cc0f421ba3aa",
+    "994e0875342d0ce68b7f9de0292778847c019231a8dc4b17424e8945ea1d3203",
+    "03e56c4fece247e650c485db114a7fa0cf2cf4a3877bd092a3f520b9ece7fdbb",
+    "91a6333d21b9174242f1c68d1241d02cacc1f64029067644daeb119477ecf818",
+    "912e906a54accb4508397d75eeaad0b03e507e9bb7aca3c2ef7444fcb7917374",
+    "0333c8b3f49b2a70902211b032378e0f9e1ff632266c951e0788ea21bfab5f74",
+    "8de8ecc5418fe23f625dd1f88c490e165cf0c9e7ca0a0ee311abf3a4ed7a6121"
+  ],
+  "results": "3060be4e61f9e579ec23c00e49ef282db39b14fffd5d0b7c0ab08ac45bd63c27",
+  "source": "b7b1b555b9eafa7b860096b0a77abddc6f0094462b12bac47eafe7a4903e7692",
+  "counts": {
+    "still": {
+      "n": 645,
+      "greeting": 93,
+      "before": 10,
+      "after": 15,
+      "local_before": 0,
+      "local_after": 0
+    },
+    "adjacent": {
+      "n": 616,
+      "greeting": 40,
+      "before": 0,
+      "after": 0,
+      "local_before": 35,
+      "local_after": 58
+    },
+    "fast": {
+      "n": 357,
+      "greeting": 49,
+      "before": 3,
+      "after": 5,
+      "local_before": 0,
+      "local_after": 0
+    },
+    "hard": {
+      "n": 2048,
+      "greeting": 78,
+      "before": 0,
+      "after": 0,
+      "local_before": 0,
+      "local_after": 0
+    },
+    "order": {
+      "n": 192,
+      "greeting": 10,
+      "before": 0,
+      "after": 0,
+      "local_before": 0,
+      "local_after": 0
+    },
+    "robust": {
+      "n": 3088,
+      "greeting": 18,
+      "before": 0,
+      "after": 0,
+      "local_before": 0,
+      "local_after": 0
+    }
+  },
+  "changes": [
+    [
+      5,
+      "hello",
+      "1925+2092/cut10",
+      "still",
+      "",
+      "你好",
+      0,
+      0
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut10",
+      "pre0x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut10",
+      "pre4x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut10",
+      "fast",
+      "",
+      "你好",
+      0,
+      0
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut10",
+      "pre0x2",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut10",
+      "pre4x2",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut10",
+      "post0x2",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut10",
+      "post4x2",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "still",
+      "",
+      "你好",
+      0,
+      0
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "pre0x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "pre4x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "post0x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "post4x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "fast",
+      "",
+      "你好",
+      0,
+      0
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "pre0x2",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "pre4x2",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "post0x2",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut01",
+      "post4x2",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut11",
+      "still",
+      "",
+      "你好",
+      0,
+      0
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut11",
+      "pre0x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut11",
+      "pre4x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      5,
+      "hello",
+      "1925+2092/cut11",
+      "post0x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      8,
+      "hello",
+      "1925+2092/cut12",
+      "still",
+      "",
+      "你好",
+      0,
+      0
+    ],
+    [
+      8,
+      "hello",
+      "1925+2092/cut12",
+      "pre0x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      8,
+      "hello",
+      "1925+2092/cut12",
+      "pre4x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      8,
+      "hello",
+      "1925+2092/cut12",
+      "post4x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      8,
+      "hello",
+      "1925+2092/cut22",
+      "still",
+      "",
+      "你好",
+      0,
+      0
+    ],
+    [
+      8,
+      "hello",
+      "1925+2092/cut22",
+      "pre0x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      8,
+      "hello",
+      "1925+2092/cut22",
+      "pre4x1",
+      "",
+      "",
+      0,
+      1
+    ],
+    [
+      8,
+      "hello",
+      "1925+2092/cut22",
+      "post4x1",
+      "",
+      "",
+      0,
+      1
+    ]
+  ]
+}

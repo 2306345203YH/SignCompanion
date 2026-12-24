@@ -1,0 +1,5987 @@
+{
+  "schema_version": "0.3.0",
+  "source": "Siyuan Jing, NationalCSL-DP v3, https://doi.org/10.6084/m9.figshare.27261843.v3",
+  "sign_language": "国家通用手语",
+  "records": [
+    {
+      "id": "cn-001",
+      "term": "你好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1925",
+        "2092"
+      ],
+      "glosses": [
+        "你",
+        "好"
+      ],
+      "note": "先指向对方，再竖起拇指",
+      "gloss": "你 · 好",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1925-2092.mp4",
+      "signer": "05",
+      "recognition_id": "9001"
+    },
+    {
+      "id": "cn-002",
+      "term": "您好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1925",
+        "2092"
+      ],
+      "glosses": [
+        "你",
+        "好"
+      ],
+      "note": "先指向对方，再竖起拇指",
+      "gloss": "你 · 好",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1925-2092.mp4",
+      "signer": "05",
+      "recognition_id": "9001"
+    },
+    {
+      "id": "cn-003",
+      "term": "早上好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1224",
+        "2092"
+      ],
+      "glosses": [
+        "早上1-1",
+        "好"
+      ],
+      "note": "五指撮合，向上划弧张开，再竖拇指",
+      "gloss": "早上 · 好",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1224-2092.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-004",
+      "term": "下午好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3645",
+        "2092"
+      ],
+      "glosses": [
+        "下午1-1",
+        "好"
+      ],
+      "note": "食指向下，五指张开再竖拇指",
+      "gloss": "下午 · 好",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3645-2092.mp4",
+      "signer": "07",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-005",
+      "term": "晚上好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1406",
+        "2092"
+      ],
+      "glosses": [
+        "晚上",
+        "好"
+      ],
+      "note": "四指向拇指合拢，再竖拇指",
+      "gloss": "晚上 · 好",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1406-2092.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-006",
+      "term": "晚安",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1406",
+        "0264"
+      ],
+      "glosses": [
+        "晚上",
+        "安"
+      ],
+      "note": "四指合向拇指，再平掌下按",
+      "gloss": "晚上 · 安",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1406-0264.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-007",
+      "term": "谢谢",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "1325"
+      ],
+      "glosses": [
+        "感谢"
+      ],
+      "note": "拇指向前弯动两次",
+      "gloss": "感谢",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1325.mp4",
+      "signer": "05",
+      "recognition_id": "1325"
+    },
+    {
+      "id": "cn-008",
+      "term": "不客气",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "5089",
+        "0927"
+      ],
+      "glosses": [
+        "客气",
+        "不"
+      ],
+      "note": "回应感谢，分词示范",
+      "gloss": "客气 · 不",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5089-0927.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-009",
+      "term": "对不起",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "1902"
+      ],
+      "glosses": [
+        "抱歉"
+      ],
+      "note": "并指到额侧，再伸小指向胸前点几下",
+      "gloss": "抱歉",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1902.mp4",
+      "signer": "07",
+      "recognition_id": "1902"
+    },
+    {
+      "id": "cn-010",
+      "term": "没关系",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "2009"
+      ],
+      "glosses": [
+        "没关系2-2"
+      ],
+      "note": "双手套环再拉开两次，表示不要紧",
+      "gloss": "没关系",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2009.mp4",
+      "signer": "01",
+      "recognition_id": "2009"
+    },
+    {
+      "id": "cn-011",
+      "term": "请",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "3903"
+      ],
+      "glosses": [
+        "请"
+      ],
+      "note": "双掌朝上，同时移向一侧",
+      "gloss": "请",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3903.mp4",
+      "signer": "01",
+      "recognition_id": "3903"
+    },
+    {
+      "id": "cn-012",
+      "term": "请问",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "5800"
+      ],
+      "glosses": [
+        "请",
+        "问"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "请 · 问",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3903-5800.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-013",
+      "term": "再见",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "4046"
+      ],
+      "glosses": [
+        "再见"
+      ],
+      "note": "举手，手掌向外左右挥动",
+      "gloss": "再见",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4046.mp4",
+      "signer": "01",
+      "recognition_id": "4046"
+    },
+    {
+      "id": "cn-014",
+      "term": "回头见",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "4046"
+      ],
+      "glosses": [
+        "再见"
+      ],
+      "note": "再见，用于告别",
+      "gloss": "再见",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4046.mp4",
+      "signer": "01",
+      "recognition_id": "4046"
+    },
+    {
+      "id": "cn-015",
+      "term": "欢迎",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "5816"
+      ],
+      "glosses": [
+        "欢迎1-2"
+      ],
+      "note": "欢迎来宾",
+      "gloss": "欢迎",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5816.mp4",
+      "signer": "01",
+      "recognition_id": "5816"
+    },
+    {
+      "id": "cn-016",
+      "term": "恭喜",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "5128"
+      ],
+      "glosses": [
+        "庆祝"
+      ],
+      "note": "庆贺时双手作揖",
+      "gloss": "庆祝",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5128.mp4",
+      "signer": "01",
+      "recognition_id": "5128"
+    },
+    {
+      "id": "cn-017",
+      "term": "祝福",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "1062"
+      ],
+      "glosses": [
+        "祝愿"
+      ],
+      "note": "作揖后，拇指和食指弯曲靠近下巴",
+      "gloss": "祝愿",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1062.mp4",
+      "signer": "01",
+      "recognition_id": "1062"
+    },
+    {
+      "id": "cn-018",
+      "term": "辛苦了",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "0911"
+      ],
+      "glosses": [
+        "辛苦"
+      ],
+      "note": "慰劳对方，拳靠左臂，再到嘴边捻指",
+      "gloss": "辛苦",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0911.mp4",
+      "signer": "01",
+      "recognition_id": "0911"
+    },
+    {
+      "id": "cn-019",
+      "term": "麻烦你",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "2133"
+      ],
+      "glosses": [
+        "麻烦"
+      ],
+      "note": "在嘴前弯指点动，用于请求帮忙",
+      "gloss": "麻烦",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2133.mp4",
+      "signer": "01",
+      "recognition_id": "2133"
+    },
+    {
+      "id": "cn-020",
+      "term": "帮助",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "5094"
+      ],
+      "glosses": [
+        "帮助"
+      ],
+      "note": "双掌朝外，斜向前按两下",
+      "gloss": "帮助",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5094.mp4",
+      "signer": "05",
+      "recognition_id": "5094"
+    },
+    {
+      "id": "cn-021",
+      "term": "请坐",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "2732"
+      ],
+      "glosses": [
+        "请",
+        "坐"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "请 · 坐",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3903-2732.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-022",
+      "term": "请进",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "1307"
+      ],
+      "glosses": [
+        "请",
+        "进"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "请 · 进",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3903-1307.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-023",
+      "term": "请慢走",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "0369",
+        "1887"
+      ],
+      "glosses": [
+        "请",
+        "慢",
+        "走"
+      ],
+      "note": "分词示范",
+      "gloss": "请 · 慢 · 走",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3903-0369-1887.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-024",
+      "term": "打扰了",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "4923"
+      ],
+      "glosses": [
+        "打扰"
+      ],
+      "note": "打扰 · 用于礼貌地引起注意",
+      "gloss": "打扰",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4923.mp4",
+      "signer": "01",
+      "recognition_id": "4923"
+    },
+    {
+      "id": "cn-025",
+      "term": "加油",
+      "category": "问候礼貌",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少鼓劲的示范",
+      "gloss": "",
+      "video_status": "missing",
+      "review_status": "pending_signer_review",
+      "license_status": "",
+      "video_file": "",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-026",
+      "term": "生日快乐",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3441",
+        "5716"
+      ],
+      "glosses": [
+        "生日1-1",
+        "高兴"
+      ],
+      "note": "打完「生日」，双手掌心向上提两次",
+      "gloss": "生日 · 高兴",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3441-5716.mp4",
+      "signer": "07",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-027",
+      "term": "我",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "1928"
+      ],
+      "glosses": [
+        "我"
+      ],
+      "note": "食指指向自己的胸口",
+      "gloss": "我",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1928.mp4",
+      "signer": "07",
+      "recognition_id": "1928"
+    },
+    {
+      "id": "cn-028",
+      "term": "你",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "1925"
+      ],
+      "glosses": [
+        "你"
+      ],
+      "note": "手背向上，食指指向对方",
+      "gloss": "你",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1925.mp4",
+      "signer": "05",
+      "recognition_id": "1925"
+    },
+    {
+      "id": "cn-029",
+      "term": "他",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "6450"
+      ],
+      "glosses": [
+        "他"
+      ],
+      "note": "伸食指指向侧方第三人，性别依语境",
+      "gloss": "他",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6450.mp4",
+      "signer": "05",
+      "recognition_id": "6450"
+    },
+    {
+      "id": "cn-030",
+      "term": "她",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "6450"
+      ],
+      "glosses": [
+        "他"
+      ],
+      "note": "同「他」，伸食指指向侧方第三人",
+      "gloss": "他",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6450.mp4",
+      "signer": "05",
+      "recognition_id": "6450"
+    },
+    {
+      "id": "cn-031",
+      "term": "我们",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "0488"
+      ],
+      "glosses": [
+        "我们"
+      ],
+      "note": "先指自己，再掌心朝下横着划半圈",
+      "gloss": "我们",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0488.mp4",
+      "signer": "01",
+      "recognition_id": "0488"
+    },
+    {
+      "id": "cn-032",
+      "term": "你们",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "6571"
+      ],
+      "glosses": [
+        "你们"
+      ],
+      "note": "食指先指向对方，再并指横划半圈",
+      "gloss": "你们",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6571.mp4",
+      "signer": "01",
+      "recognition_id": "6571"
+    },
+    {
+      "id": "cn-033",
+      "term": "他们",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "2441"
+      ],
+      "glosses": [
+        "他们"
+      ],
+      "note": "食指指向侧方，再并指掌心朝下，水平转半圈",
+      "gloss": "他们",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2441.mp4",
+      "signer": "05",
+      "recognition_id": "2441"
+    },
+    {
+      "id": "cn-034",
+      "term": "自己",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "0225"
+      ],
+      "glosses": [
+        "自己"
+      ],
+      "note": "食指立在左胸旁，片中碰胸次数不清",
+      "gloss": "自己",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0225.mp4",
+      "signer": "01",
+      "recognition_id": "0225"
+    },
+    {
+      "id": "cn-035",
+      "term": "家人",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "4441"
+      ],
+      "glosses": [
+        "家属"
+      ],
+      "note": "家属，指家庭成员",
+      "gloss": "家属",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4441.mp4",
+      "signer": "01",
+      "recognition_id": "4441"
+    },
+    {
+      "id": "cn-036",
+      "term": "爸爸",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "0396"
+      ],
+      "glosses": [
+        "父亲"
+      ],
+      "note": "父亲，拇指贴近嘴唇",
+      "gloss": "父亲",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0396.mp4",
+      "signer": "01",
+      "recognition_id": "0396"
+    },
+    {
+      "id": "cn-037",
+      "term": "妈妈",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "2832"
+      ],
+      "glosses": [
+        "母亲"
+      ],
+      "note": "母亲，食指竖起贴近嘴唇",
+      "gloss": "母亲",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2832.mp4",
+      "signer": "01",
+      "recognition_id": "2832"
+    },
+    {
+      "id": "cn-038",
+      "term": "爷爷",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "6264"
+      ],
+      "glosses": [
+        "爷爷"
+      ],
+      "note": "爷爷",
+      "gloss": "爷爷",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6264.mp4",
+      "signer": "01",
+      "recognition_id": "6264"
+    },
+    {
+      "id": "cn-039",
+      "term": "奶奶",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "3113"
+      ],
+      "glosses": [
+        "奶奶"
+      ],
+      "note": "奶奶",
+      "gloss": "奶奶",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3113.mp4",
+      "signer": "01",
+      "recognition_id": "3113"
+    },
+    {
+      "id": "cn-040",
+      "term": "哥哥",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "4002"
+      ],
+      "glosses": [
+        "哥哥"
+      ],
+      "note": "哥哥",
+      "gloss": "哥哥",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4002.mp4",
+      "signer": "01",
+      "recognition_id": "4002"
+    },
+    {
+      "id": "cn-041",
+      "term": "姐姐",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "3149"
+      ],
+      "glosses": [
+        "姐姐"
+      ],
+      "note": "姐姐",
+      "gloss": "姐姐",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3149.mp4",
+      "signer": "01",
+      "recognition_id": "3149"
+    },
+    {
+      "id": "cn-042",
+      "term": "弟弟",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "4979"
+      ],
+      "glosses": [
+        "弟弟"
+      ],
+      "note": "弟弟",
+      "gloss": "弟弟",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4979.mp4",
+      "signer": "01",
+      "recognition_id": "4979"
+    },
+    {
+      "id": "cn-043",
+      "term": "妹妹",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "2598"
+      ],
+      "glosses": [
+        "妹妹"
+      ],
+      "note": "妹妹",
+      "gloss": "妹妹",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2598.mp4",
+      "signer": "01",
+      "recognition_id": "2598"
+    },
+    {
+      "id": "cn-044",
+      "term": "儿子",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "2748"
+      ],
+      "glosses": [
+        "儿子1-1"
+      ],
+      "note": "亲属称谓",
+      "gloss": "儿子",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2748.mp4",
+      "signer": "01",
+      "recognition_id": "2748"
+    },
+    {
+      "id": "cn-045",
+      "term": "女儿",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "3784"
+      ],
+      "glosses": [
+        "女儿1-1"
+      ],
+      "note": "亲属称谓",
+      "gloss": "女儿",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3784.mp4",
+      "signer": "01",
+      "recognition_id": "3784"
+    },
+    {
+      "id": "cn-046",
+      "term": "丈夫",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "4861"
+      ],
+      "glosses": [
+        "爱人"
+      ],
+      "note": "爱人，所指配偶依语境而定",
+      "gloss": "爱人",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4861.mp4",
+      "signer": "01",
+      "recognition_id": "4861"
+    },
+    {
+      "id": "cn-047",
+      "term": "妻子",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "4861"
+      ],
+      "glosses": [
+        "爱人"
+      ],
+      "note": "爱人，所指配偶依语境而定",
+      "gloss": "爱人",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4861.mp4",
+      "signer": "01",
+      "recognition_id": "4861"
+    },
+    {
+      "id": "cn-048",
+      "term": "朋友",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "5008"
+      ],
+      "glosses": [
+        "朋友"
+      ],
+      "note": "朋友",
+      "gloss": "朋友",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5008.mp4",
+      "signer": "01",
+      "recognition_id": "5008"
+    },
+    {
+      "id": "cn-049",
+      "term": "同学",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "1104"
+      ],
+      "glosses": [
+        "同学1-1"
+      ],
+      "note": "学校同学",
+      "gloss": "同学",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1104.mp4",
+      "signer": "01",
+      "recognition_id": "1104"
+    },
+    {
+      "id": "cn-050",
+      "term": "老师",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "1597"
+      ],
+      "glosses": [
+        "老师"
+      ],
+      "note": "老师",
+      "gloss": "老师",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1597.mp4",
+      "signer": "01",
+      "recognition_id": "1597"
+    },
+    {
+      "id": "cn-051",
+      "term": "学生",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "0526"
+      ],
+      "glosses": [
+        "学生"
+      ],
+      "note": "左手竖起拇指，右手用小指外侧碰左手指背两次",
+      "gloss": "学生",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0526.mp4",
+      "signer": "02",
+      "recognition_id": "0526"
+    },
+    {
+      "id": "cn-052",
+      "term": "家",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "5726"
+      ],
+      "glosses": [
+        "家"
+      ],
+      "note": "家",
+      "gloss": "家",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5726.mp4",
+      "signer": "01",
+      "recognition_id": "5726"
+    },
+    {
+      "id": "cn-053",
+      "term": "房间",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "5726"
+      ],
+      "glosses": [
+        "家"
+      ],
+      "note": "双手搭成屋顶，房的含义",
+      "gloss": "家",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5726.mp4",
+      "signer": "01",
+      "recognition_id": "5726"
+    },
+    {
+      "id": "cn-054",
+      "term": "客厅",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "5648"
+      ],
+      "glosses": [
+        "客户"
+      ],
+      "note": "双掌向上前后交替，再搭屋顶，与客户同形",
+      "gloss": "客户",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5648.mp4",
+      "signer": "05",
+      "recognition_id": "5648"
+    },
+    {
+      "id": "cn-055",
+      "term": "卧室",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "0886"
+      ],
+      "glosses": [
+        "卧室"
+      ],
+      "note": "卧室",
+      "gloss": "卧室",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0886.mp4",
+      "signer": "01",
+      "recognition_id": "0886"
+    },
+    {
+      "id": "cn-056",
+      "term": "厨房",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "3278"
+      ],
+      "glosses": [
+        "厨房"
+      ],
+      "note": "厨房",
+      "gloss": "厨房",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3278.mp4",
+      "signer": "01",
+      "recognition_id": "3278"
+    },
+    {
+      "id": "cn-057",
+      "term": "卫生间",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "6149"
+      ],
+      "glosses": [
+        "厕所"
+      ],
+      "note": "拇指和食指弯曲，另三指直立，掌心朝前，左右轻晃",
+      "gloss": "厕所",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6149.mp4",
+      "signer": "01",
+      "recognition_id": "6149"
+    },
+    {
+      "id": "cn-058",
+      "term": "门",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "2066"
+      ],
+      "glosses": [
+        "门"
+      ],
+      "note": "门",
+      "gloss": "门",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2066.mp4",
+      "signer": "01",
+      "recognition_id": "2066"
+    },
+    {
+      "id": "cn-059",
+      "term": "窗",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "4668"
+      ],
+      "glosses": [
+        "窗"
+      ],
+      "note": "窗",
+      "gloss": "窗",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4668.mp4",
+      "signer": "01",
+      "recognition_id": "4668"
+    },
+    {
+      "id": "cn-060",
+      "term": "桌子",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "2346"
+      ],
+      "glosses": [
+        "桌子"
+      ],
+      "note": "桌子",
+      "gloss": "桌子",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2346.mp4",
+      "signer": "01",
+      "recognition_id": "2346"
+    },
+    {
+      "id": "cn-061",
+      "term": "椅子",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "5753"
+      ],
+      "glosses": [
+        "椅子"
+      ],
+      "note": "椅子",
+      "gloss": "椅子",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5753.mp4",
+      "signer": "01",
+      "recognition_id": "5753"
+    },
+    {
+      "id": "cn-062",
+      "term": "床",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "1719"
+      ],
+      "glosses": [
+        "床"
+      ],
+      "note": "床",
+      "gloss": "床",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1719.mp4",
+      "signer": "08",
+      "recognition_id": "1719"
+    },
+    {
+      "id": "cn-063",
+      "term": "衣服",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "2835"
+      ],
+      "glosses": [
+        "衣服"
+      ],
+      "note": "衣服",
+      "gloss": "衣服",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2835.mp4",
+      "signer": "01",
+      "recognition_id": "2835"
+    },
+    {
+      "id": "cn-064",
+      "term": "鞋子",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "1836"
+      ],
+      "glosses": [
+        "鞋"
+      ],
+      "note": "鞋",
+      "gloss": "鞋",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1836.mp4",
+      "signer": "01",
+      "recognition_id": "1836"
+    },
+    {
+      "id": "cn-065",
+      "term": "帽子",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "1769"
+      ],
+      "glosses": [
+        "帽子"
+      ],
+      "note": "帽子",
+      "gloss": "帽子",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1769.mp4",
+      "signer": "01",
+      "recognition_id": "1769"
+    },
+    {
+      "id": "cn-066",
+      "term": "手机",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "4187"
+      ],
+      "glosses": [
+        "手机"
+      ],
+      "note": "手在耳旁做接听动作，也可指打手机",
+      "gloss": "手机",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4187.mp4",
+      "signer": "01",
+      "recognition_id": "4187"
+    },
+    {
+      "id": "cn-067",
+      "term": "电脑",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "1376"
+      ],
+      "glosses": [
+        "计算机"
+      ],
+      "note": "计算机",
+      "gloss": "计算机",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1376.mp4",
+      "signer": "01",
+      "recognition_id": "1376"
+    },
+    {
+      "id": "cn-068",
+      "term": "电视",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "6682"
+      ],
+      "glosses": [
+        "电视机"
+      ],
+      "note": "电视机",
+      "gloss": "电视机",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6682.mp4",
+      "signer": "01",
+      "recognition_id": "6682"
+    },
+    {
+      "id": "cn-069",
+      "term": "钥匙",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "6513"
+      ],
+      "glosses": [
+        "钥匙"
+      ],
+      "note": "钥匙",
+      "gloss": "钥匙",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6513.mp4",
+      "signer": "01",
+      "recognition_id": "6513"
+    },
+    {
+      "id": "cn-070",
+      "term": "书",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "2065"
+      ],
+      "glosses": [
+        "书"
+      ],
+      "note": "书",
+      "gloss": "书",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2065.mp4",
+      "signer": "01",
+      "recognition_id": "2065"
+    },
+    {
+      "id": "cn-071",
+      "term": "笔",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "5373"
+      ],
+      "glosses": [
+        "笔"
+      ],
+      "note": "笔",
+      "gloss": "笔",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5373.mp4",
+      "signer": "05",
+      "recognition_id": "5373"
+    },
+    {
+      "id": "cn-072",
+      "term": "纸",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "3374"
+      ],
+      "glosses": [
+        "纸"
+      ],
+      "note": "纸",
+      "gloss": "纸",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3374.mp4",
+      "signer": "01",
+      "recognition_id": "3374"
+    },
+    {
+      "id": "cn-073",
+      "term": "水",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "1879"
+      ],
+      "glosses": [
+        "水1-1"
+      ],
+      "note": "食指尖贴下唇，表示少量水",
+      "gloss": "水",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1879.mp4",
+      "signer": "01",
+      "recognition_id": "1879"
+    },
+    {
+      "id": "cn-074",
+      "term": "电",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "5130"
+      ],
+      "glosses": [
+        "闪电"
+      ],
+      "note": "闪电，词典同形义项含电",
+      "gloss": "闪电",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5130.mp4",
+      "signer": "01",
+      "recognition_id": "5130"
+    },
+    {
+      "id": "cn-075",
+      "term": "灯",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "3299"
+      ],
+      "glosses": [
+        "电灯"
+      ],
+      "note": "五指朝下，先撮合再张开",
+      "gloss": "电灯",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3299.mp4",
+      "signer": "01",
+      "recognition_id": "3299"
+    },
+    {
+      "id": "cn-076",
+      "term": "洗澡",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "6418"
+      ],
+      "glosses": [
+        "洗澡"
+      ],
+      "note": "五指张开，双手在胸前交替上下擦动",
+      "gloss": "洗澡",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6418.mp4",
+      "signer": "01",
+      "recognition_id": "6418"
+    },
+    {
+      "id": "cn-077",
+      "term": "睡觉",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "3185"
+      ],
+      "glosses": [
+        "睡觉"
+      ],
+      "note": "手掌贴脸，头向手掌一侧轻靠，闭上眼睛",
+      "gloss": "睡觉",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3185.mp4",
+      "signer": "05",
+      "recognition_id": "3185"
+    },
+    {
+      "id": "cn-078",
+      "term": "起床",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "3386"
+      ],
+      "glosses": [
+        "起床"
+      ],
+      "note": "左掌平托，右手伸拇指和小指，由平躺翻到立起",
+      "gloss": "起床",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3386.mp4",
+      "signer": "01",
+      "recognition_id": "3386"
+    },
+    {
+      "id": "cn-079",
+      "term": "吃饭",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "3388"
+      ],
+      "glosses": [
+        "饭"
+      ],
+      "note": "食指和中指像筷子一样往嘴边拨",
+      "gloss": "饭",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3388.mp4",
+      "signer": "01",
+      "recognition_id": "3388"
+    },
+    {
+      "id": "cn-080",
+      "term": "喝水",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "3504"
+      ],
+      "glosses": [
+        "喝"
+      ],
+      "note": "手像握住杯子，模拟喝水",
+      "gloss": "喝",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3504.mp4",
+      "signer": "01",
+      "recognition_id": "3504"
+    },
+    {
+      "id": "cn-081",
+      "term": "休息",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "6105"
+      ],
+      "glosses": [
+        "休息"
+      ],
+      "note": "双手交叉贴胸，手背向外",
+      "gloss": "休息",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6105.mp4",
+      "signer": "01",
+      "recognition_id": "6105"
+    },
+    {
+      "id": "cn-082",
+      "term": "今天",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "1770"
+      ],
+      "glosses": [
+        "今天"
+      ],
+      "note": "今天",
+      "gloss": "今天",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1770.mp4",
+      "signer": "01",
+      "recognition_id": "1770"
+    },
+    {
+      "id": "cn-083",
+      "term": "昨天",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "4466"
+      ],
+      "glosses": [
+        "昨天"
+      ],
+      "note": "竖起食指向头侧后方划去",
+      "gloss": "昨天",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4466.mp4",
+      "signer": "01",
+      "recognition_id": "4466"
+    },
+    {
+      "id": "cn-084",
+      "term": "明天",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "4542"
+      ],
+      "glosses": [
+        "明天"
+      ],
+      "note": "食指从太阳穴旁向前移",
+      "gloss": "明天",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4542.mp4",
+      "signer": "01",
+      "recognition_id": "4542"
+    },
+    {
+      "id": "cn-085",
+      "term": "现在",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "6618"
+      ],
+      "glosses": [
+        "现在"
+      ],
+      "note": "双掌朝上，轻轻向下移",
+      "gloss": "现在",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6618.mp4",
+      "signer": "01",
+      "recognition_id": "6618"
+    },
+    {
+      "id": "cn-086",
+      "term": "刚才",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "2187"
+      ],
+      "glosses": [
+        "刚才"
+      ],
+      "note": "捏指向后动两下，注意重复动作",
+      "gloss": "刚才",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2187.mp4",
+      "signer": "01",
+      "recognition_id": "2187"
+    },
+    {
+      "id": "cn-087",
+      "term": "等会儿",
+      "category": "时间日期",
+      "kind": "sequence",
+      "clips": [
+        "3735",
+        "6127"
+      ],
+      "glosses": [
+        "等",
+        "一会儿"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "等 · 一会儿",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3735-6127.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-088",
+      "term": "马上",
+      "category": "时间日期",
+      "kind": "alias",
+      "clips": [
+        "0477"
+      ],
+      "glosses": [
+        "快"
+      ],
+      "note": "表示立刻，拇指和食指捏圈，快速向一侧划动",
+      "gloss": "快",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0477.mp4",
+      "signer": "04",
+      "recognition_id": "0477"
+    },
+    {
+      "id": "cn-089",
+      "term": "早上",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "1224"
+      ],
+      "glosses": [
+        "早上1-1"
+      ],
+      "note": "清晨",
+      "gloss": "早上",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1224.mp4",
+      "signer": "01",
+      "recognition_id": "1224"
+    },
+    {
+      "id": "cn-090",
+      "term": "中午",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "3382"
+      ],
+      "glosses": [
+        "中午1-1"
+      ],
+      "note": "正午",
+      "gloss": "中午",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3382.mp4",
+      "signer": "01",
+      "recognition_id": "3382"
+    },
+    {
+      "id": "cn-091",
+      "term": "下午",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "3645"
+      ],
+      "glosses": [
+        "下午1-1"
+      ],
+      "note": "午后",
+      "gloss": "下午",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3645.mp4",
+      "signer": "07",
+      "recognition_id": "3645"
+    },
+    {
+      "id": "cn-092",
+      "term": "晚上",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "1406"
+      ],
+      "glosses": [
+        "晚上"
+      ],
+      "note": "晚上",
+      "gloss": "晚上",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1406.mp4",
+      "signer": "01",
+      "recognition_id": "1406"
+    },
+    {
+      "id": "cn-093",
+      "term": "半夜",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "4893"
+      ],
+      "glosses": [
+        "半夜"
+      ],
+      "note": "半夜",
+      "gloss": "半夜",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4893.mp4",
+      "signer": "01",
+      "recognition_id": "4893"
+    },
+    {
+      "id": "cn-094",
+      "term": "星期一",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "0687"
+      ],
+      "glosses": [
+        "星期一1-1"
+      ],
+      "note": "左手立掌，右手食指碰左手掌心",
+      "gloss": "星期一",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0687.mp4",
+      "signer": "01",
+      "recognition_id": "0687"
+    },
+    {
+      "id": "cn-095",
+      "term": "星期二",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "周二",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%BA%8C.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-096",
+      "term": "星期三",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "周三",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%B8%89.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-097",
+      "term": "星期四",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "周四",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E5%9B%9B.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-098",
+      "term": "星期五",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "周五",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%BA%94.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-099",
+      "term": "星期六",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "周六",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E5%85%AD.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-100",
+      "term": "星期日",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "周日",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E6%97%A5.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-101",
+      "term": "一月",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "3556"
+      ],
+      "glosses": [
+        "一月"
+      ],
+      "note": "左食指横伸，右食指在下方撇动",
+      "gloss": "一月",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3556.mp4",
+      "signer": "01",
+      "recognition_id": "3556"
+    },
+    {
+      "id": "cn-102",
+      "term": "二月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "二月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E4%BA%8C%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-103",
+      "term": "三月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "三月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E4%B8%89%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-104",
+      "term": "四月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "四月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%9B%9B%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-105",
+      "term": "五月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "五月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E4%BA%94%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-106",
+      "term": "六月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "六月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%85%AD%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-107",
+      "term": "七月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "七月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E4%B8%83%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-108",
+      "term": "八月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "八月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%85%AB%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-109",
+      "term": "九月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "九月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E4%B9%9D%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-110",
+      "term": "十月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "十月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%8D%81%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-111",
+      "term": "十一月",
+      "category": "时间日期",
+      "kind": "online",
+      "clips": [],
+      "glosses": [],
+      "note": "公益手语 · 在线数字人示范",
+      "gloss": "十一月",
+      "video_status": "online",
+      "review_status": "pending_signer_review",
+      "license_status": "External reference only",
+      "video_file": "https://gysy.org.cn/uploads/dict_video/%E5%8D%81%E4%B8%80%E6%9C%88.mp4",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-112",
+      "term": "十二月",
+      "category": "时间日期",
+      "kind": "excerpt",
+      "clips": [
+        "5400"
+      ],
+      "glosses": [
+        "十二月"
+      ],
+      "note": "左手食指中指先叠再分，右食指在下方撇动",
+      "gloss": "十二月",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5400.mp4",
+      "signer": "03",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-113",
+      "term": "零",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "4079"
+      ],
+      "glosses": [
+        "0"
+      ],
+      "note": "数字0",
+      "gloss": "0",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4079.mp4",
+      "signer": "01",
+      "recognition_id": "4079"
+    },
+    {
+      "id": "cn-114",
+      "term": "一",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5504"
+      ],
+      "glosses": [
+        "1"
+      ],
+      "note": "在身前竖起食指",
+      "gloss": "1",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5504.mp4",
+      "signer": "01",
+      "recognition_id": "5504"
+    },
+    {
+      "id": "cn-115",
+      "term": "二",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2694"
+      ],
+      "glosses": [
+        "2"
+      ],
+      "note": "食指和中指分开，示范中两指向上",
+      "gloss": "2",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2694.mp4",
+      "signer": "01",
+      "recognition_id": "2694"
+    },
+    {
+      "id": "cn-116",
+      "term": "三",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2659"
+      ],
+      "glosses": [
+        "3"
+      ],
+      "note": "中指、无名指和小指伸直分开，保持手形",
+      "gloss": "3",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2659.mp4",
+      "signer": "01",
+      "recognition_id": "2659"
+    },
+    {
+      "id": "cn-117",
+      "term": "四",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2853"
+      ],
+      "glosses": [
+        "4"
+      ],
+      "note": "数字4",
+      "gloss": "4",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2853.mp4",
+      "signer": "01",
+      "recognition_id": "2853"
+    },
+    {
+      "id": "cn-118",
+      "term": "五",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5513"
+      ],
+      "glosses": [
+        "5"
+      ],
+      "note": "示范中掌心向外，五指张开停住",
+      "gloss": "5",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5513.mp4",
+      "signer": "01",
+      "recognition_id": "5513"
+    },
+    {
+      "id": "cn-119",
+      "term": "六",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "1230"
+      ],
+      "glosses": [
+        "6"
+      ],
+      "note": "数字6",
+      "gloss": "6",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1230.mp4",
+      "signer": "01",
+      "recognition_id": "1230"
+    },
+    {
+      "id": "cn-120",
+      "term": "七",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2676"
+      ],
+      "glosses": [
+        "7"
+      ],
+      "note": "数字7",
+      "gloss": "7",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2676.mp4",
+      "signer": "01",
+      "recognition_id": "2676"
+    },
+    {
+      "id": "cn-121",
+      "term": "八",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5575"
+      ],
+      "glosses": [
+        "8"
+      ],
+      "note": "拇指和食指张开，其余三指收拢",
+      "gloss": "8",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5575.mp4",
+      "signer": "01",
+      "recognition_id": "5575"
+    },
+    {
+      "id": "cn-122",
+      "term": "九",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "0145"
+      ],
+      "glosses": [
+        "9"
+      ],
+      "note": "数字9",
+      "gloss": "9",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0145.mp4",
+      "signer": "01",
+      "recognition_id": "0145"
+    },
+    {
+      "id": "cn-123",
+      "term": "十",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "1658"
+      ],
+      "glosses": [
+        "10"
+      ],
+      "note": "食指和中指相叠停住，注意与「是」区分",
+      "gloss": "10",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1658.mp4",
+      "signer": "01",
+      "recognition_id": "1658"
+    },
+    {
+      "id": "cn-124",
+      "term": "百",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "0831"
+      ],
+      "glosses": [
+        "100"
+      ],
+      "note": "数字100，即一百",
+      "gloss": "100",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0831.mp4",
+      "signer": "01",
+      "recognition_id": "0831"
+    },
+    {
+      "id": "cn-125",
+      "term": "千",
+      "category": "数字颜色",
+      "kind": "exact",
+      "clips": [
+        "1996"
+      ],
+      "glosses": [
+        "千"
+      ],
+      "note": "伸出食指，在空中写千，表示一千",
+      "gloss": "千",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1996.mp4",
+      "signer": "04",
+      "recognition_id": "1996"
+    },
+    {
+      "id": "cn-126",
+      "term": "第一",
+      "category": "数字颜色",
+      "kind": "exact",
+      "clips": [
+        "4758"
+      ],
+      "glosses": [
+        "第一1-1"
+      ],
+      "note": "右食指碰左拇指再向上移",
+      "gloss": "第一",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4758.mp4",
+      "signer": "01",
+      "recognition_id": "4758"
+    },
+    {
+      "id": "cn-127",
+      "term": "第二",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "1226"
+      ],
+      "glosses": [
+        "其次"
+      ],
+      "note": "表示其次，右食指敲左食指尖",
+      "gloss": "其次",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1226.mp4",
+      "signer": "01",
+      "recognition_id": "1226"
+    },
+    {
+      "id": "cn-128",
+      "term": "多少",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "6304"
+      ],
+      "glosses": [
+        "数"
+      ],
+      "note": "问数量，掌心朝自己，五指分开，指尖交替点动",
+      "gloss": "数",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6304.mp4",
+      "signer": "01",
+      "recognition_id": "6304"
+    },
+    {
+      "id": "cn-129",
+      "term": "几个",
+      "category": "数字颜色",
+      "kind": "sequence",
+      "clips": [
+        "6304",
+        "3213"
+      ],
+      "glosses": [
+        "数",
+        "个"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "数 · 个",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6304-3213.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-130",
+      "term": "全部",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "3587"
+      ],
+      "glosses": [
+        "都"
+      ],
+      "note": "双手向下划弧，掌心转向上，手腕靠拢",
+      "gloss": "都",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3587.mp4",
+      "signer": "01",
+      "recognition_id": "3587"
+    },
+    {
+      "id": "cn-131",
+      "term": "一半",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2692"
+      ],
+      "glosses": [
+        "半"
+      ],
+      "note": "半",
+      "gloss": "半",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2692.mp4",
+      "signer": "01",
+      "recognition_id": "2692"
+    },
+    {
+      "id": "cn-132",
+      "term": "红色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5855"
+      ],
+      "glosses": [
+        "红"
+      ],
+      "note": "红",
+      "gloss": "红",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5855.mp4",
+      "signer": "01",
+      "recognition_id": "5855"
+    },
+    {
+      "id": "cn-133",
+      "term": "黄色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "6343"
+      ],
+      "glosses": [
+        "黄1-1"
+      ],
+      "note": "黄，选用第一种打法",
+      "gloss": "黄",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6343.mp4",
+      "signer": "01",
+      "recognition_id": "6343"
+    },
+    {
+      "id": "cn-134",
+      "term": "蓝色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "6645"
+      ],
+      "glosses": [
+        "蓝1-2"
+      ],
+      "note": "蓝，选用第二种打法",
+      "gloss": "蓝",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6645.mp4",
+      "signer": "05",
+      "recognition_id": "6645"
+    },
+    {
+      "id": "cn-135",
+      "term": "绿色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2533"
+      ],
+      "glosses": [
+        "茶"
+      ],
+      "note": "茶，词典同形义项含绿",
+      "gloss": "茶",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2533.mp4",
+      "signer": "01",
+      "recognition_id": "2533"
+    },
+    {
+      "id": "cn-136",
+      "term": "黑色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "4027"
+      ],
+      "glosses": [
+        "黑"
+      ],
+      "note": "黑",
+      "gloss": "黑",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4027.mp4",
+      "signer": "01",
+      "recognition_id": "4027"
+    },
+    {
+      "id": "cn-137",
+      "term": "白色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "4485"
+      ],
+      "glosses": [
+        "白"
+      ],
+      "note": "白",
+      "gloss": "白",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4485.mp4",
+      "signer": "01",
+      "recognition_id": "4485"
+    },
+    {
+      "id": "cn-138",
+      "term": "灰色",
+      "category": "数字颜色",
+      "kind": "exact",
+      "clips": [
+        "3910"
+      ],
+      "glosses": [
+        "灰色"
+      ],
+      "note": "灰色",
+      "gloss": "灰色",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3910.mp4",
+      "signer": "01",
+      "recognition_id": "3910"
+    },
+    {
+      "id": "cn-139",
+      "term": "橙色",
+      "category": "数字颜色",
+      "kind": "exact",
+      "clips": [
+        "6369"
+      ],
+      "glosses": [
+        "橙色"
+      ],
+      "note": "橙色",
+      "gloss": "橙色",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6369.mp4",
+      "signer": "01",
+      "recognition_id": "6369"
+    },
+    {
+      "id": "cn-140",
+      "term": "紫色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5736"
+      ],
+      "glosses": [
+        "紫"
+      ],
+      "note": "紫",
+      "gloss": "紫",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5736.mp4",
+      "signer": "01",
+      "recognition_id": "5736"
+    },
+    {
+      "id": "cn-141",
+      "term": "粉色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "4851"
+      ],
+      "glosses": [
+        "粉红色"
+      ],
+      "note": "粉红色",
+      "gloss": "粉红色",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4851.mp4",
+      "signer": "01",
+      "recognition_id": "4851"
+    },
+    {
+      "id": "cn-142",
+      "term": "棕色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5239"
+      ],
+      "glosses": [
+        "咖啡色"
+      ],
+      "note": "咖啡色",
+      "gloss": "咖啡色",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5239.mp4",
+      "signer": "01",
+      "recognition_id": "5239"
+    },
+    {
+      "id": "cn-143",
+      "term": "这里",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "4652"
+      ],
+      "glosses": [
+        "这里"
+      ],
+      "note": "在身前向下指点两次",
+      "gloss": "这里",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4652.mp4",
+      "signer": "01",
+      "recognition_id": "4652"
+    },
+    {
+      "id": "cn-144",
+      "term": "那里",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5742"
+      ],
+      "glosses": [
+        "那里"
+      ],
+      "note": "食指朝所指地点点两下，中间稍收回",
+      "gloss": "那里",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5742.mp4",
+      "signer": "05",
+      "recognition_id": "5742"
+    },
+    {
+      "id": "cn-145",
+      "term": "哪里",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "0109"
+      ],
+      "glosses": [
+        "什么"
+      ],
+      "note": "竖起食指左右摆动，配合疑问表情，和“什么”同形",
+      "gloss": "什么",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0109.mp4",
+      "signer": "07",
+      "recognition_id": "0109"
+    },
+    {
+      "id": "cn-146",
+      "term": "家里",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "5726"
+      ],
+      "glosses": [
+        "家"
+      ],
+      "note": "家，指住所",
+      "gloss": "家",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5726.mp4",
+      "signer": "01",
+      "recognition_id": "5726"
+    },
+    {
+      "id": "cn-147",
+      "term": "学校",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "1251"
+      ],
+      "glosses": [
+        "学校"
+      ],
+      "note": "学校",
+      "gloss": "学校",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1251.mp4",
+      "signer": "01",
+      "recognition_id": "1251"
+    },
+    {
+      "id": "cn-148",
+      "term": "医院",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "1284"
+      ],
+      "glosses": [
+        "医院"
+      ],
+      "note": "拇指和食指在额前交叉，再用双手搭成屋顶",
+      "gloss": "医院",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1284.mp4",
+      "signer": "01",
+      "recognition_id": "1284"
+    },
+    {
+      "id": "cn-149",
+      "term": "商店",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "4303"
+      ],
+      "glosses": [
+        "商店"
+      ],
+      "note": "商店",
+      "gloss": "商店",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4303.mp4",
+      "signer": "01",
+      "recognition_id": "4303"
+    },
+    {
+      "id": "cn-150",
+      "term": "超市",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "1823"
+      ],
+      "glosses": [
+        "超市"
+      ],
+      "note": "超市",
+      "gloss": "超市",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1823.mp4",
+      "signer": "01",
+      "recognition_id": "1823"
+    },
+    {
+      "id": "cn-151",
+      "term": "市场",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "4897"
+      ],
+      "glosses": [
+        "市场"
+      ],
+      "note": "市场",
+      "gloss": "市场",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4897.mp4",
+      "signer": "01",
+      "recognition_id": "4897"
+    },
+    {
+      "id": "cn-152",
+      "term": "银行",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "3789"
+      ],
+      "glosses": [
+        "银行"
+      ],
+      "note": "银行",
+      "gloss": "银行",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3789.mp4",
+      "signer": "01",
+      "recognition_id": "3789"
+    },
+    {
+      "id": "cn-153",
+      "term": "车站",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5894"
+      ],
+      "glosses": [
+        "车站"
+      ],
+      "note": "转方向盘后两指立在掌上，指汽车站",
+      "gloss": "车站",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5894.mp4",
+      "signer": "01",
+      "recognition_id": "5894"
+    },
+    {
+      "id": "cn-154",
+      "term": "机场",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "4066"
+      ],
+      "glosses": [
+        "机场"
+      ],
+      "note": "机场",
+      "gloss": "机场",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4066.mp4",
+      "signer": "01",
+      "recognition_id": "4066"
+    },
+    {
+      "id": "cn-155",
+      "term": "公园",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "2838"
+      ],
+      "glosses": [
+        "公园"
+      ],
+      "note": "公园",
+      "gloss": "公园",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2838.mp4",
+      "signer": "01",
+      "recognition_id": "2838"
+    },
+    {
+      "id": "cn-156",
+      "term": "厕所",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "6149"
+      ],
+      "glosses": [
+        "厕所"
+      ],
+      "note": "拇指和食指弯曲，另三指直立，掌心朝前，左右轻晃",
+      "gloss": "厕所",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6149.mp4",
+      "signer": "01",
+      "recognition_id": "6149"
+    },
+    {
+      "id": "cn-157",
+      "term": "办公室",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "0226"
+      ],
+      "glosses": [
+        "办公室"
+      ],
+      "note": "办公室",
+      "gloss": "办公室",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0226.mp4",
+      "signer": "01",
+      "recognition_id": "0226"
+    },
+    {
+      "id": "cn-158",
+      "term": "教室",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "6488"
+      ],
+      "glosses": [
+        "教室"
+      ],
+      "note": "教室",
+      "gloss": "教室",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6488.mp4",
+      "signer": "01",
+      "recognition_id": "6488"
+    },
+    {
+      "id": "cn-159",
+      "term": "图书馆",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5466"
+      ],
+      "glosses": [
+        "图书馆"
+      ],
+      "note": "图书馆",
+      "gloss": "图书馆",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5466.mp4",
+      "signer": "01",
+      "recognition_id": "5466"
+    },
+    {
+      "id": "cn-160",
+      "term": "餐厅",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "2492"
+      ],
+      "glosses": [
+        "食堂"
+      ],
+      "note": "食堂，指用餐场所",
+      "gloss": "食堂",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2492.mp4",
+      "signer": "01",
+      "recognition_id": "2492"
+    },
+    {
+      "id": "cn-161",
+      "term": "饭店",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "2492"
+      ],
+      "glosses": [
+        "食堂"
+      ],
+      "note": "食堂，指用餐场所",
+      "gloss": "食堂",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2492.mp4",
+      "signer": "01",
+      "recognition_id": "2492"
+    },
+    {
+      "id": "cn-162",
+      "term": "城市",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "5650"
+      ],
+      "glosses": [
+        "市1-1"
+      ],
+      "note": "市，选用直辖市的打法",
+      "gloss": "市",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5650.mp4",
+      "signer": "01",
+      "recognition_id": "5650"
+    },
+    {
+      "id": "cn-163",
+      "term": "乡村",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "1664"
+      ],
+      "glosses": [
+        "农村"
+      ],
+      "note": "农村",
+      "gloss": "农村",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1664.mp4",
+      "signer": "01",
+      "recognition_id": "1664"
+    },
+    {
+      "id": "cn-164",
+      "term": "北京",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "6593"
+      ],
+      "glosses": [
+        "北京"
+      ],
+      "note": "北京",
+      "gloss": "北京",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6593.mp4",
+      "signer": "01",
+      "recognition_id": "6593"
+    },
+    {
+      "id": "cn-165",
+      "term": "上海",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5678"
+      ],
+      "glosses": [
+        "上海"
+      ],
+      "note": "上海",
+      "gloss": "上海",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5678.mp4",
+      "signer": "01",
+      "recognition_id": "5678"
+    },
+    {
+      "id": "cn-166",
+      "term": "地铁",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "2979"
+      ],
+      "glosses": [
+        "地铁"
+      ],
+      "note": "地铁",
+      "gloss": "地铁",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2979.mp4",
+      "signer": "03",
+      "recognition_id": "2979"
+    },
+    {
+      "id": "cn-167",
+      "term": "公交车",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5314"
+      ],
+      "glosses": [
+        "公交车"
+      ],
+      "note": "公交车",
+      "gloss": "公交车",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5314.mp4",
+      "signer": "01",
+      "recognition_id": "5314"
+    },
+    {
+      "id": "cn-168",
+      "term": "汽车",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "2776"
+      ],
+      "glosses": [
+        "汽车1-1"
+      ],
+      "note": "汽车或驾驶",
+      "gloss": "汽车",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2776.mp4",
+      "signer": "01",
+      "recognition_id": "2776"
+    },
+    {
+      "id": "cn-169",
+      "term": "出租车",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "1383"
+      ],
+      "glosses": [
+        "出租车"
+      ],
+      "note": "出租车",
+      "gloss": "出租车",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1383.mp4",
+      "signer": "01",
+      "recognition_id": "1383"
+    },
+    {
+      "id": "cn-170",
+      "term": "自行车",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "3887"
+      ],
+      "glosses": [
+        "自行车1-1"
+      ],
+      "note": "骑自行车",
+      "gloss": "自行车",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3887.mp4",
+      "signer": "01",
+      "recognition_id": "3887"
+    },
+    {
+      "id": "cn-171",
+      "term": "走路",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "1887"
+      ],
+      "glosses": [
+        "走"
+      ],
+      "note": "食指和中指向下，交替向前走",
+      "gloss": "走",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1887.mp4",
+      "signer": "01",
+      "recognition_id": "1887"
+    },
+    {
+      "id": "cn-172",
+      "term": "回家",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "0869"
+      ],
+      "glosses": [
+        "回家1-1"
+      ],
+      "note": "向外挥手再搭屋顶，表示即将回家",
+      "gloss": "回家",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0869.mp4",
+      "signer": "01",
+      "recognition_id": "0869"
+    },
+    {
+      "id": "cn-173",
+      "term": "学习",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "4462"
+      ],
+      "glosses": [
+        "学习1-1"
+      ],
+      "note": "学习知识",
+      "gloss": "学习",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4462.mp4",
+      "signer": "01",
+      "recognition_id": "4462"
+    },
+    {
+      "id": "cn-174",
+      "term": "工作",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "2130"
+      ],
+      "glosses": [
+        "工作1-1"
+      ],
+      "note": "先搭工字再碰拳，也可表示上班",
+      "gloss": "工作",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2130.mp4",
+      "signer": "01",
+      "recognition_id": "2130"
+    },
+    {
+      "id": "cn-175",
+      "term": "上班",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "3670"
+      ],
+      "glosses": [
+        "上班1-2"
+      ],
+      "note": "先向上指，再用右拳敲左拳",
+      "gloss": "上班",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3670.mp4",
+      "signer": "01",
+      "recognition_id": "3670"
+    },
+    {
+      "id": "cn-176",
+      "term": "下班",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0158"
+      ],
+      "glosses": [
+        "下班1-1"
+      ],
+      "note": "先向下指，再用右拳敲左拳",
+      "gloss": "下班",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0158.mp4",
+      "signer": "01",
+      "recognition_id": "0158"
+    },
+    {
+      "id": "cn-177",
+      "term": "开会",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5060"
+      ],
+      "glosses": [
+        "开会"
+      ],
+      "note": "开会",
+      "gloss": "开会",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5060.mp4",
+      "signer": "01",
+      "recognition_id": "5060"
+    },
+    {
+      "id": "cn-178",
+      "term": "作业",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5651"
+      ],
+      "glosses": [
+        "作业"
+      ],
+      "note": "作业",
+      "gloss": "作业",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5651.mp4",
+      "signer": "01",
+      "recognition_id": "5651"
+    },
+    {
+      "id": "cn-179",
+      "term": "考试",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "1962"
+      ],
+      "glosses": [
+        "考试1-2"
+      ],
+      "note": "测验",
+      "gloss": "考试",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1962.mp4",
+      "signer": "08",
+      "recognition_id": "1962"
+    },
+    {
+      "id": "cn-180",
+      "term": "答案",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0090"
+      ],
+      "glosses": [
+        "答案"
+      ],
+      "note": "答案",
+      "gloss": "答案",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0090.mp4",
+      "signer": "01",
+      "recognition_id": "0090"
+    },
+    {
+      "id": "cn-181",
+      "term": "问题",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "4825"
+      ],
+      "glosses": [
+        "问号"
+      ],
+      "note": "问号，表示疑问",
+      "gloss": "问号",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4825.mp4",
+      "signer": "01",
+      "recognition_id": "4825"
+    },
+    {
+      "id": "cn-182",
+      "term": "练习",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0253"
+      ],
+      "glosses": [
+        "练习"
+      ],
+      "note": "练习",
+      "gloss": "练习",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0253.mp4",
+      "signer": "01",
+      "recognition_id": "0253"
+    },
+    {
+      "id": "cn-183",
+      "term": "读书",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5142"
+      ],
+      "glosses": [
+        "读书"
+      ],
+      "note": "读书",
+      "gloss": "读书",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5142.mp4",
+      "signer": "01",
+      "recognition_id": "5142"
+    },
+    {
+      "id": "cn-184",
+      "term": "写字",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "1270"
+      ],
+      "glosses": [
+        "写字"
+      ],
+      "note": "写字",
+      "gloss": "写字",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1270.mp4",
+      "signer": "01",
+      "recognition_id": "1270"
+    },
+    {
+      "id": "cn-185",
+      "term": "看书",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "5142"
+      ],
+      "glosses": [
+        "读书"
+      ],
+      "note": "读书，表示阅读",
+      "gloss": "读书",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5142.mp4",
+      "signer": "01",
+      "recognition_id": "5142"
+    },
+    {
+      "id": "cn-186",
+      "term": "听课",
+      "category": "学习工作",
+      "kind": "sequence",
+      "clips": [
+        "4691",
+        "1395"
+      ],
+      "glosses": [
+        "听",
+        "课"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "听 · 课",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4691-1395.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-187",
+      "term": "同事",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "1830"
+      ],
+      "glosses": [
+        "同事"
+      ],
+      "note": "食中指分开向前，再用右拳轻击左拳",
+      "gloss": "同事",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1830.mp4",
+      "signer": "04",
+      "recognition_id": "1830"
+    },
+    {
+      "id": "cn-188",
+      "term": "老板",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "4946"
+      ],
+      "glosses": [
+        "老板"
+      ],
+      "note": "老板",
+      "gloss": "老板",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4946.mp4",
+      "signer": "01",
+      "recognition_id": "4946"
+    },
+    {
+      "id": "cn-189",
+      "term": "公司",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "4904"
+      ],
+      "glosses": [
+        "公司"
+      ],
+      "note": "公司",
+      "gloss": "公司",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4904.mp4",
+      "signer": "01",
+      "recognition_id": "4904"
+    },
+    {
+      "id": "cn-190",
+      "term": "时间表",
+      "category": "学习工作",
+      "kind": "sequence",
+      "clips": [
+        "3429",
+        "0921"
+      ],
+      "glosses": [
+        "时间",
+        "表格"
+      ],
+      "note": "右食指向下转，双手搭成方格，右手下移",
+      "gloss": "时间 · 表格",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3429-0921.mp4",
+      "signer": "02",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-191",
+      "term": "计划",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5634"
+      ],
+      "glosses": [
+        "计划"
+      ],
+      "note": "计划",
+      "gloss": "计划",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5634.mp4",
+      "signer": "01",
+      "recognition_id": "5634"
+    },
+    {
+      "id": "cn-192",
+      "term": "完成",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5291"
+      ],
+      "glosses": [
+        "完成"
+      ],
+      "note": "双掌立起，指尖向拇指收拢，再向下甩开",
+      "gloss": "完成",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5291.mp4",
+      "signer": "07",
+      "recognition_id": "5291"
+    },
+    {
+      "id": "cn-193",
+      "term": "开始",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "3308"
+      ],
+      "glosses": [
+        "开始"
+      ],
+      "note": "开始",
+      "gloss": "开始",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3308.mp4",
+      "signer": "01",
+      "recognition_id": "3308"
+    },
+    {
+      "id": "cn-194",
+      "term": "结束",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "5291"
+      ],
+      "glosses": [
+        "完成"
+      ],
+      "note": "同「完成」，双掌立起，收指后向下甩开",
+      "gloss": "完成",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5291.mp4",
+      "signer": "07",
+      "recognition_id": "5291"
+    },
+    {
+      "id": "cn-195",
+      "term": "重要",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "1779"
+      ],
+      "glosses": [
+        "重2-2"
+      ],
+      "note": "食指伸直，拇指收在食指根部，手背向下落到掌上",
+      "gloss": "重",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1779.mp4",
+      "signer": "07",
+      "recognition_id": "1779"
+    },
+    {
+      "id": "cn-196",
+      "term": "容易",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0963"
+      ],
+      "glosses": [
+        "容易"
+      ],
+      "note": "拇指伸出，食指在太阳穴旁向下弯两次",
+      "gloss": "容易",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0963.mp4",
+      "signer": "02",
+      "recognition_id": "0963"
+    },
+    {
+      "id": "cn-197",
+      "term": "困难",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0701"
+      ],
+      "glosses": [
+        "困难1-1"
+      ],
+      "note": "艰难",
+      "gloss": "困难",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0701.mp4",
+      "signer": "01",
+      "recognition_id": "0701"
+    },
+    {
+      "id": "cn-198",
+      "term": "需要",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5610"
+      ],
+      "glosses": [
+        "需要1-1"
+      ],
+      "note": "掌心向上，向自己轻收两下",
+      "gloss": "需要",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5610.mp4",
+      "signer": "05",
+      "recognition_id": "5610"
+    },
+    {
+      "id": "cn-199",
+      "term": "办法",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "4729"
+      ],
+      "glosses": [
+        "办法"
+      ],
+      "note": "办法",
+      "gloss": "办法",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4729.mp4",
+      "signer": "01",
+      "recognition_id": "4729"
+    },
+    {
+      "id": "cn-200",
+      "term": "机会",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "2173"
+      ],
+      "glosses": [
+        "机会"
+      ],
+      "note": "机会",
+      "gloss": "机会",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2173.mp4",
+      "signer": "01",
+      "recognition_id": "2173"
+    },
+    {
+      "id": "cn-201",
+      "term": "休假",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "6105"
+      ],
+      "glosses": [
+        "休息"
+      ],
+      "note": "同「休息」，双手交叉贴胸",
+      "gloss": "休息",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6105.mp4",
+      "signer": "01",
+      "recognition_id": "6105"
+    },
+    {
+      "id": "cn-202",
+      "term": "培训",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5218"
+      ],
+      "glosses": [
+        "培训"
+      ],
+      "note": "培训",
+      "gloss": "培训",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5218.mp4",
+      "signer": "01",
+      "recognition_id": "5218"
+    },
+    {
+      "id": "cn-203",
+      "term": "米饭",
+      "category": "食物购物",
+      "kind": "alias",
+      "clips": [
+        "5954"
+      ],
+      "glosses": [
+        "米2-1"
+      ],
+      "note": "米，指米饭或粮食",
+      "gloss": "米",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5954.mp4",
+      "signer": "01",
+      "recognition_id": "5954"
+    },
+    {
+      "id": "cn-204",
+      "term": "面条",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2828"
+      ],
+      "glosses": [
+        "面条1-1"
+      ],
+      "note": "面条",
+      "gloss": "面条",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2828.mp4",
+      "signer": "01",
+      "recognition_id": "2828"
+    },
+    {
+      "id": "cn-205",
+      "term": "馒头",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2806"
+      ],
+      "glosses": [
+        "馒头1-1"
+      ],
+      "note": "馒头",
+      "gloss": "馒头",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2806.mp4",
+      "signer": "01",
+      "recognition_id": "2806"
+    },
+    {
+      "id": "cn-206",
+      "term": "包子",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "6664"
+      ],
+      "glosses": [
+        "包子"
+      ],
+      "note": "包子",
+      "gloss": "包子",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6664.mp4",
+      "signer": "04",
+      "recognition_id": "6664"
+    },
+    {
+      "id": "cn-207",
+      "term": "饺子",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2908"
+      ],
+      "glosses": [
+        "饺子"
+      ],
+      "note": "饺子",
+      "gloss": "饺子",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2908.mp4",
+      "signer": "01",
+      "recognition_id": "2908"
+    },
+    {
+      "id": "cn-208",
+      "term": "面包",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2985"
+      ],
+      "glosses": [
+        "面包"
+      ],
+      "note": "面包",
+      "gloss": "面包",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2985.mp4",
+      "signer": "01",
+      "recognition_id": "2985"
+    },
+    {
+      "id": "cn-209",
+      "term": "鸡蛋",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "1747"
+      ],
+      "glosses": [
+        "鸡蛋"
+      ],
+      "note": "鸡蛋",
+      "gloss": "鸡蛋",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1747.mp4",
+      "signer": "01",
+      "recognition_id": "1747"
+    },
+    {
+      "id": "cn-210",
+      "term": "鸡肉",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "0021",
+        "4270"
+      ],
+      "glosses": [
+        "鸡",
+        "肉"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "鸡 · 肉",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0021-4270.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-211",
+      "term": "牛肉",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "5912",
+        "4270"
+      ],
+      "glosses": [
+        "牛",
+        "肉"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "牛 · 肉",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5912-4270.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-212",
+      "term": "鱼",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0300"
+      ],
+      "glosses": [
+        "鱼"
+      ],
+      "note": "鱼",
+      "gloss": "鱼",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0300.mp4",
+      "signer": "01",
+      "recognition_id": "0300"
+    },
+    {
+      "id": "cn-213",
+      "term": "蔬菜",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "0356",
+        "0356"
+      ],
+      "glosses": [
+        "菜",
+        "菜"
+      ],
+      "note": "撮指上移并张开，做两次。示范重复同一段",
+      "gloss": "菜 · 菜",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0356-0356.mp4",
+      "signer": "02",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-214",
+      "term": "水果",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0165"
+      ],
+      "glosses": [
+        "水果"
+      ],
+      "note": "水果",
+      "gloss": "水果",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0165.mp4",
+      "signer": "01",
+      "recognition_id": "0165"
+    },
+    {
+      "id": "cn-215",
+      "term": "苹果",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0514"
+      ],
+      "glosses": [
+        "苹果"
+      ],
+      "note": "苹果",
+      "gloss": "苹果",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0514.mp4",
+      "signer": "01",
+      "recognition_id": "0514"
+    },
+    {
+      "id": "cn-216",
+      "term": "香蕉",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "6195"
+      ],
+      "glosses": [
+        "香蕉"
+      ],
+      "note": "香蕉",
+      "gloss": "香蕉",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6195.mp4",
+      "signer": "01",
+      "recognition_id": "6195"
+    },
+    {
+      "id": "cn-217",
+      "term": "橙子",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3368"
+      ],
+      "glosses": [
+        "橙子"
+      ],
+      "note": "橙子",
+      "gloss": "橙子",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3368.mp4",
+      "signer": "01",
+      "recognition_id": "3368"
+    },
+    {
+      "id": "cn-218",
+      "term": "牛奶",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0968"
+      ],
+      "glosses": [
+        "牛奶"
+      ],
+      "note": "牛奶",
+      "gloss": "牛奶",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0968.mp4",
+      "signer": "01",
+      "recognition_id": "0968"
+    },
+    {
+      "id": "cn-219",
+      "term": "咖啡",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "5353"
+      ],
+      "glosses": [
+        "咖啡"
+      ],
+      "note": "咖啡",
+      "gloss": "咖啡",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5353.mp4",
+      "signer": "01",
+      "recognition_id": "5353"
+    },
+    {
+      "id": "cn-220",
+      "term": "茶",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2533"
+      ],
+      "glosses": [
+        "茶"
+      ],
+      "note": "茶",
+      "gloss": "茶",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2533.mp4",
+      "signer": "01",
+      "recognition_id": "2533"
+    },
+    {
+      "id": "cn-221",
+      "term": "饭",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3388"
+      ],
+      "glosses": [
+        "饭"
+      ],
+      "note": "表示进餐，用两指往嘴边拨",
+      "gloss": "饭",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3388.mp4",
+      "signer": "01",
+      "recognition_id": "3388"
+    },
+    {
+      "id": "cn-222",
+      "term": "菜",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0356"
+      ],
+      "glosses": [
+        "菜"
+      ],
+      "note": "五指撮合，指尖朝上，手稍抬起时张开",
+      "gloss": "菜",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0356.mp4",
+      "signer": "02",
+      "recognition_id": "0356"
+    },
+    {
+      "id": "cn-223",
+      "term": "早餐",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "1224",
+        "3388"
+      ],
+      "glosses": [
+        "早上1-1",
+        "饭"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "早上 · 饭",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1224-3388.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-224",
+      "term": "午餐",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "3382",
+        "3388"
+      ],
+      "glosses": [
+        "中午1-1",
+        "饭"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "中午 · 饭",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3382-3388.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-225",
+      "term": "晚餐",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "1406",
+        "3388"
+      ],
+      "glosses": [
+        "晚上",
+        "饭"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "晚上 · 饭",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1406-3388.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-226",
+      "term": "买",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3993"
+      ],
+      "glosses": [
+        "买"
+      ],
+      "note": "右手背轻拍左掌，再向自己收回",
+      "gloss": "买",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3993.mp4",
+      "signer": "01",
+      "recognition_id": "3993"
+    },
+    {
+      "id": "cn-227",
+      "term": "卖",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "6254"
+      ],
+      "glosses": [
+        "卖"
+      ],
+      "note": "右手背轻拍左掌，再向外送出",
+      "gloss": "卖",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6254.mp4",
+      "signer": "01",
+      "recognition_id": "6254"
+    },
+    {
+      "id": "cn-228",
+      "term": "价格",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "5421"
+      ],
+      "glosses": [
+        "价格"
+      ],
+      "note": "问价先表示钱，再用五指交替点动表示多少",
+      "gloss": "价格",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5421.mp4",
+      "signer": "01",
+      "recognition_id": "5421"
+    },
+    {
+      "id": "cn-229",
+      "term": "便宜",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3553"
+      ],
+      "glosses": [
+        "便宜"
+      ],
+      "note": "便宜",
+      "gloss": "便宜",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3553.mp4",
+      "signer": "01",
+      "recognition_id": "3553"
+    },
+    {
+      "id": "cn-230",
+      "term": "贵",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "5051"
+      ],
+      "glosses": [
+        "贵"
+      ],
+      "note": "拇指和食指先靠拢，落到另一手掌上时张开",
+      "gloss": "贵",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5051.mp4",
+      "signer": "07",
+      "recognition_id": "5051"
+    },
+    {
+      "id": "cn-231",
+      "term": "钱",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3505"
+      ],
+      "glosses": [
+        "钱"
+      ],
+      "note": "左拇指和食指捏圈，右食指点一下左拇指",
+      "gloss": "钱",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3505.mp4",
+      "signer": "01",
+      "recognition_id": "3505"
+    },
+    {
+      "id": "cn-232",
+      "term": "付款",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "3505",
+        "2961"
+      ],
+      "glosses": [
+        "钱",
+        "给"
+      ],
+      "note": "先表示钱，再掌心向上向前送",
+      "gloss": "钱 · 给",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3505-2961.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-233",
+      "term": "健康",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2229"
+      ],
+      "glosses": [
+        "健康"
+      ],
+      "note": "健康",
+      "gloss": "健康",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2229.mp4",
+      "signer": "01",
+      "recognition_id": "2229"
+    },
+    {
+      "id": "cn-234",
+      "term": "生病",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "3153"
+      ],
+      "glosses": [
+        "病"
+      ],
+      "note": "左掌朝上，右手并指按左手腕内侧",
+      "gloss": "病",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3153.mp4",
+      "signer": "07",
+      "recognition_id": "3153"
+    },
+    {
+      "id": "cn-235",
+      "term": "感冒",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "1404"
+      ],
+      "glosses": [
+        "感冒"
+      ],
+      "note": "拇指和食指张开，对着鼻子向下甩两次",
+      "gloss": "感冒",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1404.mp4",
+      "signer": "05",
+      "recognition_id": "1404"
+    },
+    {
+      "id": "cn-236",
+      "term": "发烧",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "0461"
+      ],
+      "glosses": [
+        "发烧"
+      ],
+      "note": "发烧",
+      "gloss": "发烧",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0461.mp4",
+      "signer": "01",
+      "recognition_id": "0461"
+    },
+    {
+      "id": "cn-237",
+      "term": "咳嗽",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "4240"
+      ],
+      "glosses": [
+        "咳嗽"
+      ],
+      "note": "咳嗽",
+      "gloss": "咳嗽",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4240.mp4",
+      "signer": "01",
+      "recognition_id": "4240"
+    },
+    {
+      "id": "cn-238",
+      "term": "疼",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "1682"
+      ],
+      "glosses": [
+        "疼痛1-1"
+      ],
+      "note": "拇指和食指相捏，在嘴边左右晃，做出难受的表情",
+      "gloss": "疼痛",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1682.mp4",
+      "signer": "05",
+      "recognition_id": "1682"
+    },
+    {
+      "id": "cn-239",
+      "term": "头",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "1931"
+      ],
+      "glosses": [
+        "头"
+      ],
+      "note": "食指指一下头部",
+      "gloss": "头",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1931.mp4",
+      "signer": "02",
+      "recognition_id": "1931"
+    },
+    {
+      "id": "cn-240",
+      "term": "眼睛",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "4235"
+      ],
+      "glosses": [
+        "眼"
+      ],
+      "note": "眼",
+      "gloss": "眼",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4235.mp4",
+      "signer": "01",
+      "recognition_id": "4235"
+    },
+    {
+      "id": "cn-241",
+      "term": "耳朵",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "1314"
+      ],
+      "glosses": [
+        "耳"
+      ],
+      "note": "耳",
+      "gloss": "耳",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1314.mp4",
+      "signer": "01",
+      "recognition_id": "1314"
+    },
+    {
+      "id": "cn-242",
+      "term": "鼻子",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "2488"
+      ],
+      "glosses": [
+        "鼻"
+      ],
+      "note": "鼻",
+      "gloss": "鼻",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2488.mp4",
+      "signer": "08",
+      "recognition_id": "2488"
+    },
+    {
+      "id": "cn-243",
+      "term": "嘴",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "1167"
+      ],
+      "glosses": [
+        "口"
+      ],
+      "note": "张口，食指沿嘴部绕一圈",
+      "gloss": "口",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1167.mp4",
+      "signer": "01",
+      "recognition_id": "1167"
+    },
+    {
+      "id": "cn-244",
+      "term": "手",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2502"
+      ],
+      "glosses": [
+        "手"
+      ],
+      "note": "手",
+      "gloss": "手",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2502.mp4",
+      "signer": "01",
+      "recognition_id": "2502"
+    },
+    {
+      "id": "cn-245",
+      "term": "脚",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "4073"
+      ],
+      "glosses": [
+        "脚1-1"
+      ],
+      "note": "脚",
+      "gloss": "脚",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4073.mp4",
+      "signer": "01",
+      "recognition_id": "4073"
+    },
+    {
+      "id": "cn-246",
+      "term": "身体",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2386"
+      ],
+      "glosses": [
+        "身体"
+      ],
+      "note": "双掌贴胸，一起向下移一次",
+      "gloss": "身体",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2386.mp4",
+      "signer": "01",
+      "recognition_id": "2386"
+    },
+    {
+      "id": "cn-247",
+      "term": "医生",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2102"
+      ],
+      "glosses": [
+        "医生"
+      ],
+      "note": "拇指和食指在额前交叉成十字",
+      "gloss": "医生",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2102.mp4",
+      "signer": "04",
+      "recognition_id": "2102"
+    },
+    {
+      "id": "cn-248",
+      "term": "护士",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "5166"
+      ],
+      "glosses": [
+        "护士"
+      ],
+      "note": "护士",
+      "gloss": "护士",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5166.mp4",
+      "signer": "01",
+      "recognition_id": "5166"
+    },
+    {
+      "id": "cn-249",
+      "term": "药",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "5984"
+      ],
+      "glosses": [
+        "药"
+      ],
+      "note": "拇指和食指捏圈，从嘴边移向喉部",
+      "gloss": "药",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5984.mp4",
+      "signer": "01",
+      "recognition_id": "5984"
+    },
+    {
+      "id": "cn-250",
+      "term": "小心",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2420"
+      ],
+      "glosses": [
+        "小心"
+      ],
+      "note": "先捏拇指和小指，再用双手比心",
+      "gloss": "小心",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2420.mp4",
+      "signer": "01",
+      "recognition_id": "2420"
+    },
+    {
+      "id": "cn-251",
+      "term": "危险",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2310"
+      ],
+      "glosses": [
+        "危险1-1"
+      ],
+      "note": "左食指朝前，右手伸拇指和小指，小指抵住左食指左右摆动",
+      "gloss": "危险",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2310.mp4",
+      "signer": "05",
+      "recognition_id": "2310"
+    },
+    {
+      "id": "cn-252",
+      "term": "安全",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "3188"
+      ],
+      "glosses": [
+        "安全"
+      ],
+      "note": "安全",
+      "gloss": "安全",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3188.mp4",
+      "signer": "01",
+      "recognition_id": "3188"
+    },
+    {
+      "id": "cn-253",
+      "term": "报警",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2308"
+      ],
+      "glosses": [
+        "报警"
+      ],
+      "note": "双掌上下相对，从嘴前向前上方移，再在额前开合手指",
+      "gloss": "报警",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2308.mp4",
+      "signer": "01",
+      "recognition_id": "2308"
+    },
+    {
+      "id": "cn-254",
+      "term": "救命",
+      "category": "健康安全",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少准确的求救示范",
+      "gloss": "",
+      "video_status": "missing",
+      "review_status": "pending_signer_review",
+      "license_status": "",
+      "video_file": "",
+      "signer": "",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-255",
+      "term": "口罩",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "3946"
+      ],
+      "glosses": [
+        "口罩"
+      ],
+      "note": "口罩",
+      "gloss": "口罩",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3946.mp4",
+      "signer": "01",
+      "recognition_id": "3946"
+    },
+    {
+      "id": "cn-256",
+      "term": "急救",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "0439"
+      ],
+      "glosses": [
+        "急救"
+      ],
+      "note": "急救",
+      "gloss": "急救",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0439.mp4",
+      "signer": "01",
+      "recognition_id": "0439"
+    },
+    {
+      "id": "cn-257",
+      "term": "伤口",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "6084"
+      ],
+      "glosses": [
+        "伤口"
+      ],
+      "note": "伤口",
+      "gloss": "伤口",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6084.mp4",
+      "signer": "01",
+      "recognition_id": "6084"
+    },
+    {
+      "id": "cn-258",
+      "term": "高兴",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "5716"
+      ],
+      "glosses": [
+        "高兴"
+      ],
+      "note": "掌心向上，双手同时上提两次",
+      "gloss": "高兴",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5716.mp4",
+      "signer": "07",
+      "recognition_id": "5716"
+    },
+    {
+      "id": "cn-259",
+      "term": "开心",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "5716"
+      ],
+      "glosses": [
+        "高兴"
+      ],
+      "note": "同「高兴」，双手掌心向上，同时上提两次",
+      "gloss": "高兴",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5716.mp4",
+      "signer": "07",
+      "recognition_id": "5716"
+    },
+    {
+      "id": "cn-260",
+      "term": "难过",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "0881"
+      ],
+      "glosses": [
+        "难受"
+      ],
+      "note": "伤心时低头，手虚握拳在胸前绕一圈",
+      "gloss": "难受",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0881.mp4",
+      "signer": "04",
+      "recognition_id": "0881"
+    },
+    {
+      "id": "cn-261",
+      "term": "生气",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "4444"
+      ],
+      "glosses": [
+        "愤怒"
+      ],
+      "note": "愤怒",
+      "gloss": "愤怒",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4444.mp4",
+      "signer": "01",
+      "recognition_id": "4444"
+    },
+    {
+      "id": "cn-262",
+      "term": "害怕",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "1188"
+      ],
+      "glosses": [
+        "危险1-2"
+      ],
+      "note": "五指弯曲朝胸前按动，注意惊惧表情",
+      "gloss": "危险",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1188.mp4",
+      "signer": "05",
+      "recognition_id": "1188"
+    },
+    {
+      "id": "cn-263",
+      "term": "紧张",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "6363"
+      ],
+      "glosses": [
+        "紧张"
+      ],
+      "note": "紧张",
+      "gloss": "紧张",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6363.mp4",
+      "signer": "01",
+      "recognition_id": "6363"
+    },
+    {
+      "id": "cn-264",
+      "term": "累",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2455"
+      ],
+      "glosses": [
+        "累"
+      ],
+      "note": "右拳往左肘窝处捶一下，头偏向一旁",
+      "gloss": "累",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2455.mp4",
+      "signer": "08",
+      "recognition_id": "2455"
+    },
+    {
+      "id": "cn-265",
+      "term": "困",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "6514"
+      ],
+      "glosses": [
+        "瞌睡"
+      ],
+      "note": "掌心朝自己，张开五指向前握拳，同时低头闭眼",
+      "gloss": "瞌睡",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6514.mp4",
+      "signer": "05",
+      "recognition_id": "6514"
+    },
+    {
+      "id": "cn-266",
+      "term": "饿",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "4249"
+      ],
+      "glosses": [
+        "饿"
+      ],
+      "note": "饿",
+      "gloss": "饿",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4249.mp4",
+      "signer": "01",
+      "recognition_id": "4249"
+    },
+    {
+      "id": "cn-267",
+      "term": "渴",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "5807"
+      ],
+      "glosses": [
+        "渴"
+      ],
+      "note": "渴",
+      "gloss": "渴",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5807.mp4",
+      "signer": "01",
+      "recognition_id": "5807"
+    },
+    {
+      "id": "cn-268",
+      "term": "冷",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "6579"
+      ],
+      "glosses": [
+        "冬1-2"
+      ],
+      "note": "冬的第二种打法，表示寒冷",
+      "gloss": "冬",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6579.mp4",
+      "signer": "01",
+      "recognition_id": "6579"
+    },
+    {
+      "id": "cn-269",
+      "term": "热",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2899"
+      ],
+      "glosses": [
+        "热1-2"
+      ],
+      "note": "表示炎热，张开手指从额前向外抹",
+      "gloss": "热",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2899.mp4",
+      "signer": "01",
+      "recognition_id": "2899"
+    },
+    {
+      "id": "cn-270",
+      "term": "舒服",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2648"
+      ],
+      "glosses": [
+        "舒服"
+      ],
+      "note": "舒服",
+      "gloss": "舒服",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2648.mp4",
+      "signer": "01",
+      "recognition_id": "2648"
+    },
+    {
+      "id": "cn-271",
+      "term": "不舒服",
+      "category": "情绪描述",
+      "kind": "sequence",
+      "clips": [
+        "0927",
+        "2648"
+      ],
+      "glosses": [
+        "不",
+        "舒服"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "不 · 舒服",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0927-2648.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-272",
+      "term": "喜欢",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2462"
+      ],
+      "glosses": [
+        "喜欢"
+      ],
+      "note": "拇指食指弯曲，向下巴点两下并微微点头",
+      "gloss": "喜欢",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2462.mp4",
+      "signer": "01",
+      "recognition_id": "2462"
+    },
+    {
+      "id": "cn-273",
+      "term": "不喜欢",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "1201"
+      ],
+      "glosses": [
+        "不喜欢"
+      ],
+      "note": "拇指从嘴角向前下划两次并摇头，片中次数不清",
+      "gloss": "不喜欢",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1201.mp4",
+      "signer": "01",
+      "recognition_id": "1201"
+    },
+    {
+      "id": "cn-274",
+      "term": "爱",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "3672"
+      ],
+      "glosses": [
+        "爱"
+      ],
+      "note": "爱",
+      "gloss": "爱",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3672.mp4",
+      "signer": "02",
+      "recognition_id": "3672"
+    },
+    {
+      "id": "cn-275",
+      "term": "我爱你",
+      "category": "情绪描述",
+      "kind": "sequence",
+      "clips": [
+        "1928",
+        "3672",
+        "1925"
+      ],
+      "glosses": [
+        "我",
+        "爱",
+        "你"
+      ],
+      "note": "先指自己，右手轻抚左拇指，再指向对方",
+      "gloss": "我 · 爱 · 你",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1928-3672-1925.mp4",
+      "signer": "07",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-276",
+      "term": "想",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "4489"
+      ],
+      "glosses": [
+        "思想"
+      ],
+      "note": "表示思考，食指在太阳穴旁绕圈",
+      "gloss": "思想",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4489.mp4",
+      "signer": "01",
+      "recognition_id": "4489"
+    },
+    {
+      "id": "cn-277",
+      "term": "知道",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "6654"
+      ],
+      "glosses": [
+        "知道"
+      ],
+      "note": "食指在太阳穴旁点两下",
+      "gloss": "知道",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6654.mp4",
+      "signer": "05",
+      "recognition_id": "6654"
+    },
+    {
+      "id": "cn-278",
+      "term": "不知道",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "3147"
+      ],
+      "glosses": [
+        "不知道1-2"
+      ],
+      "note": "不知道",
+      "gloss": "不知道",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3147.mp4",
+      "signer": "01",
+      "recognition_id": "3147"
+    },
+    {
+      "id": "cn-279",
+      "term": "明白",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "6654"
+      ],
+      "glosses": [
+        "知道"
+      ],
+      "note": "同「知道」，食指在太阳穴旁点两下",
+      "gloss": "知道",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6654.mp4",
+      "signer": "05",
+      "recognition_id": "6654"
+    },
+    {
+      "id": "cn-280",
+      "term": "不明白",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "4639"
+      ],
+      "glosses": [
+        "不知道1-1"
+      ],
+      "note": "不知道，表示不懂",
+      "gloss": "不知道",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4639.mp4",
+      "signer": "06",
+      "recognition_id": "4639"
+    },
+    {
+      "id": "cn-281",
+      "term": "漂亮",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "4871"
+      ],
+      "glosses": [
+        "美"
+      ],
+      "note": "美",
+      "gloss": "美",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4871.mp4",
+      "signer": "01",
+      "recognition_id": "4871"
+    },
+    {
+      "id": "cn-282",
+      "term": "好",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2092"
+      ],
+      "glosses": [
+        "好"
+      ],
+      "note": "拇指竖起并保持，其余四指弯曲",
+      "gloss": "好",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2092.mp4",
+      "signer": "05",
+      "recognition_id": "2092"
+    },
+    {
+      "id": "cn-283",
+      "term": "坏",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "1688"
+      ],
+      "glosses": [
+        "坏"
+      ],
+      "note": "坏",
+      "gloss": "坏",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/1688.mp4",
+      "signer": "01",
+      "recognition_id": "1688"
+    },
+    {
+      "id": "cn-284",
+      "term": "是",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "0198"
+      ],
+      "glosses": [
+        "是"
+      ],
+      "note": "食指和中指相叠，指尖朝前上方，向下一顿",
+      "gloss": "是",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0198.mp4",
+      "signer": "01",
+      "recognition_id": "0198"
+    },
+    {
+      "id": "cn-285",
+      "term": "不是",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "3439"
+      ],
+      "glosses": [
+        "不是"
+      ],
+      "note": "食指和中指相叠，左右摇两下，片中次数不清",
+      "gloss": "不是",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3439.mp4",
+      "signer": "07",
+      "recognition_id": "3439"
+    },
+    {
+      "id": "cn-286",
+      "term": "有",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "4910"
+      ],
+      "glosses": [
+        "有"
+      ],
+      "note": "掌心朝上，食指内弯，片中次数不清",
+      "gloss": "有",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4910.mp4",
+      "signer": "01",
+      "recognition_id": "4910"
+    },
+    {
+      "id": "cn-287",
+      "term": "没有",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "0999"
+      ],
+      "glosses": [
+        "没有1-2"
+      ],
+      "note": "五指捏成圈，左右晃动",
+      "gloss": "没有",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0999.mp4",
+      "signer": "01",
+      "recognition_id": "0999"
+    },
+    {
+      "id": "cn-288",
+      "term": "可以",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "2498"
+      ],
+      "glosses": [
+        "可以"
+      ],
+      "note": "掌心向外立起，四指弯一下，配合肯定表情",
+      "gloss": "可以",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2498.mp4",
+      "signer": "01",
+      "recognition_id": "2498"
+    },
+    {
+      "id": "cn-289",
+      "term": "不可以",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "2958"
+      ],
+      "glosses": [
+        "不行2-1"
+      ],
+      "note": "表示外界禁止，食指向下甩",
+      "gloss": "不行",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2958.mp4",
+      "signer": "01",
+      "recognition_id": "2958"
+    },
+    {
+      "id": "cn-290",
+      "term": "会",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "5554"
+      ],
+      "glosses": [
+        "会"
+      ],
+      "note": "并指触额再向前伸，会议请查开会",
+      "gloss": "会",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5554.mp4",
+      "signer": "01",
+      "recognition_id": "5554"
+    },
+    {
+      "id": "cn-291",
+      "term": "不会",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "4639"
+      ],
+      "glosses": [
+        "不知道1-1"
+      ],
+      "note": "不知道，指不懂或不会做",
+      "gloss": "不知道",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/4639.mp4",
+      "signer": "06",
+      "recognition_id": "4639"
+    },
+    {
+      "id": "cn-292",
+      "term": "要",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "0317"
+      ],
+      "glosses": [
+        "要"
+      ],
+      "note": "掌心朝上向自己收一下，也可表示需要",
+      "gloss": "要",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0317.mp4",
+      "signer": "08",
+      "recognition_id": "0317"
+    },
+    {
+      "id": "cn-293",
+      "term": "不要",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "0927"
+      ],
+      "glosses": [
+        "不"
+      ],
+      "note": "不，表示别或勿",
+      "gloss": "不",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0927.mp4",
+      "signer": "01",
+      "recognition_id": "0927"
+    },
+    {
+      "id": "cn-294",
+      "term": "想要",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "0317"
+      ],
+      "glosses": [
+        "要"
+      ],
+      "note": "表示想得到，掌心向上收一下",
+      "gloss": "要",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0317.mp4",
+      "signer": "08",
+      "recognition_id": "0317"
+    },
+    {
+      "id": "cn-295",
+      "term": "不能",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "5877"
+      ],
+      "glosses": [
+        "不行2-2"
+      ],
+      "note": "表示自身条件不允许，小指向下甩",
+      "gloss": "不行",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5877.mp4",
+      "signer": "01",
+      "recognition_id": "5877"
+    },
+    {
+      "id": "cn-296",
+      "term": "能",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "2498"
+      ],
+      "glosses": [
+        "可以"
+      ],
+      "note": "表示能够，掌心向外，四指弯一下",
+      "gloss": "可以",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/2498.mp4",
+      "signer": "01",
+      "recognition_id": "2498"
+    },
+    {
+      "id": "cn-297",
+      "term": "请重复",
+      "category": "交流功能",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "5574"
+      ],
+      "glosses": [
+        "请",
+        "反复"
+      ],
+      "note": "词汇组合演示",
+      "gloss": "请 · 反复",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/3903-5574.mp4",
+      "signer": "01",
+      "recognition_id": ""
+    },
+    {
+      "id": "cn-298",
+      "term": "慢一点",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "0369"
+      ],
+      "glosses": [
+        "慢1-1"
+      ],
+      "note": "慢，表达速度缓慢",
+      "gloss": "慢",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0369.mp4",
+      "signer": "01",
+      "recognition_id": "0369"
+    },
+    {
+      "id": "cn-299",
+      "term": "快一点",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "0477"
+      ],
+      "glosses": [
+        "快"
+      ],
+      "note": "表示迅速，拇指和食指捏圈，快速向一侧划动",
+      "gloss": "快",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0477.mp4",
+      "signer": "04",
+      "recognition_id": "0477"
+    },
+    {
+      "id": "cn-300",
+      "term": "听不见",
+      "category": "交流功能",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少听不见的整词示范",
+      "gloss": "",
+      "video_status": "missing",
+      "review_status": "pending_signer_review",
+      "license_status": "",
+      "video_file": "",
+      "signer": "",
+      "recognition_id": ""
+    }
+  ]
+}

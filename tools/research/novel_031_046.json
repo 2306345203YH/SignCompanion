@@ -1,0 +1,11 @@
+{
+  "model_sha256": "5a13c8fba369684e388bf40d84da80d93da15d2d36c322d7a164411a8b79e0f4",
+  "total": 100,
+  "accepted": 3,
+  "comparison": 3,
+  "predictions": {
+    "9/4298": "5634",
+    "10/4298": "5634",
+    "10/4541": "2462"
+  }
+}

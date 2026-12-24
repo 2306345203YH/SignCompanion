@@ -1,0 +1,21 @@
+NationalCSL-DP, version 3. Credit to Siyuan Jing and the dataset contributors.
+Source: https://doi.org/10.6084/m9.figshare.27261843.v3
+Dataset paper: https://www.nature.com/articles/s41597-025-04986-x
+Project information: https://lise.lsnu.edu.cn/kxyj/dbxcg2.htm
+Image attribution: Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+This research prototype uses the public front and left camera sequences. Changes
+include selection and cropping in time, H.264 encoding at 6 frames per second
+for study, joining some isolated signs, Chinese labels and teaching notes.
+The NationalCSL-DP features in SignModel.bytes come from participants 1–8,
+including composite sequences for the greeting classifier.
+Left-view sources are listed in catalog/side_views.json. The left view of
+1188 uses participant 6 and the left view of 2092 uses participant 5.
+Each 9001 joins parts of 1925 and 2092 performed by participant 5.
+See catalog/sign_catalog_300.json for source ids, variants and annotations.
+Real people appear in the source footage. No endorsement or review is implied.
+Commercial distribution and personality rights have not been cleared.
+
+External streaming references: https://gysy.org.cn/dictionary
+Linked digital demonstrations are not bundled or covered by the license above.

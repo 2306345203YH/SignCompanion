@@ -1,0 +1,83 @@
+{
+  "old": "93e15bd15ac8d986ce9e98403eab69fd3f136f29b91b4405a7f914e7d0c89a93",
+  "source": "f945c79da35cbf292db048fc9de3dce53f43fae87a0d431e9d2dda9b07b1b00e",
+  "model": "5a13c8fba369684e388bf40d84da80d93da15d2d36c322d7a164411a8b79e0f4",
+  "people": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "groups": {
+    "background": {
+      "total": 1600,
+      "direct": 37,
+      "direct_hit": 0,
+      "pair": 43,
+      "pair_hit": 0,
+      "single": 10,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 1510
+    },
+    "contrast": {
+      "total": 128,
+      "direct": 1,
+      "direct_hit": 0,
+      "pair": 1,
+      "pair_hit": 0,
+      "single": 0,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 126
+    },
+    "extra": {
+      "total": 2304,
+      "direct": 59,
+      "direct_hit": 0,
+      "pair": 61,
+      "pair_hit": 0,
+      "single": 13,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 2171
+    },
+    "national": {
+      "total": 1888,
+      "direct": 1232,
+      "direct_hit": 1231,
+      "pair": 178,
+      "pair_hit": 174,
+      "single": 33,
+      "single_hit": 32,
+      "partial": 0,
+      "retry": 445
+    },
+    "other": {
+      "total": 688,
+      "direct": 4,
+      "direct_hit": 0,
+      "pair": 3,
+      "pair_hit": 0,
+      "single": 1,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 680
+    },
+    "robust": {
+      "total": 990,
+      "direct": 564,
+      "direct_hit": 560,
+      "pair": 76,
+      "pair_hit": 73,
+      "single": 17,
+      "single_hit": 17,
+      "partial": 0,
+      "retry": 333
+    }
+  }
+}

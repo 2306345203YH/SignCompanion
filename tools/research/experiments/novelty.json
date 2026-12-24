@@ -1,0 +1,164 @@
+[
+  {
+    "tag": "base",
+    "threshold": 0.0,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 69,
+    "unknown_accept": 634,
+    "hand_weight": 1
+  },
+  {
+    "tag": "gap",
+    "threshold": 0.08548826812615376,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 56,
+    "unknown_accept": 596,
+    "hand_weight": 1
+  },
+  {
+    "tag": "diff",
+    "threshold": 0.1885435910967784,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 56,
+    "unknown_accept": 553,
+    "hand_weight": 1
+  },
+  {
+    "tag": "first",
+    "threshold": 0.2808160013334948,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 72,
+    "unknown_accept": 600,
+    "hand_weight": 1
+  },
+  {
+    "tag": "energy",
+    "threshold": 0.5123514739046391,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 65,
+    "unknown_accept": 541,
+    "hand_weight": 1
+  },
+  {
+    "tag": "ratio",
+    "threshold": 1.4345426232100444,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 69,
+    "unknown_accept": 665,
+    "hand_weight": 1
+  },
+  {
+    "tag": "weighted",
+    "threshold": 0.1495243551306303,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 107,
+    "unknown_accept": 624,
+    "hand_weight": 1
+  },
+  {
+    "tag": "sim",
+    "threshold": 0.4068527515723017,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 81,
+    "unknown_accept": 998,
+    "hand_weight": 1
+  },
+  {
+    "tag": "consensus",
+    "threshold": 0.7039194589415947,
+    "top1": 1559,
+    "correct": 1353,
+    "wrong": 60,
+    "unknown_accept": 538,
+    "hand_weight": 1
+  },
+  {
+    "tag": "base",
+    "threshold": 0.0,
+    "top1": 1567,
+    "correct": 1387,
+    "wrong": 62,
+    "unknown_accept": 707,
+    "hand_weight": 0.5
+  },
+  {
+    "tag": "gap",
+    "threshold": 0.08170270153898515,
+    "top1": 1567,
+    "correct": 1353,
+    "wrong": 51,
+    "unknown_accept": 632,
+    "hand_weight": 0.5
+  },
+  {
+    "tag": "diff",
+    "threshold": 0.1851278965637148,
+    "top1": 1567,
+    "correct": 1353,
+    "wrong": 52,
+    "unknown_accept": 570,
+    "hand_weight": 0.5
+  },
+  {
+    "tag": "first",
+    "threshold": 0.27608666362884815,
+    "top1": 1567,
+    "correct": 1353,
+    "wrong": 70,
+    "unknown_accept": 627,
+    "hand_weight": 0.5
+  },
+  {
+    "tag": "energy",
+    "threshold": 0.5093793121429074,
+    "top1": 1567,
+    "correct": 1353,
+    "wrong": 63,
+    "unknown_accept": 532,
+    "hand_weight": 0.5
+  },
+  {
+    "tag": "ratio",
+    "threshold": 1.40089873370021,
+    "top1": 1567,
+    "correct": 1353,
+    "wrong": 59,
+    "unknown_accept": 715,
+    "hand_weight": 0.5
+  },
+  {
+    "tag": "weighted",
+    "threshold": 0.18341916097077376,
+    "top1": 1567,
+    "correct": 1353,
+    "wrong": 87,
+    "unknown_accept": 543,
+    "hand_weight": 0.5
+  },
+  {
+    "tag": "sim",
+    "threshold": 0.3705942694029756,
+    "top1": 1567,
+    "correct": 1353,
+    "wrong": 80,
+    "unknown_accept": 881,
+    "hand_weight": 0.5
+  },
+  {
+    "tag": "consensus",
+    "threshold": 0.6908750153226282,
+    "top1": 1567,
+    "correct": 1353,
+    "wrong": 60,
+    "unknown_accept": 557,
+    "hand_weight": 0.5
+  }
+]

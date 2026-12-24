@@ -1,0 +1,10958 @@
+{
+  "base": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      16,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 16,
+    "joined_wrong": 0,
+    "new_forms": [
+      16,
+      80
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 0,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 0,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      20,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 21,
+    "joined_wrong": 0,
+    "new_forms": [
+      13,
+      72
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 2,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 1,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      3,
+      3,
+      2,
+      2,
+      3,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut01": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      22,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 23,
+    "joined_wrong": 0,
+    "new_forms": [
+      15,
+      72
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 3,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 1,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      3,
+      4,
+      2,
+      2,
+      4,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      43,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 50,
+    "joined_wrong": 0,
+    "new_forms": [
+      44,
+      72
+    ],
+    "extras": 36,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 4,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 6,
+      "longB": 6,
+      "near": 4,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      6,
+      9,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut21": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      46,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 55,
+    "joined_wrong": 0,
+    "new_forms": [
+      49,
+      72
+    ],
+    "extras": 43,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 5,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      9,
+      10,
+      2,
+      8,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut12": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      50,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 59,
+    "joined_wrong": 0,
+    "new_forms": [
+      53,
+      72
+    ],
+    "extras": 47,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      57,
+      72
+    ],
+    "extras": 57,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      47,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 56,
+    "joined_wrong": 0,
+    "new_forms": [
+      50,
+      72
+    ],
+    "extras": 45,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peak": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      58,
+      72
+    ],
+    "extras": 53,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11+near": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      48,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 57,
+    "joined_wrong": 0,
+    "new_forms": [
+      45,
+      64
+    ],
+    "extras": 48,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11+peak": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      52,
+      64
+    ],
+    "extras": 61,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11+cut22": {
+    "top1": 1661,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      50,
+      64
+    ],
+    "extras": 57,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        3,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+cut11": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      43,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 50,
+    "joined_wrong": 0,
+    "new_forms": [
+      30,
+      56
+    ],
+    "extras": 37,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 4,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 6,
+      "longB": 6,
+      "near": 4,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      6,
+      9,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+near": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      48,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 57,
+    "joined_wrong": 0,
+    "new_forms": [
+      37,
+      56
+    ],
+    "extras": 45,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11+cut21+cut12": {
+    "top1": 1661,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      43,
+      56
+    ],
+    "extras": 57,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        3,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11+near+peak": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      46,
+      56
+    ],
+    "extras": 61,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "longA": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      43,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 49,
+    "joined_wrong": 0,
+    "new_forms": [
+      43,
+      72
+    ],
+    "extras": 36,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 6,
+      "longB": 6,
+      "near": 3,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      10,
+      0,
+      7,
+      10,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longB": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      38,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 42,
+    "joined_wrong": 0,
+    "new_forms": [
+      36,
+      72
+    ],
+    "extras": 30,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 3,
+      "cut22": 1,
+      "longA": 5,
+      "longB": 6,
+      "near": 3,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      7,
+      0,
+      4,
+      10,
+      2,
+      8,
+      5
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "longA+longB": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      44,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 51,
+    "joined_wrong": 0,
+    "new_forms": [
+      39,
+      64
+    ],
+    "extras": 39,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 4,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 6,
+      "longB": 6,
+      "near": 4,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      7,
+      10,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11+longA": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      49,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 58,
+    "joined_wrong": 0,
+    "new_forms": [
+      46,
+      64
+    ],
+    "extras": 47,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      9,
+      10,
+      3,
+      9,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11+longB": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      44,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 51,
+    "joined_wrong": 0,
+    "new_forms": [
+      39,
+      64
+    ],
+    "extras": 43,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 4,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 6,
+      "longB": 6,
+      "near": 4,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      6,
+      10,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peak+longA": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      53,
+      64
+    ],
+    "extras": 61,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peak+longB": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      53,
+      64
+    ],
+    "extras": 56,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+peak": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      45,
+      56
+    ],
+    "extras": 55,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+cut22": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      43,
+      56
+    ],
+    "extras": 57,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+longA": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      44,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 51,
+    "joined_wrong": 0,
+    "new_forms": [
+      31,
+      56
+    ],
+    "extras": 36,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 4,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 6,
+      "longB": 6,
+      "near": 4,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      7,
+      10,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+longB": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      41,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 47,
+    "joined_wrong": 0,
+    "new_forms": [
+      27,
+      56
+    ],
+    "extras": 35,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 5,
+      "longB": 6,
+      "near": 3,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      10,
+      0,
+      5,
+      10,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peakA": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      42,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 46,
+    "joined_wrong": 0,
+    "new_forms": [
+      46,
+      80
+    ],
+    "extras": 37,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 3,
+      "cut21": 5,
+      "cut22": 1,
+      "longA": 5,
+      "longB": 6,
+      "near": 3,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      7,
+      0,
+      6,
+      10,
+      3,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peakA+cut01+cut10": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      45,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 50,
+    "joined_wrong": 0,
+    "new_forms": [
+      36,
+      64
+    ],
+    "extras": 39,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 4,
+      "cut21": 5,
+      "cut22": 2,
+      "longA": 6,
+      "longB": 6,
+      "near": 4,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      7,
+      0,
+      7,
+      10,
+      3,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peakA+peak": {
+    "top1": 1660,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 55,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        3,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peakA+near": {
+    "top1": 1661,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      53,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 62,
+    "joined_wrong": 0,
+    "new_forms": [
+      56,
+      72
+    ],
+    "extras": 53,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      9
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        3,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peakB": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      49,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 58,
+    "joined_wrong": 0,
+    "new_forms": [
+      58,
+      80
+    ],
+    "extras": 48,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      8,
+      10,
+      2,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peakB+cut01+cut10": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      50,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 59,
+    "joined_wrong": 0,
+    "new_forms": [
+      45,
+      64
+    ],
+    "extras": 50,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peakB+peak": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 61,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peakB+near": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      52,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 61,
+    "joined_wrong": 0,
+    "new_forms": [
+      55,
+      72
+    ],
+    "extras": 55,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      2,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "before": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      44,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 50,
+    "joined_wrong": 0,
+    "new_forms": [
+      50,
+      80
+    ],
+    "extras": 39,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 4,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 5,
+      "longB": 5,
+      "near": 3,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      0,
+      7,
+      10,
+      4,
+      8,
+      7
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "before+cut01+cut10": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      48,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 56,
+    "joined_wrong": 0,
+    "new_forms": [
+      42,
+      64
+    ],
+    "extras": 42,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 6,
+      "longB": 6,
+      "near": 5,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      10,
+      0,
+      9,
+      10,
+      4,
+      8,
+      9
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "before+peak": {
+    "top1": 1660,
+    "single": [
+      1176,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 55,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        4,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "before+near": {
+    "top1": 1660,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      57,
+      72
+    ],
+    "extras": 54,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        4,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "after": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      53,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 62,
+    "joined_wrong": 0,
+    "new_forms": [
+      62,
+      80
+    ],
+    "extras": 56,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      3,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "after+cut01+cut10": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      53,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 62,
+    "joined_wrong": 0,
+    "new_forms": [
+      48,
+      64
+    ],
+    "extras": 56,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      3,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "after+peak": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 61,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "after+near": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      57,
+      72
+    ],
+    "extras": 58,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "flat": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      40,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 47,
+    "joined_wrong": 0,
+    "new_forms": [
+      47,
+      80
+    ],
+    "extras": 38,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 4,
+      "longB": 5,
+      "near": 4,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      0,
+      6,
+      10,
+      2,
+      7,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "flat+cut01+cut10": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      40,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 47,
+    "joined_wrong": 0,
+    "new_forms": [
+      33,
+      64
+    ],
+    "extras": 38,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 4,
+      "longB": 5,
+      "near": 4,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      0,
+      6,
+      10,
+      2,
+      7,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "flat+peak": {
+    "top1": 1660,
+    "single": [
+      1176,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 57,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        4,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "flat+near": {
+    "top1": 1661,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      51,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 60,
+    "joined_wrong": 0,
+    "new_forms": [
+      54,
+      72
+    ],
+    "extras": 52,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      10,
+      10,
+      3,
+      9,
+      9
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        3,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "keepA": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      50,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 58,
+    "joined_wrong": 0,
+    "new_forms": [
+      58,
+      80
+    ],
+    "extras": 57,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 5,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 6,
+      "longB": 6,
+      "near": 5,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        1,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      10,
+      0,
+      10,
+      10,
+      3,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "keepA+cut01+cut10": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      49,
+      64
+    ],
+    "extras": 57,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        1,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "keepA+peak": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 59,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        1,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "keepA+near": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      58,
+      72
+    ],
+    "extras": 58,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        1,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "keepB": {
+    "top1": 1660,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      53,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 62,
+    "joined_wrong": 0,
+    "new_forms": [
+      62,
+      80
+    ],
+    "extras": 53,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        3,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "keepB+cut01+cut10": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      49,
+      64
+    ],
+    "extras": 53,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "keepB+peak": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 56,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "keepB+near": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      58,
+      72
+    ],
+    "extras": 56,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "pause": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      51,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 60,
+    "joined_wrong": 0,
+    "new_forms": [
+      60,
+      80
+    ],
+    "extras": 53,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 5,
+      "longB": 5,
+      "near": 6,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      10,
+      9,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "pause+cut01+cut10": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      53,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 62,
+    "joined_wrong": 0,
+    "new_forms": [
+      48,
+      64
+    ],
+    "extras": 54,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "pause+peak": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      56,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 65,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 59,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 6
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      10,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "pause+near": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      57,
+      72
+    ],
+    "extras": 58,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "delayA": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      19,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 20,
+    "joined_wrong": 0,
+    "new_forms": [
+      20,
+      80
+    ],
+    "extras": 16,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 2,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      4,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "delayA+cut01+cut10": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      24,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 25,
+    "joined_wrong": 0,
+    "new_forms": [
+      9,
+      64
+    ],
+    "extras": 16,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 3,
+      "cut12": 1,
+      "cut21": 1,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      4,
+      2,
+      2,
+      4,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "delayA+peak": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      59,
+      72
+    ],
+    "extras": 55,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "delayA+near": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      47,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 56,
+    "joined_wrong": 0,
+    "new_forms": [
+      50,
+      72
+    ],
+    "extras": 46,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "delayB": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      25,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 26,
+    "joined_wrong": 0,
+    "new_forms": [
+      26,
+      80
+    ],
+    "extras": 20,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 5,
+      "cut12": 1,
+      "cut21": 1,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      3,
+      4,
+      0,
+      4,
+      4,
+      2,
+      6,
+      3
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "delayB+cut01+cut10": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      28,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 29,
+    "joined_wrong": 0,
+    "new_forms": [
+      13,
+      64
+    ],
+    "extras": 22,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 5,
+      "cut12": 1,
+      "cut21": 2,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      4,
+      2,
+      4,
+      4,
+      2,
+      6,
+      3
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "delayB+peak": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      58,
+      72
+    ],
+    "extras": 59,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "delayB+near": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      48,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 57,
+    "joined_wrong": 0,
+    "new_forms": [
+      51,
+      72
+    ],
+    "extras": 47,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peak#tight": {
+    "top1": 1660,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      29,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 30,
+    "joined_wrong": 0,
+    "new_forms": [
+      29,
+      72
+    ],
+    "extras": 23,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 4,
+      "cut12": 1,
+      "cut21": 3,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 4,
+      "near": 1,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      0,
+      6,
+      4,
+      2,
+      7,
+      5
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        3,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "near#tight": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      20,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 20,
+    "joined_wrong": 0,
+    "new_forms": [
+      20,
+      72
+    ],
+    "extras": 19,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 1,
+      "cut12": 1,
+      "cut21": 1,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 0,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      0,
+      3,
+      4,
+      2,
+      3,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11#tight": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      22,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 23,
+    "joined_wrong": 0,
+    "new_forms": [
+      20,
+      72
+    ],
+    "extras": 18,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 3,
+      "cut12": 1,
+      "cut21": 1,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      4,
+      0,
+      2,
+      4,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22#tight": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      33,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 38,
+    "joined_wrong": 0,
+    "new_forms": [
+      37,
+      72
+    ],
+    "extras": 29,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 5,
+      "cut12": 2,
+      "cut21": 4,
+      "cut22": 1,
+      "longA": 3,
+      "longB": 4,
+      "near": 2,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      3,
+      10,
+      0,
+      6,
+      4,
+      2,
+      6,
+      7
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak+cut11#tight": {
+    "top1": 1660,
+    "single": [
+      1175,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      37,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 41,
+    "joined_wrong": 0,
+    "new_forms": [
+      34,
+      64
+    ],
+    "extras": 32,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 5,
+      "cut12": 2,
+      "cut21": 5,
+      "cut22": 1,
+      "longA": 5,
+      "longB": 4,
+      "near": 3,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      3,
+      7,
+      0,
+      7,
+      8,
+      2,
+      7,
+      7
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        3,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peak#loose": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      33,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 38,
+    "joined_wrong": 0,
+    "new_forms": [
+      36,
+      72
+    ],
+    "extras": 36,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 5,
+      "cut12": 3,
+      "cut21": 5,
+      "cut22": 3,
+      "longA": 2,
+      "longB": 2,
+      "near": 2,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      0,
+      4,
+      5,
+      2,
+      9,
+      4
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near#loose": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      33,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 38,
+    "joined_wrong": 0,
+    "new_forms": [
+      36,
+      72
+    ],
+    "extras": 26,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 5,
+      "cut12": 3,
+      "cut21": 4,
+      "cut22": 1,
+      "longA": 3,
+      "longB": 3,
+      "near": 2,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      5,
+      10,
+      2,
+      4,
+      4,
+      2,
+      8,
+      3
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11#loose": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      30,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 33,
+    "joined_wrong": 0,
+    "new_forms": [
+      29,
+      72
+    ],
+    "extras": 20,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 4,
+      "cut12": 2,
+      "cut21": 3,
+      "cut22": 0,
+      "longA": 3,
+      "longB": 3,
+      "near": 2,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      7,
+      2,
+      3,
+      4,
+      2,
+      7,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22#loose": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      33,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 38,
+    "joined_wrong": 0,
+    "new_forms": [
+      35,
+      72
+    ],
+    "extras": 33,
+    "variants": {
+      "cut01": 7,
+      "cut10": 8,
+      "cut11": 4,
+      "cut12": 3,
+      "cut21": 5,
+      "cut22": 3,
+      "longA": 3,
+      "longB": 2,
+      "near": 2,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      1,
+      3,
+      6,
+      2,
+      9,
+      3
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak+cut11#loose": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      44,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 51,
+    "joined_wrong": 0,
+    "new_forms": [
+      42,
+      64
+    ],
+    "extras": 42,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 5,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 5,
+      "longB": 5,
+      "near": 4,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      6,
+      9,
+      3,
+      9,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak#active": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      50,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 58,
+    "joined_wrong": 0,
+    "new_forms": [
+      53,
+      72
+    ],
+    "extras": 52,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 6,
+      "longB": 5,
+      "near": 5,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      7,
+      10,
+      0,
+      10,
+      9,
+      3,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near#active": {
+    "top1": 1661,
+    "single": [
+      1171,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      45,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 54,
+    "joined_wrong": 0,
+    "new_forms": [
+      48,
+      72
+    ],
+    "extras": 41,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 6,
+      "longB": 5,
+      "near": 6,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      8,
+      9,
+      2,
+      9,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11#active": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      43,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 50,
+    "joined_wrong": 0,
+    "new_forms": [
+      44,
+      72
+    ],
+    "extras": 36,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 4,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 6,
+      "longB": 6,
+      "near": 4,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      6,
+      9,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22#active": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      52,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 61,
+    "joined_wrong": 0,
+    "new_forms": [
+      55,
+      72
+    ],
+    "extras": 56,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 5,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      9,
+      10,
+      3,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak+cut11#active": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      51,
+      64
+    ],
+    "extras": 59,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak#even": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      47,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 54,
+    "joined_wrong": 0,
+    "new_forms": [
+      49,
+      72
+    ],
+    "extras": 49,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 5,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 5,
+      "longB": 5,
+      "near": 4,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      5,
+      10,
+      0,
+      10,
+      10,
+      3,
+      9,
+      7
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near#even": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      45,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 53,
+    "joined_wrong": 0,
+    "new_forms": [
+      48,
+      72
+    ],
+    "extras": 37,
+    "variants": {
+      "cut01": 7,
+      "cut10": 8,
+      "cut11": 6,
+      "cut12": 5,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 6,
+      "longB": 6,
+      "near": 5,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      1,
+      8,
+      10,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11#even": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      32,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 36,
+    "joined_wrong": 0,
+    "new_forms": [
+      30,
+      72
+    ],
+    "extras": 25,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 3,
+      "cut22": 0,
+      "longA": 3,
+      "longB": 4,
+      "near": 3,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      7,
+      0,
+      5,
+      4,
+      2,
+      7,
+      3
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22#even": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      45,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 52,
+    "joined_wrong": 0,
+    "new_forms": [
+      48,
+      72
+    ],
+    "extras": 48,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 5,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 4,
+      "longB": 5,
+      "near": 4,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      5,
+      10,
+      0,
+      9,
+      10,
+      3,
+      9,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak+cut11#even": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      52,
+      64
+    ],
+    "extras": 56,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak#long": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      58,
+      72
+    ],
+    "extras": 53,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near#long": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      48,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 57,
+    "joined_wrong": 0,
+    "new_forms": [
+      51,
+      72
+    ],
+    "extras": 41,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 3
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      9,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      8
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11#long": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      37,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 41,
+    "joined_wrong": 0,
+    "new_forms": [
+      35,
+      72
+    ],
+    "extras": 27,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 4,
+      "cut21": 4,
+      "cut22": 0,
+      "longA": 5,
+      "longB": 5,
+      "near": 3,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      7,
+      0,
+      6,
+      4,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22#long": {
+    "top1": 1661,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      53,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 62,
+    "joined_wrong": 0,
+    "new_forms": [
+      57,
+      72
+    ],
+    "extras": 56,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      9
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak+cut11#long": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      55,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 64,
+    "joined_wrong": 0,
+    "new_forms": [
+      52,
+      64
+    ],
+    "extras": 58,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 7,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      5,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22@0.1": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      48,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 56,
+    "joined_wrong": 0,
+    "new_forms": [
+      51,
+      72
+    ],
+    "extras": 52,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 5,
+      "cut21": 6,
+      "cut22": 5,
+      "longA": 4,
+      "longB": 6,
+      "near": 5,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      10,
+      0,
+      9,
+      10,
+      2,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22@0.25": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      35,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 40,
+    "joined_wrong": 0,
+    "new_forms": [
+      38,
+      72
+    ],
+    "extras": 34,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 5,
+      "cut22": 2,
+      "longA": 2,
+      "longB": 4,
+      "near": 2,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      0,
+      6,
+      5,
+      2,
+      8,
+      5
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22@0.5": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      23,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 24,
+    "joined_wrong": 0,
+    "new_forms": [
+      24,
+      72
+    ],
+    "extras": 20,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 2,
+      "cut12": 1,
+      "cut21": 2,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      0,
+      3,
+      4,
+      2,
+      7,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22@1.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      21,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 22,
+    "joined_wrong": 0,
+    "new_forms": [
+      22,
+      72
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      2,
+      2,
+      3,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut22@2.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      17,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 18,
+    "joined_wrong": 0,
+    "new_forms": [
+      18,
+      72
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak@0.1": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      45,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 53,
+    "joined_wrong": 0,
+    "new_forms": [
+      49,
+      72
+    ],
+    "extras": 49,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 5,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 5,
+      "longB": 4,
+      "near": 5,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      0,
+      10,
+      9,
+      2,
+      9,
+      9
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peak@0.25": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      35,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 40,
+    "joined_wrong": 0,
+    "new_forms": [
+      38,
+      72
+    ],
+    "extras": 35,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 5,
+      "cut12": 3,
+      "cut21": 5,
+      "cut22": 3,
+      "longA": 2,
+      "longB": 4,
+      "near": 2,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      3,
+      10,
+      0,
+      6,
+      5,
+      2,
+      9,
+      5
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "peak@0.5": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      23,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 24,
+    "joined_wrong": 0,
+    "new_forms": [
+      24,
+      72
+    ],
+    "extras": 18,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 2,
+      "cut12": 1,
+      "cut21": 2,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      0,
+      3,
+      4,
+      2,
+      7,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak@1.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      20,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 21,
+    "joined_wrong": 0,
+    "new_forms": [
+      21,
+      72
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 1,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      3,
+      2,
+      2,
+      3,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "peak@2.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      17,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 18,
+    "joined_wrong": 0,
+    "new_forms": [
+      18,
+      72
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near@0.1": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      40,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 46,
+    "joined_wrong": 0,
+    "new_forms": [
+      43,
+      72
+    ],
+    "extras": 35,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 6,
+      "longB": 5,
+      "near": 3,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      10,
+      0,
+      6,
+      8,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "near@0.25": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      29,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 32,
+    "joined_wrong": 0,
+    "new_forms": [
+      30,
+      72
+    ],
+    "extras": 25,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 2,
+      "cut21": 3,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 3,
+      "near": 2,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      7,
+      0,
+      5,
+      4,
+      2,
+      7,
+      3
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near@0.5": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      23,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 24,
+    "joined_wrong": 0,
+    "new_forms": [
+      23,
+      72
+    ],
+    "extras": 17,
+    "variants": {
+      "cut01": 7,
+      "cut10": 8,
+      "cut11": 3,
+      "cut12": 1,
+      "cut21": 1,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      4,
+      1,
+      2,
+      4,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near@1.0": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      21,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 22,
+    "joined_wrong": 0,
+    "new_forms": [
+      21,
+      72
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      2,
+      2,
+      3,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "near@2.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      17,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 18,
+    "joined_wrong": 0,
+    "new_forms": [
+      17,
+      72
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11@0.1": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      35,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 39,
+    "joined_wrong": 0,
+    "new_forms": [
+      33,
+      72
+    ],
+    "extras": 26,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 4,
+      "cut22": 0,
+      "longA": 4,
+      "longB": 5,
+      "near": 3,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      7,
+      0,
+      5,
+      4,
+      2,
+      7,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11@0.25": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      26,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 29,
+    "joined_wrong": 0,
+    "new_forms": [
+      25,
+      72
+    ],
+    "extras": 22,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 4,
+      "cut12": 2,
+      "cut21": 3,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 2,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      7,
+      0,
+      3,
+      4,
+      2,
+      7,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11@0.5": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      25,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 26,
+    "joined_wrong": 0,
+    "new_forms": [
+      23,
+      72
+    ],
+    "extras": 17,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 3,
+      "cut12": 1,
+      "cut21": 1,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      4,
+      2,
+      2,
+      4,
+      2,
+      6,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11@1.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      18,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 19,
+    "joined_wrong": 0,
+    "new_forms": [
+      18,
+      72
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 1,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11@2.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      16,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 16,
+    "joined_wrong": 0,
+    "new_forms": [
+      16,
+      72
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 0,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 0,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11+peak@0.1": {
+    "top1": 1660,
+    "single": [
+      1174,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      54,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 63,
+    "joined_wrong": 0,
+    "new_forms": [
+      51,
+      64
+    ],
+    "extras": 55,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 7,
+      "cut12": 7,
+      "cut21": 6,
+      "cut22": 6,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 5
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      10,
+      10,
+      0,
+      10,
+      10,
+      4,
+      9,
+      10
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        2,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11+peak@0.25": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      49,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 58,
+    "joined_wrong": 0,
+    "new_forms": [
+      48,
+      64
+    ],
+    "extras": 49,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 6,
+      "cut21": 6,
+      "cut22": 4,
+      "longA": 6,
+      "longB": 6,
+      "near": 6,
+      "peak": 4
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      0,
+      10,
+      10,
+      2,
+      9,
+      9
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut11+peak@0.5": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      37,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 43,
+    "joined_wrong": 0,
+    "new_forms": [
+      36,
+      64
+    ],
+    "extras": 35,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 6,
+      "cut22": 3,
+      "longA": 3,
+      "longB": 4,
+      "near": 3,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      0,
+      5,
+      7,
+      2,
+      9,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11+peak@1.0": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      25,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 26,
+    "joined_wrong": 0,
+    "new_forms": [
+      23,
+      64
+    ],
+    "extras": 20,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 3,
+      "cut12": 1,
+      "cut21": 3,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      4,
+      0,
+      3,
+      4,
+      2,
+      7,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut11+peak@2.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      20,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 21,
+    "joined_wrong": 0,
+    "new_forms": [
+      20,
+      64
+    ],
+    "extras": 16,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 1,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      3,
+      2,
+      2,
+      3,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longA@0.1": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      38,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 7,
+    "joined": 42,
+    "joined_wrong": 0,
+    "new_forms": [
+      36,
+      72
+    ],
+    "extras": 32,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 6,
+      "cut12": 3,
+      "cut21": 4,
+      "cut22": 1,
+      "longA": 6,
+      "longB": 5,
+      "near": 3,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      6,
+      7,
+      0,
+      6,
+      8,
+      2,
+      8,
+      5
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longA@0.25": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      29,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 32,
+    "joined_wrong": 0,
+    "new_forms": [
+      30,
+      72
+    ],
+    "extras": 25,
+    "variants": {
+      "cut01": 7,
+      "cut10": 8,
+      "cut11": 5,
+      "cut12": 2,
+      "cut21": 3,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 3,
+      "near": 2,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      7,
+      1,
+      5,
+      4,
+      2,
+      7,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longA@0.5": {
+    "top1": 1661,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      24,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 27,
+    "joined_wrong": 0,
+    "new_forms": [
+      25,
+      72
+    ],
+    "extras": 17,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 3,
+      "cut12": 2,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 2,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      7,
+      2,
+      2,
+      4,
+      2,
+      6,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longA@1.0": {
+    "top1": 1660,
+    "single": [
+      1173,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      22,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 23,
+    "joined_wrong": 0,
+    "new_forms": [
+      22,
+      72
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 2,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      2,
+      2,
+      4,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longA@2.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      17,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 18,
+    "joined_wrong": 0,
+    "new_forms": [
+      18,
+      72
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longB@0.1": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      31,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 35,
+    "joined_wrong": 0,
+    "new_forms": [
+      30,
+      72
+    ],
+    "extras": 25,
+    "variants": {
+      "cut01": 7,
+      "cut10": 7,
+      "cut11": 4,
+      "cut12": 2,
+      "cut21": 3,
+      "cut22": 1,
+      "longA": 3,
+      "longB": 5,
+      "near": 3,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      5,
+      7,
+      0,
+      3,
+      8,
+      2,
+      7,
+      3
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "longB@0.25": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      26,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 29,
+    "joined_wrong": 0,
+    "new_forms": [
+      27,
+      72
+    ],
+    "extras": 21,
+    "variants": {
+      "cut01": 7,
+      "cut10": 8,
+      "cut11": 4,
+      "cut12": 2,
+      "cut21": 2,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 2,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      7,
+      1,
+      2,
+      4,
+      2,
+      7,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longB@0.5": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      22,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 23,
+    "joined_wrong": 0,
+    "new_forms": [
+      21,
+      72
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 2,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      2,
+      2,
+      4,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longB@1.0": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      22,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 23,
+    "joined_wrong": 0,
+    "new_forms": [
+      21,
+      72
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 2,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      4,
+      2,
+      2,
+      4,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        1,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "longB@2.0": {
+    "top1": 1661,
+    "single": [
+      1171,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      17,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 18,
+    "joined_wrong": 0,
+    "new_forms": [
+      18,
+      72
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        0,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        1,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+near@0.1": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 46,
+    "distinct": [
+      44,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 51,
+    "joined_wrong": 0,
+    "new_forms": [
+      32,
+      56
+    ],
+    "extras": 36,
+    "variants": {
+      "cut01": 7,
+      "cut10": 8,
+      "cut11": 6,
+      "cut12": 4,
+      "cut21": 6,
+      "cut22": 2,
+      "longA": 6,
+      "longB": 6,
+      "near": 4,
+      "peak": 2
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      8,
+      10,
+      1,
+      6,
+      10,
+      2,
+      8,
+      6
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        1,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+near@0.25": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      33,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 38,
+    "joined_wrong": 0,
+    "new_forms": [
+      20,
+      56
+    ],
+    "extras": 26,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 6,
+      "cut12": 2,
+      "cut21": 4,
+      "cut22": 1,
+      "longA": 2,
+      "longB": 4,
+      "near": 2,
+      "peak": 1
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      10,
+      2,
+      5,
+      4,
+      2,
+      7,
+      4
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+near@0.5": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      27,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 30,
+    "joined_wrong": 0,
+    "new_forms": [
+      12,
+      56
+    ],
+    "extras": 20,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 4,
+      "cut12": 2,
+      "cut21": 2,
+      "cut22": 0,
+      "longA": 2,
+      "longB": 2,
+      "near": 2,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      4,
+      7,
+      2,
+      3,
+      4,
+      2,
+      6,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+near@1.0": {
+    "top1": 1661,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      23,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 24,
+    "joined_wrong": 0,
+    "new_forms": [
+      7,
+      56
+    ],
+    "extras": 15,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 3,
+      "cut12": 1,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 1,
+      "longB": 2,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      3,
+      4,
+      2,
+      2,
+      4,
+      2,
+      5,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cut10+cut01+near@2.0": {
+    "top1": 1660,
+    "single": [
+      1172,
+      5,
+      0
+    ],
+    "negative": 0,
+    "background": 47,
+    "distinct": [
+      17,
+      69
+    ],
+    "false_greeting": 0,
+    "normal": 8,
+    "joined": 18,
+    "joined_wrong": 0,
+    "new_forms": [
+      1,
+      56
+    ],
+    "extras": 14,
+    "variants": {
+      "cut01": 8,
+      "cut10": 8,
+      "cut11": 1,
+      "cut12": 0,
+      "cut21": 0,
+      "cut22": 0,
+      "longA": 0,
+      "longB": 0,
+      "near": 1,
+      "peak": 0
+    },
+    "single_words": {
+      "1925": [
+        2,
+        0,
+        0
+      ],
+      "2092": [
+        1,
+        0,
+        0
+      ]
+    },
+    "by_signer": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      2
+    ],
+    "control": {
+      "reverse": [
+        0,
+        0
+      ],
+      "sameA": [
+        0,
+        0
+      ],
+      "sameB": [
+        1,
+        0
+      ]
+    },
+    "changes": {
+      "single": [
+        0,
+        0,
+        0
+      ],
+      "background": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

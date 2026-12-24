@@ -1,0 +1,156 @@
+{
+  "base": {
+    "inc": {
+      "total": 472,
+      "no_features": 12,
+      "top1": 414,
+      "top3": 447,
+      "accepted": 297,
+      "rejected": 175,
+      "rejection_rate": 0.3708,
+      "correct_accepted": 292,
+      "wrong_accepted": 5,
+      "precision": 0.9832,
+      "correct_output_rate": 0.6186
+    },
+    "out": 19,
+    "known_neg": 1,
+    "greeting": 2,
+    "pair": 45,
+    "includes": 45,
+    "outsidepair": 20,
+    "errors": [
+      "9/1925>5742",
+      "9/3386>2310",
+      "9/5575>6450",
+      "10/0963>1931",
+      "10/4489>6654"
+    ]
+  },
+  "candidate": {
+    "inc": {
+      "total": 472,
+      "no_features": 12,
+      "top1": 418,
+      "top3": 448,
+      "accepted": 304,
+      "rejected": 168,
+      "rejection_rate": 0.3559,
+      "correct_accepted": 300,
+      "wrong_accepted": 4,
+      "precision": 0.9868,
+      "correct_output_rate": 0.6356
+    },
+    "out": 20,
+    "known_neg": 1,
+    "greeting": 2,
+    "pair": 45,
+    "includes": 44,
+    "outsidepair": 18,
+    "errors": [
+      "9/1925>5742",
+      "9/3386>2310",
+      "9/5575>6450",
+      "10/0963>1931"
+    ]
+  },
+  "model": "d9ae6d4760a7216fa222be400b1e814653af442553003141835ce4fb496499b8",
+  "changed": [
+    [
+      9,
+      "1167",
+      "1167",
+      null
+    ],
+    [
+      9,
+      "1682",
+      null,
+      "1682"
+    ],
+    [
+      9,
+      "1747",
+      null,
+      "1747"
+    ],
+    [
+      9,
+      "4489",
+      null,
+      "4489"
+    ],
+    [
+      9,
+      "5554",
+      null,
+      "5554"
+    ],
+    [
+      9,
+      "6514",
+      null,
+      "6514"
+    ],
+    [
+      9,
+      "0694",
+      null,
+      "3672"
+    ],
+    [
+      10,
+      "0109",
+      null,
+      "0109"
+    ],
+    [
+      10,
+      "0145",
+      null,
+      "0145"
+    ],
+    [
+      10,
+      "0831",
+      null,
+      "0831"
+    ],
+    [
+      10,
+      "2102",
+      "2102",
+      null
+    ],
+    [
+      10,
+      "2229",
+      null,
+      "2229"
+    ],
+    [
+      10,
+      "4489",
+      "6654",
+      null
+    ],
+    [
+      10,
+      "4946",
+      null,
+      "4946"
+    ],
+    [
+      10,
+      "5554",
+      "5554",
+      null
+    ],
+    [
+      10,
+      "6645",
+      null,
+      "6645"
+    ]
+  ]
+}

@@ -1,0 +1,8 @@
+mode,person,target,group,previous,answer,score
+normal,10,4668,known,4668,----,0.5681052803993225
+mirror,9,4861,known,4861,----,0.3880044221878052
+tilt_right,9,4861,known,4861,----,0.6666287779808044
+tilt_right,10,4668,known,4668,----,0.5713613033294678
+tilt_left,9,4861,known,4861,----,0.6742960214614868
+tilt_left,10,4668,known,4668,----,0.5979081988334656
+tilt_left,10,4758,known,4758,----,0.3643006384372711

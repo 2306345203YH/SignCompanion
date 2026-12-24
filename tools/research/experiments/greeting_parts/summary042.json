@@ -1,0 +1,1439 @@
+{
+  "classifier": "b1b87ec009f3786e34da569cbefda428a47996599db9fcc368d2180fa4156869",
+  "folds": [
+    "b0d01f1c89c28efb51623c5041bb50c54d1b9c7ee661ed95d9961343fd4ef773",
+    "0979d69971cf141f5e1c003cca581aeae617f9089eeecdd09eb0ffbcc7586d19",
+    "727d070e72dde0ed095c46d425b61b2dba76384aea57d01cd77262d3110da8e6",
+    "11ebcd152f0743084060afd05bf96902e01a4b97cc9ab559ba8eeda0bb909093",
+    "1d8929cfb63eaa32e779260f70f8b0966633f8910596f3a5e4f9290f4b6543e3",
+    "928071659f0c1e144abb115ab8cab92613e8e781fb0aa029039dc61c21c31ea4",
+    "f49ffe13ad61b604dbc3342d0d27338479e9f76a6ecbfb21f4ad985df3b0944d",
+    "66d2e04fc2b06731dcd75221c445be57c8f1f2ae087c6e0060ef9f96a1c30613"
+  ],
+  "groups": {
+    "ambiguous": {
+      "total": 16,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "changes": {
+      "total": 80,
+      "before": 64,
+      "after": 64,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 11,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "first": {
+      "total": 3600,
+      "before": 21,
+      "after": 7,
+      "gained": 0,
+      "lost": 14,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "hello": {
+      "total": 8,
+      "before": 8,
+      "after": 8,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 2,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "last": {
+      "total": 3560,
+      "before": 100,
+      "after": 58,
+      "gained": 2,
+      "lost": 44,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "order": {
+      "total": 24,
+      "before": 0,
+      "after": 0,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "other": {
+      "total": 80,
+      "before": 58,
+      "after": 58,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 5,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "phrase": {
+      "total": 152,
+      "before": 0,
+      "after": 0,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "r_ambiguous": {
+      "total": 8,
+      "before": 1,
+      "after": 1,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "r_first": {
+      "total": 1664,
+      "before": 19,
+      "after": 9,
+      "gained": 1,
+      "lost": 11,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "r_hello": {
+      "total": 126,
+      "before": 37,
+      "after": 52,
+      "gained": 16,
+      "lost": 1,
+      "detail": {
+        "你好": 8,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "r_last": {
+      "total": 1648,
+      "before": 72,
+      "after": 31,
+      "gained": 0,
+      "lost": 41,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "r_pending": {
+      "total": 18,
+      "before": 0,
+      "after": 0,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "r_single": {
+      "total": 1680,
+      "before": 0,
+      "after": 0,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "r_time": {
+      "total": 8,
+      "before": 2,
+      "after": 2,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 2
+      }
+    },
+    "single": {
+      "total": 3616,
+      "before": 0,
+      "after": 0,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 0,
+        "晚上好": 0
+      }
+    },
+    "time": {
+      "total": 24,
+      "before": 16,
+      "after": 16,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 1,
+        "下午好": 2,
+        "晚上好": 3
+      }
+    },
+    "time_cut": {
+      "total": 24,
+      "before": 6,
+      "after": 6,
+      "gained": 0,
+      "lost": 0,
+      "detail": {
+        "你好": 0,
+        "早上好": 0,
+        "下午好": 1,
+        "晚上好": 0
+      }
+    }
+  },
+  "changes": [
+    {
+      "person": 1,
+      "group": "hello",
+      "key": "base",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "changes",
+      "key": "cut10",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "changes",
+      "key": "cut01",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "changes",
+      "key": "cut12",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "changes",
+      "key": "cut22",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "changes",
+      "key": "near",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "changes",
+      "key": "longA",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "changes",
+      "key": "longB",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "other",
+      "key": "peakB",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "other",
+      "key": "before",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "other",
+      "key": "after",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "other",
+      "key": "flat",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "other",
+      "key": "keepB",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "time",
+      "key": "晚上好",
+      "prompt": true,
+      "term": "晚上好"
+    },
+    {
+      "person": 1,
+      "group": "first",
+      "key": "1597",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "last",
+      "key": "4652",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "last",
+      "key": "5504",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "last",
+      "key": "5202",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "000",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "001",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "031",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "052",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "083",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_first",
+      "key": "113",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_time",
+      "key": "218",
+      "prompt": true,
+      "term": "晚上好"
+    },
+    {
+      "person": 1,
+      "group": "r_first",
+      "key": "226",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "239",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "243",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_first",
+      "key": "300",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "318",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "427",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "460",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "488",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "564",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "816",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "963",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_first",
+      "key": "795",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "475",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "016",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "040",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "067",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "088",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "085",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "360",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "210",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "447",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "824",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_last",
+      "key": "374",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 1,
+      "group": "r_hello",
+      "key": "001",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "r_hello",
+      "key": "002",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "r_hello",
+      "key": "201",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "r_hello",
+      "key": "202",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "r_hello",
+      "key": "211",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 1,
+      "group": "r_hello",
+      "key": "221",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "0369",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "first",
+      "key": "1325",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "3388",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "4946",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "5742",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "6593",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "2961",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "1686",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "5202",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "last",
+      "key": "5223",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "r_first",
+      "key": "226",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "r_last",
+      "key": "018",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "r_first",
+      "key": "253",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "r_hello",
+      "key": "111",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "r_hello",
+      "key": "121",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "r_hello",
+      "key": "211",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 2,
+      "group": "r_hello",
+      "key": "221",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "first",
+      "key": "1325",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "r_first",
+      "key": "226",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "r_first",
+      "key": "524",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "r_hello",
+      "key": "012",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "r_hello",
+      "key": "022",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "r_hello",
+      "key": "211",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "r_hello",
+      "key": "212",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "r_hello",
+      "key": "221",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 3,
+      "group": "r_hello",
+      "key": "222",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "time",
+      "key": "下午好",
+      "prompt": true,
+      "term": "下午好"
+    },
+    {
+      "person": 4,
+      "group": "time",
+      "key": "晚上好",
+      "prompt": true,
+      "term": "晚上好"
+    },
+    {
+      "person": 4,
+      "group": "last",
+      "key": "0831",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "first",
+      "key": "1325",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "last",
+      "key": "3388",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "time_cut",
+      "key": "3645",
+      "prompt": true,
+      "term": "下午好"
+    },
+    {
+      "person": 4,
+      "group": "last",
+      "key": "5373",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "last",
+      "key": "5736",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "last",
+      "key": "5742",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "last",
+      "key": "6593",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "r_first",
+      "key": "226",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "r_first",
+      "key": "795",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "r_first",
+      "key": "253",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "r_hello",
+      "key": "001",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 4,
+      "group": "r_hello",
+      "key": "002",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 4,
+      "group": "r_hello",
+      "key": "011",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "r_hello",
+      "key": "021",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "r_hello",
+      "key": "212",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 4,
+      "group": "r_hello",
+      "key": "222",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "hello",
+      "key": "base",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 5,
+      "group": "changes",
+      "key": "longA",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 5,
+      "group": "time",
+      "key": "早上好",
+      "prompt": true,
+      "term": "早上好"
+    },
+    {
+      "person": 5,
+      "group": "time",
+      "key": "下午好",
+      "prompt": true,
+      "term": "下午好"
+    },
+    {
+      "person": 5,
+      "group": "time",
+      "key": "晚上好",
+      "prompt": true,
+      "term": "晚上好"
+    },
+    {
+      "person": 5,
+      "group": "first",
+      "key": "1325",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "first",
+      "key": "1597",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "last",
+      "key": "2835",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "last",
+      "key": "4825",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "last",
+      "key": "6645",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "first",
+      "key": "6127",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "first",
+      "key": "6226",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "012",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_time",
+      "key": "218",
+      "prompt": true,
+      "term": "晚上好"
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "318",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "396",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "427",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "460",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "816",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "963",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "037",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "085",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "210",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "162",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 5,
+      "group": "r_last",
+      "key": "563",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 6,
+      "group": "first",
+      "key": "1325",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 6,
+      "group": "r_first",
+      "key": "226",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 6,
+      "group": "r_hello",
+      "key": "001",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "0109",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "1230",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "first",
+      "key": "1325",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "first",
+      "key": "1658",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "2676",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "2832",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "2853",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "4652",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "4825",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "first",
+      "key": "4871",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "4946",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "5513",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "5575",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "5736",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "5742",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "6149",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "6264",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "6593",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "2133",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "last",
+      "key": "5212",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "r_last",
+      "key": "204",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "r_last",
+      "key": "865",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "r_last",
+      "key": "210",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "r_hello",
+      "key": "012",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 7,
+      "group": "r_hello",
+      "key": "022",
+      "prompt": true,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "changes",
+      "key": "cut10",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 8,
+      "group": "changes",
+      "key": "cut11",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 8,
+      "group": "changes",
+      "key": "peak",
+      "prompt": true,
+      "term": "你好"
+    },
+    {
+      "person": 8,
+      "group": "first",
+      "key": "0396",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "last",
+      "key": "1887",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "last",
+      "key": "1996",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "last",
+      "key": "4946",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "last",
+      "key": "5373",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "last",
+      "key": "5504",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "last",
+      "key": "5742",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "first",
+      "key": "2961",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "last",
+      "key": "3547",
+      "prompt": false,
+      "term": ""
+    },
+    {
+      "person": 8,
+      "group": "last",
+      "key": "5212",
+      "prompt": false,
+      "term": ""
+    }
+  ],
+  "examples": {
+    "你好": {
+      "top": "9001",
+      "accepted": true,
+      "term": "你好"
+    },
+    "早上好": {
+      "top": "9001",
+      "accepted": true,
+      "term": "早上好"
+    },
+    "下午好": {
+      "top": "9001",
+      "accepted": true,
+      "term": "下午好"
+    },
+    "晚上好": {
+      "top": "9001",
+      "accepted": true,
+      "term": "晚上好"
+    },
+    "09": {
+      "top": "9001",
+      "accepted": false,
+      "term": ""
+    },
+    "10": {
+      "top": "9001",
+      "accepted": true,
+      "term": ""
+    }
+  },
+  "model": "3f7f0cbaded799dc941ddd79b5ac4e2e5d0fcc7cf0b6086c803b8186ca6adafa"
+}

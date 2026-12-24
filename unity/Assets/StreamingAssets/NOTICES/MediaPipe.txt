@@ -1,0 +1,22 @@
+MediaPipe Tasks Vision and Tasks Core 0.10.35
+Copyright The MediaPipe Authors. Apache License 2.0, see Apache-2.0.txt.
+https://github.com/google-ai-edge/mediapipe/tree/v0.10.35
+
+MediaPipe Android samples
+Copyright 2023 The TensorFlow Authors. All Rights Reserved.
+Apache License 2.0, see Apache-2.0.txt.
+https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/hand_landmarker/android
+https://github.com/google-ai-edge/mediapipe-samples/tree/main/examples/pose_landmarker/android
+HandTracker.java adapts task setup to Java, Unity RGBA frames, shared frame
+orientation, full-frame VIDEO pose tracking, shoulder-centered IMAGE hand
+detection on a worker, coordinate restoration and paired JNI results.
+
+Google MediaPipe Hand Landmarker Full, float16 version 1, Apache License 2.0
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+https://huggingface.co/litert-community/MediaPipe-HandLandmarker-Full
+SHA-256 fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1
+
+Google MediaPipe Pose Landmarker Lite, float16 version 1, Apache License 2.0
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Lite
+SHA-256 59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a

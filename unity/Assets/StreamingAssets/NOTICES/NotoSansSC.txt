@@ -1,0 +1,5 @@
+Noto Sans SC, The Noto Project Authors
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+A static Regular instance (wght=400) was generated from NotoSansSC[wght].ttf
+with fontTools. Licensed under SIL Open Font License 1.1.
+See NotoSansSC-OFL.txt for the copyright notice and full license.

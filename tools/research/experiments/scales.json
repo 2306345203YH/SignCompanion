@@ -1,0 +1,152 @@
+[
+  {
+    "name": "hand-scaled 0.3",
+    "top1": 1551,
+    "top3": 1718,
+    "accepted": 1392,
+    "correct": 1331,
+    "wrong": 61,
+    "false_accept": 23,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "hand-scaled 0.5",
+    "top1": 1567,
+    "top3": 1719,
+    "accepted": 1410,
+    "correct": 1348,
+    "wrong": 62,
+    "false_accept": 23,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "hand-scaled 1.0",
+    "top1": 1559,
+    "top3": 1709,
+    "accepted": 1422,
+    "correct": 1353,
+    "wrong": 69,
+    "false_accept": 27,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "hand-scaled 1.5",
+    "top1": 1546,
+    "top3": 1698,
+    "accepted": 1422,
+    "correct": 1349,
+    "wrong": 73,
+    "false_accept": 27,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "hand-scaled 2.0",
+    "top1": 1538,
+    "top3": 1693,
+    "accepted": 1420,
+    "correct": 1343,
+    "wrong": 77,
+    "false_accept": 26,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "hand-scaled 3.0",
+    "top1": 1521,
+    "top3": 1682,
+    "accepted": 1414,
+    "correct": 1324,
+    "wrong": 90,
+    "false_accept": 26,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "sum 28",
+    "top1": 1556,
+    "top3": 1711,
+    "accepted": 1431,
+    "correct": 1355,
+    "wrong": 76,
+    "false_accept": 22,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "sum 70",
+    "top1": 1556,
+    "top3": 1703,
+    "accepted": 1430,
+    "correct": 1353,
+    "wrong": 77,
+    "false_accept": 24,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "sum 140",
+    "top1": 1543,
+    "top3": 1699,
+    "accepted": 1393,
+    "correct": 1325,
+    "wrong": 68,
+    "false_accept": 22,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "sum 280",
+    "top1": 1539,
+    "top3": 1696,
+    "accepted": 1338,
+    "correct": 1283,
+    "wrong": 55,
+    "false_accept": 24,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "joint 28",
+    "top1": 1543,
+    "top3": 1704,
+    "accepted": 1412,
+    "correct": 1326,
+    "wrong": 86,
+    "false_accept": 17,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "joint 56",
+    "top1": 1559,
+    "top3": 1717,
+    "accepted": 1468,
+    "correct": 1378,
+    "wrong": 90,
+    "false_accept": 26,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "joint 140",
+    "top1": 1559,
+    "top3": 1715,
+    "accepted": 1466,
+    "correct": 1387,
+    "wrong": 79,
+    "false_accept": 27,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "joint 560",
+    "top1": 1549,
+    "top3": 1703,
+    "accepted": 1353,
+    "correct": 1299,
+    "wrong": 54,
+    "false_accept": 24,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "joint 1120",
+    "top1": 1534,
+    "top3": 1698,
+    "accepted": 1288,
+    "correct": 1247,
+    "wrong": 41,
+    "false_accept": 21,
+    "synthetic_ok": 8
+  }
+]

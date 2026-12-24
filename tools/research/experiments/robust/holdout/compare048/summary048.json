@@ -1,0 +1,881 @@
+{
+  "results048.csv": "c423d74c0d6b347c5ac8d84f0e8bef9ad4be793dc0b9f9e40a9f56435c774cc9",
+  "fresh048.csv": "def3d57af8db74ccb3ff383b71b21613fbc6dec565eac669c6b0f61c55d7402c",
+  "greetings048.csv": "8f492ca7ec5c079c24151eebe03ea5352a2f8fd94dd110bc2692e457c119441e",
+  "validation": {
+    "known_expanded": {
+      "n": 250,
+      "v047": {
+        "outputs": {
+          "correct": 125,
+          "retry": 100,
+          "compare": 22,
+          "suggest": 1,
+          "wrong": 2
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "correct": 125,
+          "retry": 100,
+          "compare": 22,
+          "suggest": 1,
+          "wrong": 2
+        },
+        "terms": {}
+      }
+    },
+    "outside_clean": {
+      "n": 172,
+      "v047": {
+        "outputs": {
+          "retry": 172
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 172
+        },
+        "terms": {}
+      }
+    },
+    "homonym": {
+      "n": 2,
+      "v047": {
+        "outputs": {
+          "retry": 2
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 2
+        },
+        "terms": {}
+      }
+    },
+    "same": {
+      "n": 8,
+      "v047": {
+        "outputs": {
+          "compare": 1,
+          "retry": 5,
+          "same_id": 1,
+          "suggest": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "compare": 1,
+          "retry": 5,
+          "same_id": 1,
+          "suggest": 1
+        },
+        "terms": {}
+      }
+    },
+    "outside": {
+      "n": 160,
+      "v047": {
+        "outputs": {
+          "retry": 151,
+          "false_accept": 9
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 151,
+          "false_accept": 9
+        },
+        "terms": {}
+      }
+    },
+    "th": {
+      "n": 40,
+      "v047": {
+        "outputs": {
+          "retry": 36,
+          "false_accept": 4
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 36,
+          "false_accept": 4
+        },
+        "terms": {}
+      }
+    },
+    "ix": {
+      "n": 40,
+      "v047": {
+        "outputs": {
+          "retry": 40
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 40
+        },
+        "terms": {}
+      }
+    },
+    "ixth": {
+      "n": 40,
+      "v047": {
+        "outputs": {
+          "retry": 40
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 40
+        },
+        "terms": {}
+      }
+    },
+    "neutral": {
+      "n": 40,
+      "v047": {
+        "outputs": {
+          "retry": 35,
+          "false_accept": 5
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 35,
+          "false_accept": 5
+        },
+        "terms": {}
+      }
+    }
+  },
+  "test": {
+    "known_expanded": {
+      "n": 125,
+      "v047": {
+        "outputs": {
+          "compare": 13,
+          "correct": 91,
+          "retry": 19,
+          "wrong": 1,
+          "suggest": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "compare": 13,
+          "correct": 91,
+          "retry": 19,
+          "wrong": 1,
+          "suggest": 1
+        },
+        "terms": {}
+      }
+    },
+    "outside_clean": {
+      "n": 86,
+      "v047": {
+        "outputs": {
+          "retry": 84,
+          "false_accept": 1,
+          "compare": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 84,
+          "false_accept": 1,
+          "compare": 1
+        },
+        "terms": {}
+      }
+    },
+    "homonym": {
+      "n": 1,
+      "v047": {
+        "outputs": {
+          "retry": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 1
+        },
+        "terms": {}
+      }
+    },
+    "same": {
+      "n": 4,
+      "v047": {
+        "outputs": {
+          "same_id": 2,
+          "compare": 1,
+          "retry": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "same_id": 2,
+          "compare": 1,
+          "retry": 1
+        },
+        "terms": {}
+      }
+    },
+    "outside": {
+      "n": 80,
+      "v047": {
+        "outputs": {
+          "retry": 69,
+          "compare": 3,
+          "false_accept": 7,
+          "suggest": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 69,
+          "compare": 3,
+          "false_accept": 7,
+          "suggest": 1
+        },
+        "terms": {}
+      }
+    },
+    "th": {
+      "n": 20,
+      "v047": {
+        "outputs": {
+          "retry": 15,
+          "compare": 1,
+          "false_accept": 3,
+          "suggest": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 15,
+          "compare": 1,
+          "false_accept": 3,
+          "suggest": 1
+        },
+        "terms": {}
+      }
+    },
+    "ix": {
+      "n": 20,
+      "v047": {
+        "outputs": {
+          "retry": 19,
+          "false_accept": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 19,
+          "false_accept": 1
+        },
+        "terms": {}
+      }
+    },
+    "ixth": {
+      "n": 20,
+      "v047": {
+        "outputs": {
+          "retry": 20
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 20
+        },
+        "terms": {}
+      }
+    },
+    "neutral": {
+      "n": 20,
+      "v047": {
+        "outputs": {
+          "retry": 15,
+          "false_accept": 3,
+          "compare": 2
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 15,
+          "false_accept": 3,
+          "compare": 2
+        },
+        "terms": {}
+      }
+    }
+  },
+  "total": {
+    "known_expanded": {
+      "n": 375,
+      "v047": {
+        "outputs": {
+          "correct": 216,
+          "retry": 119,
+          "compare": 35,
+          "suggest": 2,
+          "wrong": 3
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "correct": 216,
+          "retry": 119,
+          "compare": 35,
+          "suggest": 2,
+          "wrong": 3
+        },
+        "terms": {}
+      }
+    },
+    "outside_clean": {
+      "n": 258,
+      "v047": {
+        "outputs": {
+          "retry": 256,
+          "false_accept": 1,
+          "compare": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 256,
+          "false_accept": 1,
+          "compare": 1
+        },
+        "terms": {}
+      }
+    },
+    "homonym": {
+      "n": 3,
+      "v047": {
+        "outputs": {
+          "retry": 3
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 3
+        },
+        "terms": {}
+      }
+    },
+    "same": {
+      "n": 12,
+      "v047": {
+        "outputs": {
+          "compare": 2,
+          "retry": 6,
+          "same_id": 3,
+          "suggest": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "compare": 2,
+          "retry": 6,
+          "same_id": 3,
+          "suggest": 1
+        },
+        "terms": {}
+      }
+    },
+    "outside": {
+      "n": 240,
+      "v047": {
+        "outputs": {
+          "retry": 220,
+          "false_accept": 16,
+          "compare": 3,
+          "suggest": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 220,
+          "false_accept": 16,
+          "compare": 3,
+          "suggest": 1
+        },
+        "terms": {}
+      }
+    },
+    "th": {
+      "n": 60,
+      "v047": {
+        "outputs": {
+          "retry": 51,
+          "false_accept": 7,
+          "compare": 1,
+          "suggest": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 51,
+          "false_accept": 7,
+          "compare": 1,
+          "suggest": 1
+        },
+        "terms": {}
+      }
+    },
+    "ix": {
+      "n": 60,
+      "v047": {
+        "outputs": {
+          "retry": 59,
+          "false_accept": 1
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 59,
+          "false_accept": 1
+        },
+        "terms": {}
+      }
+    },
+    "ixth": {
+      "n": 60,
+      "v047": {
+        "outputs": {
+          "retry": 60
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 60
+        },
+        "terms": {}
+      }
+    },
+    "neutral": {
+      "n": 60,
+      "v047": {
+        "outputs": {
+          "retry": 50,
+          "false_accept": 8,
+          "compare": 2
+        },
+        "terms": {}
+      },
+      "v048": {
+        "outputs": {
+          "retry": 50,
+          "false_accept": 8,
+          "compare": 2
+        },
+        "terms": {}
+      }
+    }
+  },
+  "pairs": {
+    "hello": {
+      "raw": {
+        "n": 54,
+        "v047": {
+          "outputs": {
+            "9001": 30,
+            "retry": 22,
+            "compare": 2
+          },
+          "terms": {
+            "你好": 17
+          }
+        },
+        "v048": {
+          "outputs": {
+            "9001": 30,
+            "retry": 22,
+            "compare": 2
+          },
+          "terms": {
+            "你好": 23
+          }
+        }
+      },
+      "unique": {
+        "n": 36,
+        "v047": {
+          "outputs": {
+            "9001": 21,
+            "retry": 13,
+            "compare": 2
+          },
+          "terms": {
+            "你好": 12
+          }
+        },
+        "v048": {
+          "outputs": {
+            "9001": 21,
+            "retry": 13,
+            "compare": 2
+          },
+          "terms": {
+            "你好": 15
+          }
+        }
+      }
+    },
+    "prefix": {
+      "raw": {
+        "n": 378,
+        "v047": {
+          "outputs": {
+            "retry": 306,
+            "compare": 60,
+            "9001": 8,
+            "0477": 4
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 306,
+            "compare": 60,
+            "9001": 8,
+            "0477": 4
+          },
+          "terms": {}
+        }
+      },
+      "unique": {
+        "n": 232,
+        "v047": {
+          "outputs": {
+            "retry": 183,
+            "compare": 41,
+            "9001": 6,
+            "0477": 2
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 183,
+            "compare": 41,
+            "9001": 6,
+            "0477": 2
+          },
+          "terms": {}
+        }
+      }
+    },
+    "suffix": {
+      "raw": {
+        "n": 270,
+        "v047": {
+          "outputs": {
+            "retry": 255,
+            "9001": 6,
+            "compare": 6,
+            "2498": 2,
+            "2462": 1
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 255,
+            "9001": 6,
+            "compare": 6,
+            "2498": 2,
+            "2462": 1
+          },
+          "terms": {}
+        }
+      },
+      "unique": {
+        "n": 210,
+        "v047": {
+          "outputs": {
+            "retry": 200,
+            "9001": 4,
+            "compare": 4,
+            "2498": 1,
+            "2462": 1
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 200,
+            "9001": 4,
+            "compare": 4,
+            "2498": 1,
+            "2462": 1
+          },
+          "terms": {}
+        }
+      }
+    },
+    "order": {
+      "raw": {
+        "n": 162,
+        "v047": {
+          "outputs": {
+            "retry": 129,
+            "compare": 33
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 129,
+            "compare": 33
+          },
+          "terms": {}
+        }
+      },
+      "unique": {
+        "n": 120,
+        "v047": {
+          "outputs": {
+            "retry": 101,
+            "compare": 19
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 101,
+            "compare": 19
+          },
+          "terms": {}
+        }
+      }
+    },
+    "ambiguous": {
+      "raw": {
+        "n": 54,
+        "v047": {
+          "outputs": {
+            "retry": 43,
+            "9001": 3,
+            "compare": 8
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 43,
+            "9001": 3,
+            "compare": 8
+          },
+          "terms": {}
+        }
+      },
+      "unique": {
+        "n": 36,
+        "v047": {
+          "outputs": {
+            "retry": 28,
+            "9001": 3,
+            "compare": 5
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 28,
+            "9001": 3,
+            "compare": 5
+          },
+          "terms": {}
+        }
+      }
+    },
+    "time": {
+      "raw": {
+        "n": 54,
+        "v047": {
+          "outputs": {
+            "retry": 50,
+            "0968": 4
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 50,
+            "0968": 4
+          },
+          "terms": {}
+        }
+      },
+      "unique": {
+        "n": 36,
+        "v047": {
+          "outputs": {
+            "retry": 32,
+            "0968": 4
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 32,
+            "0968": 4
+          },
+          "terms": {}
+        }
+      }
+    },
+    "contrast": {
+      "raw": {
+        "n": 918,
+        "v047": {
+          "outputs": {
+            "retry": 783,
+            "compare": 107,
+            "9001": 17,
+            "2498": 2,
+            "0477": 4,
+            "2462": 1,
+            "0968": 4
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 783,
+            "compare": 107,
+            "9001": 17,
+            "2498": 2,
+            "0477": 4,
+            "2462": 1,
+            "0968": 4
+          },
+          "terms": {}
+        }
+      },
+      "unique": {
+        "n": 634,
+        "v047": {
+          "outputs": {
+            "retry": 544,
+            "compare": 69,
+            "9001": 13,
+            "2498": 1,
+            "0477": 2,
+            "2462": 1,
+            "0968": 4
+          },
+          "terms": {}
+        },
+        "v048": {
+          "outputs": {
+            "retry": 544,
+            "compare": 69,
+            "9001": 13,
+            "2498": 1,
+            "0477": 2,
+            "2462": 1,
+            "0968": 4
+          },
+          "terms": {}
+        }
+      }
+    },
+    "all": {
+      "raw": {
+        "n": 972,
+        "v047": {
+          "outputs": {
+            "9001": 47,
+            "retry": 805,
+            "compare": 109,
+            "2498": 2,
+            "0477": 4,
+            "2462": 1,
+            "0968": 4
+          },
+          "terms": {
+            "你好": 17
+          }
+        },
+        "v048": {
+          "outputs": {
+            "9001": 47,
+            "retry": 805,
+            "compare": 109,
+            "2498": 2,
+            "0477": 4,
+            "2462": 1,
+            "0968": 4
+          },
+          "terms": {
+            "你好": 23
+          }
+        }
+      },
+      "unique": {
+        "n": 670,
+        "v047": {
+          "outputs": {
+            "9001": 34,
+            "retry": 557,
+            "compare": 71,
+            "2498": 1,
+            "0477": 2,
+            "2462": 1,
+            "0968": 4
+          },
+          "terms": {
+            "你好": 12
+          }
+        },
+        "v048": {
+          "outputs": {
+            "9001": 34,
+            "retry": 557,
+            "compare": 71,
+            "2498": 1,
+            "0477": 2,
+            "2462": 1,
+            "0968": 4
+          },
+          "terms": {
+            "你好": 15
+          }
+        }
+      }
+    }
+  },
+  "changes": 6
+}

@@ -1,0 +1,6 @@
+.dependencies/
+wuli/
+__pycache__/
+mediapipe*.log
+bin/
+obj/

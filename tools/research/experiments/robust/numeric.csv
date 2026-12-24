@@ -1,0 +1,13 @@
+id,label_zh,label_en,term,catalog_id,recognition_id,review_status
+011,1,one,一,cn-114,5504,pending_signer_review
+016,2,two,二,cn-115,2694,pending_signer_review
+018,3,three,三,cn-116,2659,pending_signer_review
+030,0,zero,零,cn-113,4079,pending_signer_review
+037,5,five,五,cn-118,5513,pending_signer_review
+039,10,ten,十,cn-123,1658,pending_signer_review
+040,4,four,四,cn-117,2853,pending_signer_review
+057,6,six,六,cn-119,1230,pending_signer_review
+066,8,eight,八,cn-121,5575,pending_signer_review
+067,7,seven,七,cn-120,2676,pending_signer_review
+085,100,one hundred,百,cn-124,0831,pending_signer_review
+088,9,nine,九,cn-122,0145,pending_signer_review

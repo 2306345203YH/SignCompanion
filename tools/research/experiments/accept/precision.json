@@ -1,0 +1,31 @@
+{
+  "max_score_shift": 7.2485966139401725e-06,
+  "top1_changes": 0,
+  "0": {
+    "correct": 1217,
+    "wrong": 5,
+    "unknown": 140,
+    "negative": 0,
+    "greeting": 8,
+    "changed": 0,
+    "min_abs_margin": 1.1297971071244639e-05
+  },
+  "0.005": {
+    "correct": 1202,
+    "wrong": 4,
+    "unknown": 132,
+    "negative": 0,
+    "greeting": 8,
+    "changed": 0,
+    "min_abs_margin": 0.0001061971527159854
+  },
+  "0.01": {
+    "correct": 1190,
+    "wrong": 4,
+    "unknown": 124,
+    "negative": 0,
+    "greeting": 8,
+    "changed": 0,
+    "min_abs_margin": 7.593541487883361e-05
+  }
+}

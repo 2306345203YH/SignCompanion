@@ -1,0 +1,301 @@
+﻿id,term,category,kind,clips,glosses,note,gloss,video_status,review_status,license_status,video_file,signer,recognition_id
+cn-001,你好,问候礼貌,sequence,1925|2092,你|好,先指向对方，再竖起拇指,你 · 好,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1925-2092.mp4,05,9001
+cn-002,您好,问候礼貌,sequence,1925|2092,你|好,先指向对方，再竖起拇指,你 · 好,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1925-2092.mp4,05,9001
+cn-003,早上好,问候礼貌,sequence,1224|2092,早上1-1|好,五指撮合，向上划弧张开，再竖拇指,早上 · 好,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1224-2092.mp4,01,
+cn-004,下午好,问候礼貌,sequence,3645|2092,下午1-1|好,食指向下，五指张开再竖拇指,下午 · 好,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3645-2092.mp4,07,
+cn-005,晚上好,问候礼貌,sequence,1406|2092,晚上|好,四指向拇指合拢，再竖拇指,晚上 · 好,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1406-2092.mp4,01,
+cn-006,晚安,问候礼貌,sequence,1406|0264,晚上|安,四指合向拇指，再平掌下按,晚上 · 安,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1406-0264.mp4,01,
+cn-007,谢谢,问候礼貌,alias,1325,感谢,拇指向前弯动两次,感谢,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1325.mp4,05,1325
+cn-008,不客气,问候礼貌,sequence,5089|0927,客气|不,回应感谢，分词示范,客气 · 不,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5089-0927.mp4,01,
+cn-009,对不起,问候礼貌,alias,1902,抱歉,并指到额侧，再伸小指向胸前点几下,抱歉,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1902.mp4,07,1902
+cn-010,没关系,问候礼貌,exact,2009,没关系2-2,双手套环再拉开两次，表示不要紧,没关系,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2009.mp4,01,2009
+cn-011,请,问候礼貌,exact,3903,请,双掌朝上，同时移向一侧,请,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3903.mp4,01,3903
+cn-012,请问,问候礼貌,sequence,3903|5800,请|问,词汇组合演示,请 · 问,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3903-5800.mp4,01,
+cn-013,再见,问候礼貌,exact,4046,再见,举手，手掌向外左右挥动,再见,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4046.mp4,01,4046
+cn-014,回头见,问候礼貌,alias,4046,再见,再见，用于告别,再见,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4046.mp4,01,4046
+cn-015,欢迎,问候礼貌,exact,5816,欢迎1-2,欢迎来宾,欢迎,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5816.mp4,01,5816
+cn-016,恭喜,问候礼貌,alias,5128,庆祝,庆贺时双手作揖,庆祝,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5128.mp4,01,5128
+cn-017,祝福,问候礼貌,alias,1062,祝愿,作揖后，拇指和食指弯曲靠近下巴,祝愿,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1062.mp4,01,1062
+cn-018,辛苦了,问候礼貌,alias,0911,辛苦,慰劳对方，拳靠左臂，再到嘴边捻指,辛苦,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0911.mp4,01,0911
+cn-019,麻烦你,问候礼貌,alias,2133,麻烦,在嘴前弯指点动，用于请求帮忙,麻烦,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2133.mp4,01,2133
+cn-020,帮助,问候礼貌,exact,5094,帮助,双掌朝外，斜向前按两下,帮助,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5094.mp4,05,5094
+cn-021,请坐,问候礼貌,sequence,3903|2732,请|坐,词汇组合演示,请 · 坐,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3903-2732.mp4,01,
+cn-022,请进,问候礼貌,sequence,3903|1307,请|进,词汇组合演示,请 · 进,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3903-1307.mp4,01,
+cn-023,请慢走,问候礼貌,sequence,3903|0369|1887,请|慢|走,分词示范,请 · 慢 · 走,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3903-0369-1887.mp4,01,
+cn-024,打扰了,问候礼貌,alias,4923,打扰,打扰 · 用于礼貌地引起注意,打扰,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4923.mp4,01,4923
+cn-025,加油,问候礼貌,missing,,,缺少鼓劲的示范,,missing,pending_signer_review,,,,
+cn-026,生日快乐,问候礼貌,sequence,3441|5716,生日1-1|高兴,打完「生日」，双手掌心向上提两次,生日 · 高兴,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3441-5716.mp4,07,
+cn-027,我,人物关系,exact,1928,我,食指指向自己的胸口,我,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1928.mp4,07,1928
+cn-028,你,人物关系,exact,1925,你,手背向上，食指指向对方,你,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1925.mp4,05,1925
+cn-029,他,人物关系,exact,6450,他,伸食指指向侧方第三人，性别依语境,他,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6450.mp4,05,6450
+cn-030,她,人物关系,alias,6450,他,同「他」，伸食指指向侧方第三人,他,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6450.mp4,05,6450
+cn-031,我们,人物关系,exact,0488,我们,先指自己，再掌心朝下横着划半圈,我们,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0488.mp4,01,0488
+cn-032,你们,人物关系,exact,6571,你们,食指先指向对方，再并指横划半圈,你们,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6571.mp4,01,6571
+cn-033,他们,人物关系,exact,2441,他们,食指指向侧方，再并指掌心朝下，水平转半圈,他们,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2441.mp4,05,2441
+cn-034,自己,人物关系,exact,0225,自己,食指立在左胸旁，片中碰胸次数不清,自己,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0225.mp4,01,0225
+cn-035,家人,人物关系,alias,4441,家属,家属，指家庭成员,家属,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4441.mp4,01,4441
+cn-036,爸爸,人物关系,alias,0396,父亲,父亲，拇指贴近嘴唇,父亲,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0396.mp4,01,0396
+cn-037,妈妈,人物关系,alias,2832,母亲,母亲，食指竖起贴近嘴唇,母亲,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2832.mp4,01,2832
+cn-038,爷爷,人物关系,exact,6264,爷爷,爷爷,爷爷,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6264.mp4,01,6264
+cn-039,奶奶,人物关系,exact,3113,奶奶,奶奶,奶奶,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3113.mp4,01,3113
+cn-040,哥哥,人物关系,exact,4002,哥哥,哥哥,哥哥,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4002.mp4,01,4002
+cn-041,姐姐,人物关系,exact,3149,姐姐,姐姐,姐姐,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3149.mp4,01,3149
+cn-042,弟弟,人物关系,exact,4979,弟弟,弟弟,弟弟,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4979.mp4,01,4979
+cn-043,妹妹,人物关系,exact,2598,妹妹,妹妹,妹妹,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2598.mp4,01,2598
+cn-044,儿子,人物关系,exact,2748,儿子1-1,亲属称谓,儿子,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2748.mp4,01,2748
+cn-045,女儿,人物关系,exact,3784,女儿1-1,亲属称谓,女儿,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3784.mp4,01,3784
+cn-046,丈夫,人物关系,alias,4861,爱人,爱人，所指配偶依语境而定,爱人,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4861.mp4,01,4861
+cn-047,妻子,人物关系,alias,4861,爱人,爱人，所指配偶依语境而定,爱人,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4861.mp4,01,4861
+cn-048,朋友,人物关系,exact,5008,朋友,朋友,朋友,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5008.mp4,01,5008
+cn-049,同学,人物关系,exact,1104,同学1-1,学校同学,同学,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1104.mp4,01,1104
+cn-050,老师,人物关系,exact,1597,老师,老师,老师,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1597.mp4,01,1597
+cn-051,学生,人物关系,exact,0526,学生,左手竖起拇指，右手用小指外侧碰左手指背两次,学生,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0526.mp4,02,0526
+cn-052,家,日常生活,exact,5726,家,家,家,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5726.mp4,01,5726
+cn-053,房间,日常生活,alias,5726,家,双手搭成屋顶，房的含义,家,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5726.mp4,01,5726
+cn-054,客厅,日常生活,alias,5648,客户,双掌向上前后交替，再搭屋顶，与客户同形,客户,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5648.mp4,05,5648
+cn-055,卧室,日常生活,exact,0886,卧室,卧室,卧室,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0886.mp4,01,0886
+cn-056,厨房,日常生活,exact,3278,厨房,厨房,厨房,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3278.mp4,01,3278
+cn-057,卫生间,日常生活,alias,6149,厕所,拇指和食指弯曲，另三指直立，掌心朝前，左右轻晃,厕所,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6149.mp4,01,6149
+cn-058,门,日常生活,exact,2066,门,门,门,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2066.mp4,01,2066
+cn-059,窗,日常生活,exact,4668,窗,窗,窗,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4668.mp4,01,4668
+cn-060,桌子,日常生活,exact,2346,桌子,桌子,桌子,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2346.mp4,01,2346
+cn-061,椅子,日常生活,exact,5753,椅子,椅子,椅子,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5753.mp4,01,5753
+cn-062,床,日常生活,exact,1719,床,床,床,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1719.mp4,08,1719
+cn-063,衣服,日常生活,exact,2835,衣服,衣服,衣服,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2835.mp4,01,2835
+cn-064,鞋子,日常生活,alias,1836,鞋,鞋,鞋,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1836.mp4,01,1836
+cn-065,帽子,日常生活,exact,1769,帽子,帽子,帽子,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1769.mp4,01,1769
+cn-066,手机,日常生活,exact,4187,手机,手在耳旁做接听动作，也可指打手机,手机,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4187.mp4,01,4187
+cn-067,电脑,日常生活,alias,1376,计算机,计算机,计算机,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1376.mp4,01,1376
+cn-068,电视,日常生活,alias,6682,电视机,电视机,电视机,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6682.mp4,01,6682
+cn-069,钥匙,日常生活,exact,6513,钥匙,钥匙,钥匙,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6513.mp4,01,6513
+cn-070,书,日常生活,exact,2065,书,书,书,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2065.mp4,01,2065
+cn-071,笔,日常生活,exact,5373,笔,笔,笔,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5373.mp4,05,5373
+cn-072,纸,日常生活,exact,3374,纸,纸,纸,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3374.mp4,01,3374
+cn-073,水,日常生活,exact,1879,水1-1,食指尖贴下唇，表示少量水,水,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1879.mp4,01,1879
+cn-074,电,日常生活,alias,5130,闪电,闪电，词典同形义项含电,闪电,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5130.mp4,01,5130
+cn-075,灯,日常生活,alias,3299,电灯,五指朝下，先撮合再张开,电灯,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3299.mp4,01,3299
+cn-076,洗澡,日常生活,exact,6418,洗澡,五指张开，双手在胸前交替上下擦动,洗澡,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6418.mp4,01,6418
+cn-077,睡觉,日常生活,exact,3185,睡觉,手掌贴脸，头向手掌一侧轻靠，闭上眼睛,睡觉,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3185.mp4,05,3185
+cn-078,起床,日常生活,exact,3386,起床,左掌平托，右手伸拇指和小指，由平躺翻到立起,起床,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3386.mp4,01,3386
+cn-079,吃饭,日常生活,alias,3388,饭,食指和中指像筷子一样往嘴边拨,饭,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3388.mp4,01,3388
+cn-080,喝水,日常生活,alias,3504,喝,手像握住杯子，模拟喝水,喝,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3504.mp4,01,3504
+cn-081,休息,日常生活,exact,6105,休息,双手交叉贴胸，手背向外,休息,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6105.mp4,01,6105
+cn-082,今天,时间日期,exact,1770,今天,今天,今天,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1770.mp4,01,1770
+cn-083,昨天,时间日期,exact,4466,昨天,竖起食指向头侧后方划去,昨天,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4466.mp4,01,4466
+cn-084,明天,时间日期,exact,4542,明天,食指从太阳穴旁向前移,明天,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4542.mp4,01,4542
+cn-085,现在,时间日期,exact,6618,现在,双掌朝上，轻轻向下移,现在,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6618.mp4,01,6618
+cn-086,刚才,时间日期,exact,2187,刚才,捏指向后动两下，注意重复动作,刚才,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2187.mp4,01,2187
+cn-087,等会儿,时间日期,sequence,3735|6127,等|一会儿,词汇组合演示,等 · 一会儿,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3735-6127.mp4,01,
+cn-088,马上,时间日期,alias,0477,快,表示立刻，拇指和食指捏圈，快速向一侧划动,快,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0477.mp4,04,0477
+cn-089,早上,时间日期,exact,1224,早上1-1,清晨,早上,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1224.mp4,01,1224
+cn-090,中午,时间日期,exact,3382,中午1-1,正午,中午,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3382.mp4,01,3382
+cn-091,下午,时间日期,exact,3645,下午1-1,午后,下午,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3645.mp4,07,3645
+cn-092,晚上,时间日期,exact,1406,晚上,晚上,晚上,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1406.mp4,01,1406
+cn-093,半夜,时间日期,exact,4893,半夜,半夜,半夜,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4893.mp4,01,4893
+cn-094,星期一,时间日期,exact,0687,星期一1-1,左手立掌，右手食指碰左手掌心,星期一,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0687.mp4,01,0687
+cn-095,星期二,时间日期,online,,,公益手语 · 在线数字人示范,周二,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%BA%8C.mp4,,
+cn-096,星期三,时间日期,online,,,公益手语 · 在线数字人示范,周三,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%B8%89.mp4,,
+cn-097,星期四,时间日期,online,,,公益手语 · 在线数字人示范,周四,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E5%9B%9B.mp4,,
+cn-098,星期五,时间日期,online,,,公益手语 · 在线数字人示范,周五,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%BA%94.mp4,,
+cn-099,星期六,时间日期,online,,,公益手语 · 在线数字人示范,周六,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E5%85%AD.mp4,,
+cn-100,星期日,时间日期,online,,,公益手语 · 在线数字人示范,周日,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E6%97%A5.mp4,,
+cn-101,一月,时间日期,exact,3556,一月,左食指横伸，右食指在下方撇动,一月,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3556.mp4,01,3556
+cn-102,二月,时间日期,online,,,公益手语 · 在线数字人示范,二月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E4%BA%8C%E6%9C%88.mp4,,
+cn-103,三月,时间日期,online,,,公益手语 · 在线数字人示范,三月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E4%B8%89%E6%9C%88.mp4,,
+cn-104,四月,时间日期,online,,,公益手语 · 在线数字人示范,四月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%9B%9B%E6%9C%88.mp4,,
+cn-105,五月,时间日期,online,,,公益手语 · 在线数字人示范,五月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E4%BA%94%E6%9C%88.mp4,,
+cn-106,六月,时间日期,online,,,公益手语 · 在线数字人示范,六月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%85%AD%E6%9C%88.mp4,,
+cn-107,七月,时间日期,online,,,公益手语 · 在线数字人示范,七月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E4%B8%83%E6%9C%88.mp4,,
+cn-108,八月,时间日期,online,,,公益手语 · 在线数字人示范,八月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%85%AB%E6%9C%88.mp4,,
+cn-109,九月,时间日期,online,,,公益手语 · 在线数字人示范,九月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E4%B9%9D%E6%9C%88.mp4,,
+cn-110,十月,时间日期,online,,,公益手语 · 在线数字人示范,十月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%8D%81%E6%9C%88.mp4,,
+cn-111,十一月,时间日期,online,,,公益手语 · 在线数字人示范,十一月,online,pending_signer_review,External reference only,https://gysy.org.cn/uploads/dict_video/%E5%8D%81%E4%B8%80%E6%9C%88.mp4,,
+cn-112,十二月,时间日期,excerpt,5400,十二月,左手食指中指先叠再分，右食指在下方撇动,十二月,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5400.mp4,03,
+cn-113,零,数字颜色,alias,4079,0,数字0,0,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4079.mp4,01,4079
+cn-114,一,数字颜色,alias,5504,1,在身前竖起食指,1,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5504.mp4,01,5504
+cn-115,二,数字颜色,alias,2694,2,食指和中指分开，示范中两指向上,2,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2694.mp4,01,2694
+cn-116,三,数字颜色,alias,2659,3,中指、无名指和小指伸直分开，保持手形,3,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2659.mp4,01,2659
+cn-117,四,数字颜色,alias,2853,4,数字4,4,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2853.mp4,01,2853
+cn-118,五,数字颜色,alias,5513,5,示范中掌心向外，五指张开停住,5,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5513.mp4,01,5513
+cn-119,六,数字颜色,alias,1230,6,数字6,6,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1230.mp4,01,1230
+cn-120,七,数字颜色,alias,2676,7,数字7,7,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2676.mp4,01,2676
+cn-121,八,数字颜色,alias,5575,8,拇指和食指张开，其余三指收拢,8,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5575.mp4,01,5575
+cn-122,九,数字颜色,alias,0145,9,数字9,9,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0145.mp4,01,0145
+cn-123,十,数字颜色,alias,1658,10,食指和中指相叠停住，注意与「是」区分,10,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1658.mp4,01,1658
+cn-124,百,数字颜色,alias,0831,100,数字100，即一百,100,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0831.mp4,01,0831
+cn-125,千,数字颜色,exact,1996,千,伸出食指，在空中写千，表示一千,千,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1996.mp4,04,1996
+cn-126,第一,数字颜色,exact,4758,第一1-1,右食指碰左拇指再向上移,第一,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4758.mp4,01,4758
+cn-127,第二,数字颜色,alias,1226,其次,表示其次，右食指敲左食指尖,其次,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1226.mp4,01,1226
+cn-128,多少,数字颜色,alias,6304,数,问数量，掌心朝自己，五指分开，指尖交替点动,数,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6304.mp4,01,6304
+cn-129,几个,数字颜色,sequence,6304|3213,数|个,词汇组合演示,数 · 个,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6304-3213.mp4,01,
+cn-130,全部,数字颜色,alias,3587,都,双手向下划弧，掌心转向上，手腕靠拢,都,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3587.mp4,01,3587
+cn-131,一半,数字颜色,alias,2692,半,半,半,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2692.mp4,01,2692
+cn-132,红色,数字颜色,alias,5855,红,红,红,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5855.mp4,01,5855
+cn-133,黄色,数字颜色,alias,6343,黄1-1,黄，选用第一种打法,黄,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6343.mp4,01,6343
+cn-134,蓝色,数字颜色,alias,6645,蓝1-2,蓝，选用第二种打法,蓝,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6645.mp4,05,6645
+cn-135,绿色,数字颜色,alias,2533,茶,茶，词典同形义项含绿,茶,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2533.mp4,01,2533
+cn-136,黑色,数字颜色,alias,4027,黑,黑,黑,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4027.mp4,01,4027
+cn-137,白色,数字颜色,alias,4485,白,白,白,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4485.mp4,01,4485
+cn-138,灰色,数字颜色,exact,3910,灰色,灰色,灰色,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3910.mp4,01,3910
+cn-139,橙色,数字颜色,exact,6369,橙色,橙色,橙色,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6369.mp4,01,6369
+cn-140,紫色,数字颜色,alias,5736,紫,紫,紫,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5736.mp4,01,5736
+cn-141,粉色,数字颜色,alias,4851,粉红色,粉红色,粉红色,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4851.mp4,01,4851
+cn-142,棕色,数字颜色,alias,5239,咖啡色,咖啡色,咖啡色,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5239.mp4,01,5239
+cn-143,这里,地点出行,exact,4652,这里,在身前向下指点两次,这里,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4652.mp4,01,4652
+cn-144,那里,地点出行,exact,5742,那里,食指朝所指地点点两下，中间稍收回,那里,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5742.mp4,05,5742
+cn-145,哪里,地点出行,alias,0109,什么,竖起食指左右摆动，配合疑问表情，和“什么”同形,什么,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0109.mp4,07,0109
+cn-146,家里,地点出行,alias,5726,家,家，指住所,家,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5726.mp4,01,5726
+cn-147,学校,地点出行,exact,1251,学校,学校,学校,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1251.mp4,01,1251
+cn-148,医院,地点出行,exact,1284,医院,拇指和食指在额前交叉，再用双手搭成屋顶,医院,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1284.mp4,01,1284
+cn-149,商店,地点出行,exact,4303,商店,商店,商店,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4303.mp4,01,4303
+cn-150,超市,地点出行,exact,1823,超市,超市,超市,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1823.mp4,01,1823
+cn-151,市场,地点出行,exact,4897,市场,市场,市场,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4897.mp4,01,4897
+cn-152,银行,地点出行,exact,3789,银行,银行,银行,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3789.mp4,01,3789
+cn-153,车站,地点出行,exact,5894,车站,转方向盘后两指立在掌上，指汽车站,车站,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5894.mp4,01,5894
+cn-154,机场,地点出行,exact,4066,机场,机场,机场,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4066.mp4,01,4066
+cn-155,公园,地点出行,exact,2838,公园,公园,公园,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2838.mp4,01,2838
+cn-156,厕所,地点出行,exact,6149,厕所,拇指和食指弯曲，另三指直立，掌心朝前，左右轻晃,厕所,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6149.mp4,01,6149
+cn-157,办公室,地点出行,exact,0226,办公室,办公室,办公室,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0226.mp4,01,0226
+cn-158,教室,地点出行,exact,6488,教室,教室,教室,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6488.mp4,01,6488
+cn-159,图书馆,地点出行,exact,5466,图书馆,图书馆,图书馆,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5466.mp4,01,5466
+cn-160,餐厅,地点出行,alias,2492,食堂,食堂，指用餐场所,食堂,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2492.mp4,01,2492
+cn-161,饭店,地点出行,alias,2492,食堂,食堂，指用餐场所,食堂,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2492.mp4,01,2492
+cn-162,城市,地点出行,alias,5650,市1-1,市，选用直辖市的打法,市,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5650.mp4,01,5650
+cn-163,乡村,地点出行,alias,1664,农村,农村,农村,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1664.mp4,01,1664
+cn-164,北京,地点出行,exact,6593,北京,北京,北京,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6593.mp4,01,6593
+cn-165,上海,地点出行,exact,5678,上海,上海,上海,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5678.mp4,01,5678
+cn-166,地铁,地点出行,exact,2979,地铁,地铁,地铁,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2979.mp4,03,2979
+cn-167,公交车,地点出行,exact,5314,公交车,公交车,公交车,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5314.mp4,01,5314
+cn-168,汽车,地点出行,exact,2776,汽车1-1,汽车或驾驶,汽车,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2776.mp4,01,2776
+cn-169,出租车,地点出行,exact,1383,出租车,出租车,出租车,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1383.mp4,01,1383
+cn-170,自行车,地点出行,exact,3887,自行车1-1,骑自行车,自行车,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3887.mp4,01,3887
+cn-171,走路,地点出行,alias,1887,走,食指和中指向下，交替向前走,走,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1887.mp4,01,1887
+cn-172,回家,地点出行,exact,0869,回家1-1,向外挥手再搭屋顶，表示即将回家,回家,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0869.mp4,01,0869
+cn-173,学习,学习工作,exact,4462,学习1-1,学习知识,学习,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4462.mp4,01,4462
+cn-174,工作,学习工作,exact,2130,工作1-1,先搭工字再碰拳，也可表示上班,工作,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2130.mp4,01,2130
+cn-175,上班,学习工作,exact,3670,上班1-2,先向上指，再用右拳敲左拳,上班,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3670.mp4,01,3670
+cn-176,下班,学习工作,exact,0158,下班1-1,先向下指，再用右拳敲左拳,下班,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0158.mp4,01,0158
+cn-177,开会,学习工作,exact,5060,开会,开会,开会,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5060.mp4,01,5060
+cn-178,作业,学习工作,exact,5651,作业,作业,作业,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5651.mp4,01,5651
+cn-179,考试,学习工作,exact,1962,考试1-2,测验,考试,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1962.mp4,08,1962
+cn-180,答案,学习工作,exact,0090,答案,答案,答案,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0090.mp4,01,0090
+cn-181,问题,学习工作,alias,4825,问号,问号，表示疑问,问号,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4825.mp4,01,4825
+cn-182,练习,学习工作,exact,0253,练习,练习,练习,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0253.mp4,01,0253
+cn-183,读书,学习工作,exact,5142,读书,读书,读书,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5142.mp4,01,5142
+cn-184,写字,学习工作,exact,1270,写字,写字,写字,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1270.mp4,01,1270
+cn-185,看书,学习工作,alias,5142,读书,读书，表示阅读,读书,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5142.mp4,01,5142
+cn-186,听课,学习工作,sequence,4691|1395,听|课,词汇组合演示,听 · 课,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4691-1395.mp4,01,
+cn-187,同事,学习工作,exact,1830,同事,食中指分开向前，再用右拳轻击左拳,同事,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1830.mp4,04,1830
+cn-188,老板,学习工作,exact,4946,老板,老板,老板,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4946.mp4,01,4946
+cn-189,公司,学习工作,exact,4904,公司,公司,公司,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4904.mp4,01,4904
+cn-190,时间表,学习工作,sequence,3429|0921,时间|表格,右食指向下转，双手搭成方格，右手下移,时间 · 表格,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3429-0921.mp4,02,
+cn-191,计划,学习工作,exact,5634,计划,计划,计划,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5634.mp4,01,5634
+cn-192,完成,学习工作,exact,5291,完成,双掌立起，指尖向拇指收拢，再向下甩开,完成,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5291.mp4,07,5291
+cn-193,开始,学习工作,exact,3308,开始,开始,开始,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3308.mp4,01,3308
+cn-194,结束,学习工作,alias,5291,完成,同「完成」，双掌立起，收指后向下甩开,完成,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5291.mp4,07,5291
+cn-195,重要,学习工作,alias,1779,重2-2,食指伸直，拇指收在食指根部，手背向下落到掌上,重,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1779.mp4,07,1779
+cn-196,容易,学习工作,exact,0963,容易,拇指伸出，食指在太阳穴旁向下弯两次,容易,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0963.mp4,02,0963
+cn-197,困难,学习工作,exact,0701,困难1-1,艰难,困难,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0701.mp4,01,0701
+cn-198,需要,学习工作,exact,5610,需要1-1,掌心向上，向自己轻收两下,需要,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5610.mp4,05,5610
+cn-199,办法,学习工作,exact,4729,办法,办法,办法,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4729.mp4,01,4729
+cn-200,机会,学习工作,exact,2173,机会,机会,机会,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2173.mp4,01,2173
+cn-201,休假,学习工作,alias,6105,休息,同「休息」，双手交叉贴胸,休息,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6105.mp4,01,6105
+cn-202,培训,学习工作,exact,5218,培训,培训,培训,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5218.mp4,01,5218
+cn-203,米饭,食物购物,alias,5954,米2-1,米，指米饭或粮食,米,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5954.mp4,01,5954
+cn-204,面条,食物购物,exact,2828,面条1-1,面条,面条,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2828.mp4,01,2828
+cn-205,馒头,食物购物,exact,2806,馒头1-1,馒头,馒头,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2806.mp4,01,2806
+cn-206,包子,食物购物,exact,6664,包子,包子,包子,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6664.mp4,04,6664
+cn-207,饺子,食物购物,exact,2908,饺子,饺子,饺子,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2908.mp4,01,2908
+cn-208,面包,食物购物,exact,2985,面包,面包,面包,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2985.mp4,01,2985
+cn-209,鸡蛋,食物购物,exact,1747,鸡蛋,鸡蛋,鸡蛋,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1747.mp4,01,1747
+cn-210,鸡肉,食物购物,sequence,0021|4270,鸡|肉,词汇组合演示,鸡 · 肉,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0021-4270.mp4,01,
+cn-211,牛肉,食物购物,sequence,5912|4270,牛|肉,词汇组合演示,牛 · 肉,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5912-4270.mp4,01,
+cn-212,鱼,食物购物,exact,0300,鱼,鱼,鱼,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0300.mp4,01,0300
+cn-213,蔬菜,食物购物,sequence,0356|0356,菜|菜,撮指上移并张开，做两次。示范重复同一段,菜 · 菜,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0356-0356.mp4,02,
+cn-214,水果,食物购物,exact,0165,水果,水果,水果,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0165.mp4,01,0165
+cn-215,苹果,食物购物,exact,0514,苹果,苹果,苹果,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0514.mp4,01,0514
+cn-216,香蕉,食物购物,exact,6195,香蕉,香蕉,香蕉,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6195.mp4,01,6195
+cn-217,橙子,食物购物,exact,3368,橙子,橙子,橙子,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3368.mp4,01,3368
+cn-218,牛奶,食物购物,exact,0968,牛奶,牛奶,牛奶,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0968.mp4,01,0968
+cn-219,咖啡,食物购物,exact,5353,咖啡,咖啡,咖啡,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5353.mp4,01,5353
+cn-220,茶,食物购物,exact,2533,茶,茶,茶,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2533.mp4,01,2533
+cn-221,饭,食物购物,exact,3388,饭,表示进餐，用两指往嘴边拨,饭,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3388.mp4,01,3388
+cn-222,菜,食物购物,exact,0356,菜,五指撮合，指尖朝上，手稍抬起时张开,菜,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0356.mp4,02,0356
+cn-223,早餐,食物购物,sequence,1224|3388,早上1-1|饭,词汇组合演示,早上 · 饭,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1224-3388.mp4,01,
+cn-224,午餐,食物购物,sequence,3382|3388,中午1-1|饭,词汇组合演示,中午 · 饭,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3382-3388.mp4,01,
+cn-225,晚餐,食物购物,sequence,1406|3388,晚上|饭,词汇组合演示,晚上 · 饭,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1406-3388.mp4,01,
+cn-226,买,食物购物,exact,3993,买,右手背轻拍左掌，再向自己收回,买,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3993.mp4,01,3993
+cn-227,卖,食物购物,exact,6254,卖,右手背轻拍左掌，再向外送出,卖,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6254.mp4,01,6254
+cn-228,价格,食物购物,exact,5421,价格,问价先表示钱，再用五指交替点动表示多少,价格,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5421.mp4,01,5421
+cn-229,便宜,食物购物,exact,3553,便宜,便宜,便宜,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3553.mp4,01,3553
+cn-230,贵,食物购物,exact,5051,贵,拇指和食指先靠拢，落到另一手掌上时张开,贵,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5051.mp4,07,5051
+cn-231,钱,食物购物,exact,3505,钱,左拇指和食指捏圈，右食指点一下左拇指,钱,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3505.mp4,01,3505
+cn-232,付款,食物购物,sequence,3505|2961,钱|给,先表示钱，再掌心向上向前送,钱 · 给,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3505-2961.mp4,01,
+cn-233,健康,健康安全,exact,2229,健康,健康,健康,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2229.mp4,01,2229
+cn-234,生病,健康安全,alias,3153,病,左掌朝上，右手并指按左手腕内侧,病,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3153.mp4,07,3153
+cn-235,感冒,健康安全,exact,1404,感冒,拇指和食指张开，对着鼻子向下甩两次,感冒,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1404.mp4,05,1404
+cn-236,发烧,健康安全,exact,0461,发烧,发烧,发烧,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0461.mp4,01,0461
+cn-237,咳嗽,健康安全,exact,4240,咳嗽,咳嗽,咳嗽,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4240.mp4,01,4240
+cn-238,疼,健康安全,alias,1682,疼痛1-1,拇指和食指相捏，在嘴边左右晃，做出难受的表情,疼痛,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1682.mp4,05,1682
+cn-239,头,健康安全,exact,1931,头,食指指一下头部,头,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1931.mp4,02,1931
+cn-240,眼睛,健康安全,alias,4235,眼,眼,眼,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4235.mp4,01,4235
+cn-241,耳朵,健康安全,alias,1314,耳,耳,耳,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1314.mp4,01,1314
+cn-242,鼻子,健康安全,alias,2488,鼻,鼻,鼻,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2488.mp4,08,2488
+cn-243,嘴,健康安全,alias,1167,口,张口，食指沿嘴部绕一圈,口,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1167.mp4,01,1167
+cn-244,手,健康安全,exact,2502,手,手,手,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2502.mp4,01,2502
+cn-245,脚,健康安全,exact,4073,脚1-1,脚,脚,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4073.mp4,01,4073
+cn-246,身体,健康安全,exact,2386,身体,双掌贴胸，一起向下移一次,身体,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2386.mp4,01,2386
+cn-247,医生,健康安全,exact,2102,医生,拇指和食指在额前交叉成十字,医生,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2102.mp4,04,2102
+cn-248,护士,健康安全,exact,5166,护士,护士,护士,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5166.mp4,01,5166
+cn-249,药,健康安全,exact,5984,药,拇指和食指捏圈，从嘴边移向喉部,药,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5984.mp4,01,5984
+cn-250,小心,健康安全,exact,2420,小心,先捏拇指和小指，再用双手比心,小心,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2420.mp4,01,2420
+cn-251,危险,健康安全,exact,2310,危险1-1,左食指朝前，右手伸拇指和小指，小指抵住左食指左右摆动,危险,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2310.mp4,05,2310
+cn-252,安全,健康安全,exact,3188,安全,安全,安全,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3188.mp4,01,3188
+cn-253,报警,健康安全,exact,2308,报警,双掌上下相对，从嘴前向前上方移，再在额前开合手指,报警,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2308.mp4,01,2308
+cn-254,救命,健康安全,missing,,,缺少准确的求救示范,,missing,pending_signer_review,,,,
+cn-255,口罩,健康安全,exact,3946,口罩,口罩,口罩,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3946.mp4,01,3946
+cn-256,急救,健康安全,exact,0439,急救,急救,急救,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0439.mp4,01,0439
+cn-257,伤口,健康安全,exact,6084,伤口,伤口,伤口,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6084.mp4,01,6084
+cn-258,高兴,情绪描述,exact,5716,高兴,掌心向上，双手同时上提两次,高兴,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5716.mp4,07,5716
+cn-259,开心,情绪描述,alias,5716,高兴,同「高兴」，双手掌心向上，同时上提两次,高兴,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5716.mp4,07,5716
+cn-260,难过,情绪描述,alias,0881,难受,伤心时低头，手虚握拳在胸前绕一圈,难受,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0881.mp4,04,0881
+cn-261,生气,情绪描述,alias,4444,愤怒,愤怒,愤怒,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4444.mp4,01,4444
+cn-262,害怕,情绪描述,alias,1188,危险1-2,五指弯曲朝胸前按动，注意惊惧表情,危险,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1188.mp4,05,1188
+cn-263,紧张,情绪描述,exact,6363,紧张,紧张,紧张,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6363.mp4,01,6363
+cn-264,累,情绪描述,exact,2455,累,右拳往左肘窝处捶一下，头偏向一旁,累,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2455.mp4,08,2455
+cn-265,困,情绪描述,alias,6514,瞌睡,掌心朝自己，张开五指向前握拳，同时低头闭眼,瞌睡,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6514.mp4,05,6514
+cn-266,饿,情绪描述,exact,4249,饿,饿,饿,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4249.mp4,01,4249
+cn-267,渴,情绪描述,exact,5807,渴,渴,渴,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5807.mp4,01,5807
+cn-268,冷,情绪描述,alias,6579,冬1-2,冬的第二种打法，表示寒冷,冬,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6579.mp4,01,6579
+cn-269,热,情绪描述,exact,2899,热1-2,表示炎热，张开手指从额前向外抹,热,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2899.mp4,01,2899
+cn-270,舒服,情绪描述,exact,2648,舒服,舒服,舒服,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2648.mp4,01,2648
+cn-271,不舒服,情绪描述,sequence,0927|2648,不|舒服,词汇组合演示,不 · 舒服,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0927-2648.mp4,01,
+cn-272,喜欢,情绪描述,exact,2462,喜欢,拇指食指弯曲，向下巴点两下并微微点头,喜欢,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2462.mp4,01,2462
+cn-273,不喜欢,情绪描述,exact,1201,不喜欢,拇指从嘴角向前下划两次并摇头，片中次数不清,不喜欢,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1201.mp4,01,1201
+cn-274,爱,情绪描述,exact,3672,爱,爱,爱,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3672.mp4,02,3672
+cn-275,我爱你,情绪描述,sequence,1928|3672|1925,我|爱|你,先指自己，右手轻抚左拇指，再指向对方,我 · 爱 · 你,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1928-3672-1925.mp4,07,
+cn-276,想,情绪描述,alias,4489,思想,表示思考，食指在太阳穴旁绕圈,思想,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4489.mp4,01,4489
+cn-277,知道,情绪描述,exact,6654,知道,食指在太阳穴旁点两下,知道,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6654.mp4,05,6654
+cn-278,不知道,情绪描述,exact,3147,不知道1-2,不知道,不知道,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3147.mp4,01,3147
+cn-279,明白,情绪描述,alias,6654,知道,同「知道」，食指在太阳穴旁点两下,知道,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/6654.mp4,05,6654
+cn-280,不明白,情绪描述,alias,4639,不知道1-1,不知道，表示不懂,不知道,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4639.mp4,06,4639
+cn-281,漂亮,情绪描述,alias,4871,美,美,美,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4871.mp4,01,4871
+cn-282,好,情绪描述,exact,2092,好,拇指竖起并保持，其余四指弯曲,好,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2092.mp4,05,2092
+cn-283,坏,情绪描述,exact,1688,坏,坏,坏,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/1688.mp4,01,1688
+cn-284,是,交流功能,exact,0198,是,食指和中指相叠，指尖朝前上方，向下一顿,是,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0198.mp4,01,0198
+cn-285,不是,交流功能,exact,3439,不是,食指和中指相叠，左右摇两下，片中次数不清,不是,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3439.mp4,07,3439
+cn-286,有,交流功能,exact,4910,有,掌心朝上，食指内弯，片中次数不清,有,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4910.mp4,01,4910
+cn-287,没有,交流功能,exact,0999,没有1-2,五指捏成圈，左右晃动,没有,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0999.mp4,01,0999
+cn-288,可以,交流功能,exact,2498,可以,掌心向外立起，四指弯一下，配合肯定表情,可以,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2498.mp4,01,2498
+cn-289,不可以,交流功能,alias,2958,不行2-1,表示外界禁止，食指向下甩,不行,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2958.mp4,01,2958
+cn-290,会,交流功能,exact,5554,会,并指触额再向前伸，会议请查开会,会,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5554.mp4,01,5554
+cn-291,不会,交流功能,alias,4639,不知道1-1,不知道，指不懂或不会做,不知道,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/4639.mp4,06,4639
+cn-292,要,交流功能,exact,0317,要,掌心朝上向自己收一下，也可表示需要,要,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0317.mp4,08,0317
+cn-293,不要,交流功能,alias,0927,不,不，表示别或勿,不,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0927.mp4,01,0927
+cn-294,想要,交流功能,alias,0317,要,表示想得到，掌心向上收一下,要,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0317.mp4,08,0317
+cn-295,不能,交流功能,alias,5877,不行2-2,表示自身条件不允许，小指向下甩,不行,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/5877.mp4,01,5877
+cn-296,能,交流功能,alias,2498,可以,表示能够，掌心向外，四指弯一下,可以,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/2498.mp4,01,2498
+cn-297,请重复,交流功能,sequence,3903|5574,请|反复,词汇组合演示,请 · 反复,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/3903-5574.mp4,01,
+cn-298,慢一点,交流功能,alias,0369,慢1-1,慢，表达速度缓慢,慢,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0369.mp4,01,0369
+cn-299,快一点,交流功能,alias,0477,快,表示迅速，拇指和食指捏圈，快速向一侧划动,快,reference,pending_signer_review,NationalCSL-DP v3 / research preview,CSL/0477.mp4,04,0477
+cn-300,听不见,交流功能,missing,,,缺少听不见的整词示范,,missing,pending_signer_review,,,,

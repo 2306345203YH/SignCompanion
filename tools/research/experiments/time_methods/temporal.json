@@ -1,0 +1,263 @@
+[
+  {
+    "name": "base",
+    "top1": 1559,
+    "top3": 1709,
+    "correct": 978,
+    "wrong": 6,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "gak1.0 t15",
+    "top1": 1435,
+    "top3": 1644,
+    "correct": 56,
+    "wrong": 0,
+    "negative": 0,
+    "greeting": 0
+  },
+  {
+    "name": "blend1.0 t15",
+    "top1": 1504,
+    "top3": 1704,
+    "correct": 106,
+    "wrong": 0,
+    "negative": 0,
+    "greeting": 0
+  },
+  {
+    "name": "gak1.0 t70",
+    "top1": 1526,
+    "top3": 1693,
+    "correct": 1017,
+    "wrong": 16,
+    "negative": 2,
+    "greeting": 6
+  },
+  {
+    "name": "blend1.0 t70",
+    "top1": 1543,
+    "top3": 1702,
+    "correct": 1034,
+    "wrong": 16,
+    "negative": 2,
+    "greeting": 7
+  },
+  {
+    "name": "gak1.0 t280",
+    "top1": 1554,
+    "top3": 1706,
+    "correct": 1114,
+    "wrong": 16,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "blend1.0 t280",
+    "top1": 1561,
+    "top3": 1708,
+    "correct": 1103,
+    "wrong": 15,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "gak1.0 t560",
+    "top1": 1551,
+    "top3": 1702,
+    "correct": 1079,
+    "wrong": 11,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "blend1.0 t560",
+    "top1": 1558,
+    "top3": 1702,
+    "correct": 1039,
+    "wrong": 10,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "dtw1.0 p0 a0.25",
+    "top1": 1562,
+    "top3": 1709,
+    "correct": 983,
+    "wrong": 5,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "dtw1.0 p0 a0.5",
+    "top1": 1559,
+    "top3": 1710,
+    "correct": 986,
+    "wrong": 5,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "dtw1.0 p0 a0.75",
+    "top1": 1559,
+    "top3": 1711,
+    "correct": 990,
+    "wrong": 5,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "dtw1.0 p0.8 a0.25",
+    "top1": 1562,
+    "top3": 1709,
+    "correct": 980,
+    "wrong": 5,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "dtw1.0 p0.8 a0.5",
+    "top1": 1561,
+    "top3": 1709,
+    "correct": 982,
+    "wrong": 5,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "dtw1.0 p0.8 a0.75",
+    "top1": 1560,
+    "top3": 1709,
+    "correct": 982,
+    "wrong": 5,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "gak0.5 t15",
+    "top1": 1452,
+    "top3": 1663,
+    "correct": 160,
+    "wrong": 0,
+    "negative": 0,
+    "greeting": 0
+  },
+  {
+    "name": "blend0.5 t15",
+    "top1": 1510,
+    "top3": 1706,
+    "correct": 315,
+    "wrong": 0,
+    "negative": 0,
+    "greeting": 3
+  },
+  {
+    "name": "gak0.5 t70",
+    "top1": 1545,
+    "top3": 1715,
+    "correct": 1070,
+    "wrong": 21,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "blend0.5 t70",
+    "top1": 1551,
+    "top3": 1719,
+    "correct": 1070,
+    "wrong": 20,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "gak0.5 t280",
+    "top1": 1568,
+    "top3": 1720,
+    "correct": 1100,
+    "wrong": 14,
+    "negative": 4,
+    "greeting": 8
+  },
+  {
+    "name": "blend0.5 t280",
+    "top1": 1572,
+    "top3": 1723,
+    "correct": 1069,
+    "wrong": 11,
+    "negative": 4,
+    "greeting": 8
+  },
+  {
+    "name": "gak0.5 t560",
+    "top1": 1568,
+    "top3": 1714,
+    "correct": 1037,
+    "wrong": 9,
+    "negative": 5,
+    "greeting": 8
+  },
+  {
+    "name": "blend0.5 t560",
+    "top1": 1569,
+    "top3": 1714,
+    "correct": 1011,
+    "wrong": 8,
+    "negative": 5,
+    "greeting": 8
+  },
+  {
+    "name": "dtw0.5 p0 a0.25",
+    "top1": 1570,
+    "top3": 1718,
+    "correct": 976,
+    "wrong": 6,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "dtw0.5 p0 a0.5",
+    "top1": 1569,
+    "top3": 1718,
+    "correct": 982,
+    "wrong": 5,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "dtw0.5 p0 a0.75",
+    "top1": 1571,
+    "top3": 1718,
+    "correct": 991,
+    "wrong": 5,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "dtw0.5 p0.8 a0.25",
+    "top1": 1568,
+    "top3": 1718,
+    "correct": 968,
+    "wrong": 6,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "dtw0.5 p0.8 a0.5",
+    "top1": 1570,
+    "top3": 1718,
+    "correct": 968,
+    "wrong": 6,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "dtw0.5 p0.8 a0.75",
+    "top1": 1571,
+    "top3": 1718,
+    "correct": 969,
+    "wrong": 5,
+    "negative": 3,
+    "greeting": 8
+  }
+]

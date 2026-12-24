@@ -1,0 +1,527 @@
+{
+  "source": "2f94a26c59a7d344933777a7bac64025d59f176c5efb3f2d009892ca49f03c5e",
+  "tests": {
+    "position": {
+      "front": [
+        4,
+        2
+      ],
+      "robust": [
+        4,
+        5
+      ],
+      "total": 15,
+      "you_as_there": 8
+    },
+    "arm": {
+      "front": [
+        4,
+        7
+      ],
+      "robust": [
+        6,
+        6
+      ],
+      "total": 23,
+      "you_as_there": 6
+    },
+    "motion": {
+      "front": [
+        5,
+        5
+      ],
+      "robust": [
+        6,
+        3
+      ],
+      "total": 19,
+      "you_as_there": 5
+    },
+    "finger": {
+      "front": [
+        6,
+        4
+      ],
+      "robust": [
+        4,
+        5
+      ],
+      "total": 19,
+      "you_as_there": 6
+    },
+    "shape": {
+      "front": [
+        6,
+        6
+      ],
+      "robust": [
+        7,
+        8
+      ],
+      "total": 27,
+      "you_as_there": 3
+    },
+    "combined": {
+      "front": [
+        3,
+        6
+      ],
+      "robust": [
+        6,
+        7
+      ],
+      "total": 22,
+      "you_as_there": 7
+    }
+  },
+  "rows": [
+    {
+      "person": 1,
+      "code": "1925",
+      "n": 5,
+      "measured": 2,
+      "x": -0.21319903433322906,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 1,
+      "code": "5742",
+      "n": 5,
+      "measured": 3,
+      "x": -0.5186629891395569,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "5742",
+      "combined": "1925"
+    },
+    {
+      "person": 1,
+      "code": "005",
+      "n": 10,
+      "measured": 10,
+      "x": -0.2846727967262268,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 1,
+      "code": "239",
+      "n": 11,
+      "measured": 11,
+      "x": -0.3296429514884949,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "5742",
+      "combined": "1925"
+    },
+    {
+      "person": 2,
+      "code": "1925",
+      "n": 4,
+      "measured": 3,
+      "x": -0.2815585136413574,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 2,
+      "code": "5742",
+      "n": 5,
+      "measured": 4,
+      "x": -0.2612810432910919,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "5742",
+      "shape": "1925",
+      "combined": "5742"
+    },
+    {
+      "person": 2,
+      "code": "005",
+      "n": 9,
+      "measured": 9,
+      "x": -0.5055087804794312,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "1925",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "5742"
+    },
+    {
+      "person": 2,
+      "code": "239",
+      "n": 11,
+      "measured": 10,
+      "x": -0.5466094017028809,
+      "depth": 0.013130135834217072,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 3,
+      "code": "1925",
+      "n": 3,
+      "measured": 3,
+      "x": -0.5779328942298889,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "5742",
+      "finger": "5742",
+      "shape": "1925",
+      "combined": "5742"
+    },
+    {
+      "person": 3,
+      "code": "5742",
+      "n": 5,
+      "measured": 5,
+      "x": -0.6446479558944702,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "5742",
+      "combined": "1925"
+    },
+    {
+      "person": 3,
+      "code": "005",
+      "n": 19,
+      "measured": 19,
+      "x": -0.3783930838108063,
+      "depth": 0.050315141677856445,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "5742",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 3,
+      "code": "239",
+      "n": 15,
+      "measured": 15,
+      "x": -1.0386748313903809,
+      "depth": 0.07773959636688232,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "5742",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 4,
+      "code": "1925",
+      "n": 4,
+      "measured": 3,
+      "x": -0.48673340678215027,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 4,
+      "code": "5742",
+      "n": 5,
+      "measured": 5,
+      "x": -0.5304125547409058,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "5742",
+      "motion": "5742",
+      "finger": "5742",
+      "shape": "1925",
+      "combined": "5742"
+    },
+    {
+      "person": 4,
+      "code": "005",
+      "n": 10,
+      "measured": 8,
+      "x": -0.51361483335495,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "1925",
+      "motion": "1925",
+      "finger": "5742",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 4,
+      "code": "239",
+      "n": 14,
+      "measured": 13,
+      "x": -0.6527038812637329,
+      "depth": 0.08287279307842255,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "5742",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 5,
+      "code": "1925",
+      "n": 4,
+      "measured": 4,
+      "x": -0.3923916518688202,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "5742",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "5742"
+    },
+    {
+      "person": 5,
+      "code": "5742",
+      "n": 5,
+      "measured": 5,
+      "x": -0.22371023893356323,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "5742",
+      "motion": "5742",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 5,
+      "code": "005",
+      "n": 12,
+      "measured": 9,
+      "x": -0.42368122935295105,
+      "depth": 0.03026176244020462,
+      "position": "5742",
+      "arm": "1925",
+      "motion": "1925",
+      "finger": "5742",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 5,
+      "code": "239",
+      "n": 14,
+      "measured": 14,
+      "x": -0.5594006180763245,
+      "depth": 0.00013506412506103516,
+      "position": "1925",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 6,
+      "code": "1925",
+      "n": 3,
+      "measured": 3,
+      "x": -0.3020908236503601,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "5742",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "5742"
+    },
+    {
+      "person": 6,
+      "code": "5742",
+      "n": 4,
+      "measured": 4,
+      "x": -0.2745388150215149,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "5742",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 6,
+      "code": "005",
+      "n": 10,
+      "measured": 9,
+      "x": -0.3883133828639984,
+      "depth": 0.05141739547252655,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "5742",
+      "finger": "5742",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 6,
+      "code": "239",
+      "n": 15,
+      "measured": 15,
+      "x": -0.8971615433692932,
+      "depth": 0.027754604816436768,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 7,
+      "code": "1925",
+      "n": 4,
+      "measured": 3,
+      "x": -0.3883337378501892,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "1925",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 7,
+      "code": "5742",
+      "n": 4,
+      "measured": 3,
+      "x": -0.5114744305610657,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "5742",
+      "motion": "5742",
+      "finger": "1925",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 7,
+      "code": "005",
+      "n": 16,
+      "measured": 14,
+      "x": -0.41404467821121216,
+      "depth": 0.034237414598464966,
+      "position": "1925",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 7,
+      "code": "239",
+      "n": 13,
+      "measured": 10,
+      "x": -1.0190496444702148,
+      "depth": 0.007058858871459961,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 8,
+      "code": "1925",
+      "n": 4,
+      "measured": 3,
+      "x": -0.16410668194293976,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "1925",
+      "shape": "1925",
+      "combined": "1925"
+    },
+    {
+      "person": 8,
+      "code": "5742",
+      "n": 4,
+      "measured": 4,
+      "x": -0.4588436484336853,
+      "depth": 0.0,
+      "position": "1925",
+      "arm": "5742",
+      "motion": "5742",
+      "finger": "1925",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 8,
+      "code": "005",
+      "n": 8,
+      "measured": 8,
+      "x": -0.5468980669975281,
+      "depth": 0.03761669993400574,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "1925",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    },
+    {
+      "person": 8,
+      "code": "239",
+      "n": 8,
+      "measured": 4,
+      "x": -0.9896554946899414,
+      "depth": 0.0,
+      "position": "5742",
+      "arm": "5742",
+      "motion": "5742",
+      "finger": "5742",
+      "shape": "5742",
+      "combined": "5742"
+    }
+  ]
+}

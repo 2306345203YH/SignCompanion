@@ -1,0 +1,3362 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &957766763
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 957766765}
+  - component: {fileID: 957766764}
+  m_Layer: 0
+  m_Name: SignAppController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &957766764
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 957766763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3dde0cb5a7e0da4789d796c5c14c29c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SignAppController
+  catalog:
+  - id: cn-001
+    term: "\u4F60\u597D"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u4F60 \xB7 \u597D"
+    note: "\u5148\u6307\u5411\u5BF9\u65B9\uFF0C\u518D\u7AD6\u8D77\u62C7\u6307"
+    video_file: CSL/1925-2092.mp4
+    recognition_id: 9001
+    clip: {fileID: 32900000, guid: 71119e571d3efa3438e4c95e508faa3a, type: 3}
+    side: {fileID: 32900000, guid: 2cde0c1721e0274418d5c946a80c289b, type: 3}
+  - id: cn-002
+    term: "\u60A8\u597D"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u4F60 \xB7 \u597D"
+    note: "\u5148\u6307\u5411\u5BF9\u65B9\uFF0C\u518D\u7AD6\u8D77\u62C7\u6307"
+    video_file: CSL/1925-2092.mp4
+    recognition_id: 9001
+    clip: {fileID: 32900000, guid: 71119e571d3efa3438e4c95e508faa3a, type: 3}
+    side: {fileID: 32900000, guid: 2cde0c1721e0274418d5c946a80c289b, type: 3}
+  - id: cn-003
+    term: "\u65E9\u4E0A\u597D"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u65E9\u4E0A \xB7 \u597D"
+    note: "\u4E94\u6307\u64AE\u5408\uFF0C\u5411\u4E0A\u5212\u5F27\u5F20\u5F00\uFF0C\u518D\u7AD6\u62C7\u6307"
+    video_file: CSL/1224-2092.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 9b3c79dd99cad044891d805a8e0a6355, type: 3}
+    side: {fileID: 0}
+  - id: cn-004
+    term: "\u4E0B\u5348\u597D"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u4E0B\u5348 \xB7 \u597D"
+    note: "\u98DF\u6307\u5411\u4E0B\uFF0C\u4E94\u6307\u5F20\u5F00\u518D\u7AD6\u62C7\u6307"
+    video_file: CSL/3645-2092.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 898fe76edd492734b800dbac228aa3c2, type: 3}
+    side: {fileID: 0}
+  - id: cn-005
+    term: "\u665A\u4E0A\u597D"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u665A\u4E0A \xB7 \u597D"
+    note: "\u56DB\u6307\u5411\u62C7\u6307\u5408\u62E2\uFF0C\u518D\u7AD6\u62C7\u6307"
+    video_file: CSL/1406-2092.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: e77653b698c48b04f9c4890e4e39709e, type: 3}
+    side: {fileID: 0}
+  - id: cn-006
+    term: "\u665A\u5B89"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u665A\u4E0A \xB7 \u5B89"
+    note: "\u56DB\u6307\u5408\u5411\u62C7\u6307\uFF0C\u518D\u5E73\u638C\u4E0B\u6309"
+    video_file: CSL/1406-0264.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: ec85ae7dd19b1c1419677adaafbed004, type: 3}
+    side: {fileID: 0}
+  - id: cn-007
+    term: "\u8C22\u8C22"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: alias
+    gloss: "\u611F\u8C22"
+    note: "\u62C7\u6307\u5411\u524D\u5F2F\u52A8\u4E24\u6B21"
+    video_file: CSL/1325.mp4
+    recognition_id: 1325
+    clip: {fileID: 32900000, guid: d488085a66b111644b2a9e22b474ba23, type: 3}
+    side: {fileID: 32900000, guid: 598c3420be87bf64d9f57beb0d80e572, type: 3}
+  - id: cn-008
+    term: "\u4E0D\u5BA2\u6C14"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u5BA2\u6C14 \xB7 \u4E0D"
+    note: "\u56DE\u5E94\u611F\u8C22\uFF0C\u5206\u8BCD\u793A\u8303"
+    video_file: CSL/5089-0927.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: b6ec65c63384ca54eb807148b548f42f, type: 3}
+    side: {fileID: 0}
+  - id: cn-009
+    term: "\u5BF9\u4E0D\u8D77"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: alias
+    gloss: "\u62B1\u6B49"
+    note: "\u5E76\u6307\u5230\u989D\u4FA7\uFF0C\u518D\u4F38\u5C0F\u6307\u5411\u80F8\u524D\u70B9\u51E0\u4E0B"
+    video_file: CSL/1902.mp4
+    recognition_id: 1902
+    clip: {fileID: 32900000, guid: 719a451406cc63d429f0b4a097932c56, type: 3}
+    side: {fileID: 32900000, guid: 64376ab07002edc40bb090055c26caf9, type: 3}
+  - id: cn-010
+    term: "\u6CA1\u5173\u7CFB"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: exact
+    gloss: "\u6CA1\u5173\u7CFB"
+    note: "\u53CC\u624B\u5957\u73AF\u518D\u62C9\u5F00\u4E24\u6B21\uFF0C\u8868\u793A\u4E0D\u8981\u7D27"
+    video_file: CSL/2009.mp4
+    recognition_id: 2009
+    clip: {fileID: 32900000, guid: fb1ca882d9302dc49a48556aba5395fc, type: 3}
+    side: {fileID: 0}
+  - id: cn-011
+    term: "\u8BF7"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: exact
+    gloss: "\u8BF7"
+    note: "\u53CC\u638C\u671D\u4E0A\uFF0C\u540C\u65F6\u79FB\u5411\u4E00\u4FA7"
+    video_file: CSL/3903.mp4
+    recognition_id: 3903
+    clip: {fileID: 32900000, guid: 5403ae343c8473c4486cdd3152047c3d, type: 3}
+    side: {fileID: 32900000, guid: 359ccdb6b66c6d345a2d51d968dbe1b6, type: 3}
+  - id: cn-012
+    term: "\u8BF7\u95EE"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u8BF7 \xB7 \u95EE"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/3903-5800.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: e62689736dbd1194a9c0a63a8eefe1f3, type: 3}
+    side: {fileID: 0}
+  - id: cn-013
+    term: "\u518D\u89C1"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: exact
+    gloss: "\u518D\u89C1"
+    note: "\u4E3E\u624B\uFF0C\u624B\u638C\u5411\u5916\u5DE6\u53F3\u6325\u52A8"
+    video_file: CSL/4046.mp4
+    recognition_id: 4046
+    clip: {fileID: 32900000, guid: f066f377d00205c4c89bbcfd233ee374, type: 3}
+    side: {fileID: 0}
+  - id: cn-014
+    term: "\u56DE\u5934\u89C1"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: alias
+    gloss: "\u518D\u89C1"
+    note: "\u518D\u89C1\uFF0C\u7528\u4E8E\u544A\u522B"
+    video_file: CSL/4046.mp4
+    recognition_id: 4046
+    clip: {fileID: 32900000, guid: f066f377d00205c4c89bbcfd233ee374, type: 3}
+    side: {fileID: 0}
+  - id: cn-015
+    term: "\u6B22\u8FCE"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: exact
+    gloss: "\u6B22\u8FCE"
+    note: "\u6B22\u8FCE\u6765\u5BBE"
+    video_file: CSL/5816.mp4
+    recognition_id: 5816
+    clip: {fileID: 32900000, guid: 151dfb5b4c57d6c4198d1ebcd812886a, type: 3}
+    side: {fileID: 0}
+  - id: cn-016
+    term: "\u606D\u559C"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: alias
+    gloss: "\u5E86\u795D"
+    note: "\u5E86\u8D3A\u65F6\u53CC\u624B\u4F5C\u63D6"
+    video_file: CSL/5128.mp4
+    recognition_id: 5128
+    clip: {fileID: 32900000, guid: 214e6fede0d19634a920e6df306d7a1e, type: 3}
+    side: {fileID: 0}
+  - id: cn-017
+    term: "\u795D\u798F"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: alias
+    gloss: "\u795D\u613F"
+    note: "\u4F5C\u63D6\u540E\uFF0C\u62C7\u6307\u548C\u98DF\u6307\u5F2F\u66F2\u9760\u8FD1\u4E0B\u5DF4"
+    video_file: CSL/1062.mp4
+    recognition_id: 1062
+    clip: {fileID: 32900000, guid: d83a1aa2672e9d442a19b8d5d1ee6fae, type: 3}
+    side: {fileID: 0}
+  - id: cn-018
+    term: "\u8F9B\u82E6\u4E86"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: alias
+    gloss: "\u8F9B\u82E6"
+    note: "\u6170\u52B3\u5BF9\u65B9\uFF0C\u62F3\u9760\u5DE6\u81C2\uFF0C\u518D\u5230\u5634\u8FB9\u637B\u6307"
+    video_file: CSL/0911.mp4
+    recognition_id: 0911
+    clip: {fileID: 32900000, guid: 037f214d1baa1a841977f95c522d08f3, type: 3}
+    side: {fileID: 32900000, guid: 55e22bee0592c094ca5003f648ac1c7b, type: 3}
+  - id: cn-019
+    term: "\u9EBB\u70E6\u4F60"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: alias
+    gloss: "\u9EBB\u70E6"
+    note: "\u5728\u5634\u524D\u5F2F\u6307\u70B9\u52A8\uFF0C\u7528\u4E8E\u8BF7\u6C42\u5E2E\u5FD9"
+    video_file: CSL/2133.mp4
+    recognition_id: 2133
+    clip: {fileID: 32900000, guid: 8b007132e819bfb4391f4f6eb998fe54, type: 3}
+    side: {fileID: 0}
+  - id: cn-020
+    term: "\u5E2E\u52A9"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: exact
+    gloss: "\u5E2E\u52A9"
+    note: "\u53CC\u638C\u671D\u5916\uFF0C\u659C\u5411\u524D\u6309\u4E24\u4E0B"
+    video_file: CSL/5094.mp4
+    recognition_id: 5094
+    clip: {fileID: 32900000, guid: 86937249a8b0707439c6c0ac9e70b9f7, type: 3}
+    side: {fileID: 32900000, guid: 8f327a6e16964e34a88c73ee7c372d4d, type: 3}
+  - id: cn-021
+    term: "\u8BF7\u5750"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u8BF7 \xB7 \u5750"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/3903-2732.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 09795970aa8f01a4891058057f2b36dd, type: 3}
+    side: {fileID: 0}
+  - id: cn-022
+    term: "\u8BF7\u8FDB"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u8BF7 \xB7 \u8FDB"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/3903-1307.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: df90a075e3dda2c429ce638e6aaf0d6b, type: 3}
+    side: {fileID: 0}
+  - id: cn-023
+    term: "\u8BF7\u6162\u8D70"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u8BF7 \xB7 \u6162 \xB7 \u8D70"
+    note: "\u5206\u8BCD\u793A\u8303"
+    video_file: CSL/3903-0369-1887.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: e6cdef60f6ba1d04e81fe33c3068a175, type: 3}
+    side: {fileID: 0}
+  - id: cn-024
+    term: "\u6253\u6270\u4E86"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: alias
+    gloss: "\u6253\u6270"
+    note: "\u6253\u6270 \xB7 \u7528\u4E8E\u793C\u8C8C\u5730\u5F15\u8D77\u6CE8\u610F"
+    video_file: CSL/4923.mp4
+    recognition_id: 4923
+    clip: {fileID: 32900000, guid: 828f0691730c91644bf0ca61ac0a316d, type: 3}
+    side: {fileID: 0}
+  - id: cn-025
+    term: "\u52A0\u6CB9"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: missing
+    gloss: 
+    note: "\u7F3A\u5C11\u9F13\u52B2\u7684\u793A\u8303"
+    video_file: 
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-026
+    term: "\u751F\u65E5\u5FEB\u4E50"
+    category: "\u95EE\u5019\u793C\u8C8C"
+    kind: sequence
+    gloss: "\u751F\u65E5 \xB7 \u9AD8\u5174"
+    note: "\u6253\u5B8C\u300C\u751F\u65E5\u300D\uFF0C\u53CC\u624B\u638C\u5FC3\u5411\u4E0A\u63D0\u4E24\u6B21"
+    video_file: CSL/3441-5716.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 3c99bb04bec7d5f4db81479cbbc44aba, type: 3}
+    side: {fileID: 0}
+  - id: cn-027
+    term: "\u6211"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u6211"
+    note: "\u98DF\u6307\u6307\u5411\u81EA\u5DF1\u7684\u80F8\u53E3"
+    video_file: CSL/1928.mp4
+    recognition_id: 1928
+    clip: {fileID: 32900000, guid: 00b7723b987d11a498413c0dc0b548b3, type: 3}
+    side: {fileID: 32900000, guid: 173f4cb0e323e294e838f17f44ed0a77, type: 3}
+  - id: cn-028
+    term: "\u4F60"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u4F60"
+    note: "\u624B\u80CC\u5411\u4E0A\uFF0C\u98DF\u6307\u6307\u5411\u5BF9\u65B9"
+    video_file: CSL/1925.mp4
+    recognition_id: 1925
+    clip: {fileID: 32900000, guid: 2048cfc3e535c9041af7b8d7040e4718, type: 3}
+    side: {fileID: 32900000, guid: 47e210c485f12c8428b707b5e12dabd3, type: 3}
+  - id: cn-029
+    term: "\u4ED6"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u4ED6"
+    note: "\u4F38\u98DF\u6307\u6307\u5411\u4FA7\u65B9\u7B2C\u4E09\u4EBA\uFF0C\u6027\u522B\u4F9D\u8BED\u5883"
+    video_file: CSL/6450.mp4
+    recognition_id: 6450
+    clip: {fileID: 32900000, guid: a9aa7a1ac027cf34e9a290ab540fa614, type: 3}
+    side: {fileID: 32900000, guid: 0c46f122c9e6c3b4980708583210f247, type: 3}
+  - id: cn-030
+    term: "\u5979"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: alias
+    gloss: "\u4ED6"
+    note: "\u540C\u300C\u4ED6\u300D\uFF0C\u4F38\u98DF\u6307\u6307\u5411\u4FA7\u65B9\u7B2C\u4E09\u4EBA"
+    video_file: CSL/6450.mp4
+    recognition_id: 6450
+    clip: {fileID: 32900000, guid: a9aa7a1ac027cf34e9a290ab540fa614, type: 3}
+    side: {fileID: 32900000, guid: 0c46f122c9e6c3b4980708583210f247, type: 3}
+  - id: cn-031
+    term: "\u6211\u4EEC"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u6211\u4EEC"
+    note: "\u5148\u6307\u81EA\u5DF1\uFF0C\u518D\u638C\u5FC3\u671D\u4E0B\u6A2A\u7740\u5212\u534A\u5708"
+    video_file: CSL/0488.mp4
+    recognition_id: 0488
+    clip: {fileID: 32900000, guid: 26b2163f1115cbd4d84a7ddea5079555, type: 3}
+    side: {fileID: 32900000, guid: 2b7ddcb7799442c44a871276133218a6, type: 3}
+  - id: cn-032
+    term: "\u4F60\u4EEC"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u4F60\u4EEC"
+    note: "\u98DF\u6307\u5148\u6307\u5411\u5BF9\u65B9\uFF0C\u518D\u5E76\u6307\u6A2A\u5212\u534A\u5708"
+    video_file: CSL/6571.mp4
+    recognition_id: 6571
+    clip: {fileID: 32900000, guid: c4fd6fe66c2966244b9c75016a9919da, type: 3}
+    side: {fileID: 0}
+  - id: cn-033
+    term: "\u4ED6\u4EEC"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u4ED6\u4EEC"
+    note: "\u98DF\u6307\u6307\u5411\u4FA7\u65B9\uFF0C\u518D\u5E76\u6307\u638C\u5FC3\u671D\u4E0B\uFF0C\u6C34\u5E73\u8F6C\u534A\u5708"
+    video_file: CSL/2441.mp4
+    recognition_id: 2441
+    clip: {fileID: 32900000, guid: fb200722e8e09dd459d460d036e22868, type: 3}
+    side: {fileID: 32900000, guid: a54dc56970590864295734b2d164a23f, type: 3}
+  - id: cn-034
+    term: "\u81EA\u5DF1"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u81EA\u5DF1"
+    note: "\u98DF\u6307\u7ACB\u5728\u5DE6\u80F8\u65C1\uFF0C\u7247\u4E2D\u78B0\u80F8\u6B21\u6570\u4E0D\u6E05"
+    video_file: CSL/0225.mp4
+    recognition_id: 0225
+    clip: {fileID: 32900000, guid: 8613a786c3a88c0488a61c226e879d4f, type: 3}
+    side: {fileID: 0}
+  - id: cn-035
+    term: "\u5BB6\u4EBA"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: alias
+    gloss: "\u5BB6\u5C5E"
+    note: "\u5BB6\u5C5E\uFF0C\u6307\u5BB6\u5EAD\u6210\u5458"
+    video_file: CSL/4441.mp4
+    recognition_id: 4441
+    clip: {fileID: 32900000, guid: 1394868ec4d9f5a46a4cd5fa6ec7e5cd, type: 3}
+    side: {fileID: 0}
+  - id: cn-036
+    term: "\u7238\u7238"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: alias
+    gloss: "\u7236\u4EB2"
+    note: "\u7236\u4EB2\uFF0C\u62C7\u6307\u8D34\u8FD1\u5634\u5507"
+    video_file: CSL/0396.mp4
+    recognition_id: 0396
+    clip: {fileID: 32900000, guid: cb1e4d6682b234f49ad18e53eae34d4d, type: 3}
+    side: {fileID: 32900000, guid: dd42ac96cbc34da499c07d36a5223fbe, type: 3}
+  - id: cn-037
+    term: "\u5988\u5988"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: alias
+    gloss: "\u6BCD\u4EB2"
+    note: "\u6BCD\u4EB2\uFF0C\u98DF\u6307\u7AD6\u8D77\u8D34\u8FD1\u5634\u5507"
+    video_file: CSL/2832.mp4
+    recognition_id: 2832
+    clip: {fileID: 32900000, guid: 71e77aa26b2c4344da81b71b673e75f8, type: 3}
+    side: {fileID: 32900000, guid: 034837e2dfdde1749ab2504f2dacf463, type: 3}
+  - id: cn-038
+    term: "\u7237\u7237"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u7237\u7237"
+    note: "\u7237\u7237"
+    video_file: CSL/6264.mp4
+    recognition_id: 6264
+    clip: {fileID: 32900000, guid: 0f8995e51488a544db3509314c4a7d85, type: 3}
+    side: {fileID: 0}
+  - id: cn-039
+    term: "\u5976\u5976"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u5976\u5976"
+    note: "\u5976\u5976"
+    video_file: CSL/3113.mp4
+    recognition_id: 3113
+    clip: {fileID: 32900000, guid: 8e999ff43ecc0024fa3fdec52812651d, type: 3}
+    side: {fileID: 0}
+  - id: cn-040
+    term: "\u54E5\u54E5"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u54E5\u54E5"
+    note: "\u54E5\u54E5"
+    video_file: CSL/4002.mp4
+    recognition_id: 4002
+    clip: {fileID: 32900000, guid: d1132f4c901ed514bbd32e785e3fa840, type: 3}
+    side: {fileID: 0}
+  - id: cn-041
+    term: "\u59D0\u59D0"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u59D0\u59D0"
+    note: "\u59D0\u59D0"
+    video_file: CSL/3149.mp4
+    recognition_id: 3149
+    clip: {fileID: 32900000, guid: 822cd8a64ee60df42a2491968cc119aa, type: 3}
+    side: {fileID: 0}
+  - id: cn-042
+    term: "\u5F1F\u5F1F"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u5F1F\u5F1F"
+    note: "\u5F1F\u5F1F"
+    video_file: CSL/4979.mp4
+    recognition_id: 4979
+    clip: {fileID: 32900000, guid: c8bd85f90d20d384d806b16575eea2d1, type: 3}
+    side: {fileID: 0}
+  - id: cn-043
+    term: "\u59B9\u59B9"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u59B9\u59B9"
+    note: "\u59B9\u59B9"
+    video_file: CSL/2598.mp4
+    recognition_id: 2598
+    clip: {fileID: 32900000, guid: 83e1d3d2286c4b04d903a32f8ed3497d, type: 3}
+    side: {fileID: 0}
+  - id: cn-044
+    term: "\u513F\u5B50"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u513F\u5B50"
+    note: "\u4EB2\u5C5E\u79F0\u8C13"
+    video_file: CSL/2748.mp4
+    recognition_id: 2748
+    clip: {fileID: 32900000, guid: 2156acd584409264c8ee77ae7aaac17b, type: 3}
+    side: {fileID: 0}
+  - id: cn-045
+    term: "\u5973\u513F"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u5973\u513F"
+    note: "\u4EB2\u5C5E\u79F0\u8C13"
+    video_file: CSL/3784.mp4
+    recognition_id: 3784
+    clip: {fileID: 32900000, guid: 32a387528deedee41b40169e2736967a, type: 3}
+    side: {fileID: 0}
+  - id: cn-046
+    term: "\u4E08\u592B"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: alias
+    gloss: "\u7231\u4EBA"
+    note: "\u7231\u4EBA\uFF0C\u6240\u6307\u914D\u5076\u4F9D\u8BED\u5883\u800C\u5B9A"
+    video_file: CSL/4861.mp4
+    recognition_id: 4861
+    clip: {fileID: 32900000, guid: 459b8a46f6ac7a744a6259e496d52366, type: 3}
+    side: {fileID: 0}
+  - id: cn-047
+    term: "\u59BB\u5B50"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: alias
+    gloss: "\u7231\u4EBA"
+    note: "\u7231\u4EBA\uFF0C\u6240\u6307\u914D\u5076\u4F9D\u8BED\u5883\u800C\u5B9A"
+    video_file: CSL/4861.mp4
+    recognition_id: 4861
+    clip: {fileID: 32900000, guid: 459b8a46f6ac7a744a6259e496d52366, type: 3}
+    side: {fileID: 0}
+  - id: cn-048
+    term: "\u670B\u53CB"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u670B\u53CB"
+    note: "\u670B\u53CB"
+    video_file: CSL/5008.mp4
+    recognition_id: 5008
+    clip: {fileID: 32900000, guid: f0f1967d45c29ee4f9968a197dfff4ba, type: 3}
+    side: {fileID: 0}
+  - id: cn-049
+    term: "\u540C\u5B66"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u540C\u5B66"
+    note: "\u5B66\u6821\u540C\u5B66"
+    video_file: CSL/1104.mp4
+    recognition_id: 1104
+    clip: {fileID: 32900000, guid: 72fff033148011c4293786ec0f191cd1, type: 3}
+    side: {fileID: 0}
+  - id: cn-050
+    term: "\u8001\u5E08"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u8001\u5E08"
+    note: "\u8001\u5E08"
+    video_file: CSL/1597.mp4
+    recognition_id: 1597
+    clip: {fileID: 32900000, guid: 3af092d3e3bdd21408f24eefa6466ec0, type: 3}
+    side: {fileID: 32900000, guid: ed4f843b4b224b5478453f202708374d, type: 3}
+  - id: cn-051
+    term: "\u5B66\u751F"
+    category: "\u4EBA\u7269\u5173\u7CFB"
+    kind: exact
+    gloss: "\u5B66\u751F"
+    note: "\u5DE6\u624B\u7AD6\u8D77\u62C7\u6307\uFF0C\u53F3\u624B\u7528\u5C0F\u6307\u5916\u4FA7\u78B0\u5DE6\u624B\u6307\u80CC\u4E24\u6B21"
+    video_file: CSL/0526.mp4
+    recognition_id: 0526
+    clip: {fileID: 32900000, guid: 1cab02918b7f489429843966afc7bb39, type: 3}
+    side: {fileID: 0}
+  - id: cn-052
+    term: "\u5BB6"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u5BB6"
+    note: "\u5BB6"
+    video_file: CSL/5726.mp4
+    recognition_id: 5726
+    clip: {fileID: 32900000, guid: 0524032ac6f027448a9e82d175fa2f98, type: 3}
+    side: {fileID: 0}
+  - id: cn-053
+    term: "\u623F\u95F4"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u5BB6"
+    note: "\u53CC\u624B\u642D\u6210\u5C4B\u9876\uFF0C\u623F\u7684\u542B\u4E49"
+    video_file: CSL/5726.mp4
+    recognition_id: 5726
+    clip: {fileID: 32900000, guid: 0524032ac6f027448a9e82d175fa2f98, type: 3}
+    side: {fileID: 0}
+  - id: cn-054
+    term: "\u5BA2\u5385"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u5BA2\u6237"
+    note: "\u53CC\u638C\u5411\u4E0A\u524D\u540E\u4EA4\u66FF\uFF0C\u518D\u642D\u5C4B\u9876\uFF0C\u4E0E\u5BA2\u6237\u540C\u5F62"
+    video_file: CSL/5648.mp4
+    recognition_id: 5648
+    clip: {fileID: 32900000, guid: d7b4943e818ca2c4898c7fbadfa0b765, type: 3}
+    side: {fileID: 32900000, guid: 84006bbefa05fd949861d4d5b62fdca3, type: 3}
+  - id: cn-055
+    term: "\u5367\u5BA4"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u5367\u5BA4"
+    note: "\u5367\u5BA4"
+    video_file: CSL/0886.mp4
+    recognition_id: 0886
+    clip: {fileID: 32900000, guid: 1d0e3cd5d41565141abed402d7986549, type: 3}
+    side: {fileID: 0}
+  - id: cn-056
+    term: "\u53A8\u623F"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u53A8\u623F"
+    note: "\u53A8\u623F"
+    video_file: CSL/3278.mp4
+    recognition_id: 3278
+    clip: {fileID: 32900000, guid: dfad76a76e559d5419dab5ed3793849a, type: 3}
+    side: {fileID: 0}
+  - id: cn-057
+    term: "\u536B\u751F\u95F4"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u5395\u6240"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u5F2F\u66F2\uFF0C\u53E6\u4E09\u6307\u76F4\u7ACB\uFF0C\u638C\u5FC3\u671D\u524D\uFF0C\u5DE6\u53F3\u8F7B\u6643"
+    video_file: CSL/6149.mp4
+    recognition_id: 6149
+    clip: {fileID: 32900000, guid: d063f10c85ecbea46b1bcce363400f91, type: 3}
+    side: {fileID: 0}
+  - id: cn-058
+    term: "\u95E8"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u95E8"
+    note: "\u95E8"
+    video_file: CSL/2066.mp4
+    recognition_id: 2066
+    clip: {fileID: 32900000, guid: c02745fc4f959804da2b4f8ef3ba1183, type: 3}
+    side: {fileID: 0}
+  - id: cn-059
+    term: "\u7A97"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u7A97"
+    note: "\u7A97"
+    video_file: CSL/4668.mp4
+    recognition_id: 4668
+    clip: {fileID: 32900000, guid: 6a91e30cc0b88cf43919dd2976644030, type: 3}
+    side: {fileID: 0}
+  - id: cn-060
+    term: "\u684C\u5B50"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u684C\u5B50"
+    note: "\u684C\u5B50"
+    video_file: CSL/2346.mp4
+    recognition_id: 2346
+    clip: {fileID: 32900000, guid: 2e02e3316edb9ee4798270922c4fd987, type: 3}
+    side: {fileID: 0}
+  - id: cn-061
+    term: "\u6905\u5B50"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u6905\u5B50"
+    note: "\u6905\u5B50"
+    video_file: CSL/5753.mp4
+    recognition_id: 5753
+    clip: {fileID: 32900000, guid: f6128df731b833d48b216949d26ce7fb, type: 3}
+    side: {fileID: 0}
+  - id: cn-062
+    term: "\u5E8A"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u5E8A"
+    note: "\u5E8A"
+    video_file: CSL/1719.mp4
+    recognition_id: 1719
+    clip: {fileID: 32900000, guid: 49fdb64f63c9135469110ee83aea7355, type: 3}
+    side: {fileID: 0}
+  - id: cn-063
+    term: "\u8863\u670D"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u8863\u670D"
+    note: "\u8863\u670D"
+    video_file: CSL/2835.mp4
+    recognition_id: 2835
+    clip: {fileID: 32900000, guid: 82ac2f9f8917d004a923481095b36552, type: 3}
+    side: {fileID: 0}
+  - id: cn-064
+    term: "\u978B\u5B50"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u978B"
+    note: "\u978B"
+    video_file: CSL/1836.mp4
+    recognition_id: 1836
+    clip: {fileID: 32900000, guid: 37f9b237d9cf0224f90fd27a022d00b5, type: 3}
+    side: {fileID: 0}
+  - id: cn-065
+    term: "\u5E3D\u5B50"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u5E3D\u5B50"
+    note: "\u5E3D\u5B50"
+    video_file: CSL/1769.mp4
+    recognition_id: 1769
+    clip: {fileID: 32900000, guid: 290c4de07b1726947aba43b122b4c3a8, type: 3}
+    side: {fileID: 0}
+  - id: cn-066
+    term: "\u624B\u673A"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u624B\u673A"
+    note: "\u624B\u5728\u8033\u65C1\u505A\u63A5\u542C\u52A8\u4F5C\uFF0C\u4E5F\u53EF\u6307\u6253\u624B\u673A"
+    video_file: CSL/4187.mp4
+    recognition_id: 4187
+    clip: {fileID: 32900000, guid: a4b17512cebbd9448961bb3e7fb3944f, type: 3}
+    side: {fileID: 0}
+  - id: cn-067
+    term: "\u7535\u8111"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u8BA1\u7B97\u673A"
+    note: "\u8BA1\u7B97\u673A"
+    video_file: CSL/1376.mp4
+    recognition_id: 1376
+    clip: {fileID: 32900000, guid: e1137836f173c814db7d4a4280ecf9f4, type: 3}
+    side: {fileID: 0}
+  - id: cn-068
+    term: "\u7535\u89C6"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u7535\u89C6\u673A"
+    note: "\u7535\u89C6\u673A"
+    video_file: CSL/6682.mp4
+    recognition_id: 6682
+    clip: {fileID: 32900000, guid: 905a138ee33c13b4b9294e0caa85ef21, type: 3}
+    side: {fileID: 0}
+  - id: cn-069
+    term: "\u94A5\u5319"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u94A5\u5319"
+    note: "\u94A5\u5319"
+    video_file: CSL/6513.mp4
+    recognition_id: 6513
+    clip: {fileID: 32900000, guid: ee13cc77fb8ce30408fb1ea92c2702b0, type: 3}
+    side: {fileID: 0}
+  - id: cn-070
+    term: "\u4E66"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u4E66"
+    note: "\u4E66"
+    video_file: CSL/2065.mp4
+    recognition_id: 2065
+    clip: {fileID: 32900000, guid: b73bf7a304c93784db761e7f56623525, type: 3}
+    side: {fileID: 0}
+  - id: cn-071
+    term: "\u7B14"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u7B14"
+    note: "\u7B14"
+    video_file: CSL/5373.mp4
+    recognition_id: 5373
+    clip: {fileID: 32900000, guid: aca07959d72030640b8019c27a965dcf, type: 3}
+    side: {fileID: 0}
+  - id: cn-072
+    term: "\u7EB8"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u7EB8"
+    note: "\u7EB8"
+    video_file: CSL/3374.mp4
+    recognition_id: 3374
+    clip: {fileID: 32900000, guid: 6a44527d9884dfd4d8f20a4c66829543, type: 3}
+    side: {fileID: 0}
+  - id: cn-073
+    term: "\u6C34"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u6C34"
+    note: "\u98DF\u6307\u5C16\u8D34\u4E0B\u5507\uFF0C\u8868\u793A\u5C11\u91CF\u6C34"
+    video_file: CSL/1879.mp4
+    recognition_id: 1879
+    clip: {fileID: 32900000, guid: 0734e94948a05f045b459b37a6f242a2, type: 3}
+    side: {fileID: 32900000, guid: 933a1bc69fb7b554592567a7a181b977, type: 3}
+  - id: cn-074
+    term: "\u7535"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u95EA\u7535"
+    note: "\u95EA\u7535\uFF0C\u8BCD\u5178\u540C\u5F62\u4E49\u9879\u542B\u7535"
+    video_file: CSL/5130.mp4
+    recognition_id: 5130
+    clip: {fileID: 32900000, guid: 7fe70ab8c3424564692258afe15a889c, type: 3}
+    side: {fileID: 0}
+  - id: cn-075
+    term: "\u706F"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u7535\u706F"
+    note: "\u4E94\u6307\u671D\u4E0B\uFF0C\u5148\u64AE\u5408\u518D\u5F20\u5F00"
+    video_file: CSL/3299.mp4
+    recognition_id: 3299
+    clip: {fileID: 32900000, guid: 21dcc9a86c4ca554f975b5f19c26014c, type: 3}
+    side: {fileID: 0}
+  - id: cn-076
+    term: "\u6D17\u6FA1"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u6D17\u6FA1"
+    note: "\u4E94\u6307\u5F20\u5F00\uFF0C\u53CC\u624B\u5728\u80F8\u524D\u4EA4\u66FF\u4E0A\u4E0B\u64E6\u52A8"
+    video_file: CSL/6418.mp4
+    recognition_id: 6418
+    clip: {fileID: 32900000, guid: d24dd5f8ed46bc64f866fa0caba542dd, type: 3}
+    side: {fileID: 0}
+  - id: cn-077
+    term: "\u7761\u89C9"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u7761\u89C9"
+    note: "\u624B\u638C\u8D34\u8138\uFF0C\u5934\u5411\u624B\u638C\u4E00\u4FA7\u8F7B\u9760\uFF0C\u95ED\u4E0A\u773C\u775B"
+    video_file: CSL/3185.mp4
+    recognition_id: 3185
+    clip: {fileID: 32900000, guid: 6b4f6556009df00409828d0cb2737918, type: 3}
+    side: {fileID: 32900000, guid: 040da7ec5fd058a4baaf6e921b31efc2, type: 3}
+  - id: cn-078
+    term: "\u8D77\u5E8A"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u8D77\u5E8A"
+    note: "\u5DE6\u638C\u5E73\u6258\uFF0C\u53F3\u624B\u4F38\u62C7\u6307\u548C\u5C0F\u6307\uFF0C\u7531\u5E73\u8EBA\u7FFB\u5230\u7ACB\u8D77"
+    video_file: CSL/3386.mp4
+    recognition_id: 3386
+    clip: {fileID: 32900000, guid: 8eb519d1f2fae9c408ea1640b0f4f03e, type: 3}
+    side: {fileID: 32900000, guid: 7147d6cc49258a94d9d5b5eff05695fb, type: 3}
+  - id: cn-079
+    term: "\u5403\u996D"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u996D"
+    note: "\u98DF\u6307\u548C\u4E2D\u6307\u50CF\u7B77\u5B50\u4E00\u6837\u5F80\u5634\u8FB9\u62E8"
+    video_file: CSL/3388.mp4
+    recognition_id: 3388
+    clip: {fileID: 32900000, guid: d2dab7c508895f7468299846598f1351, type: 3}
+    side: {fileID: 32900000, guid: baf1fec3d100c0e47b1ef9ca32f1a3f8, type: 3}
+  - id: cn-080
+    term: "\u559D\u6C34"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: alias
+    gloss: "\u559D"
+    note: "\u624B\u50CF\u63E1\u4F4F\u676F\u5B50\uFF0C\u6A21\u62DF\u559D\u6C34"
+    video_file: CSL/3504.mp4
+    recognition_id: 3504
+    clip: {fileID: 32900000, guid: 12e65717aa1f94b49af72576f2377b3e, type: 3}
+    side: {fileID: 0}
+  - id: cn-081
+    term: "\u4F11\u606F"
+    category: "\u65E5\u5E38\u751F\u6D3B"
+    kind: exact
+    gloss: "\u4F11\u606F"
+    note: "\u53CC\u624B\u4EA4\u53C9\u8D34\u80F8\uFF0C\u624B\u80CC\u5411\u5916"
+    video_file: CSL/6105.mp4
+    recognition_id: 6105
+    clip: {fileID: 32900000, guid: 0429142aab3842746ad2c3a61089a324, type: 3}
+    side: {fileID: 32900000, guid: 3f6eaef17e3db034da227ca88e611326, type: 3}
+  - id: cn-082
+    term: "\u4ECA\u5929"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u4ECA\u5929"
+    note: "\u4ECA\u5929"
+    video_file: CSL/1770.mp4
+    recognition_id: 1770
+    clip: {fileID: 32900000, guid: ef3987f33ab30574f944adf4527d82b9, type: 3}
+    side: {fileID: 0}
+  - id: cn-083
+    term: "\u6628\u5929"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u6628\u5929"
+    note: "\u7AD6\u8D77\u98DF\u6307\u5411\u5934\u4FA7\u540E\u65B9\u5212\u53BB"
+    video_file: CSL/4466.mp4
+    recognition_id: 4466
+    clip: {fileID: 32900000, guid: b1a30f5cc4e6c0141866f2d0ac4eaf51, type: 3}
+    side: {fileID: 0}
+  - id: cn-084
+    term: "\u660E\u5929"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u660E\u5929"
+    note: "\u98DF\u6307\u4ECE\u592A\u9633\u7A74\u65C1\u5411\u524D\u79FB"
+    video_file: CSL/4542.mp4
+    recognition_id: 4542
+    clip: {fileID: 32900000, guid: bd5813312c117a441bc10542c0fa9216, type: 3}
+    side: {fileID: 32900000, guid: 327f958602acda94f868508e9825c00c, type: 3}
+  - id: cn-085
+    term: "\u73B0\u5728"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u73B0\u5728"
+    note: "\u53CC\u638C\u671D\u4E0A\uFF0C\u8F7B\u8F7B\u5411\u4E0B\u79FB"
+    video_file: CSL/6618.mp4
+    recognition_id: 6618
+    clip: {fileID: 32900000, guid: 36d0600e1183ed340b2122f2569a7e8f, type: 3}
+    side: {fileID: 0}
+  - id: cn-086
+    term: "\u521A\u624D"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u521A\u624D"
+    note: "\u634F\u6307\u5411\u540E\u52A8\u4E24\u4E0B\uFF0C\u6CE8\u610F\u91CD\u590D\u52A8\u4F5C"
+    video_file: CSL/2187.mp4
+    recognition_id: 2187
+    clip: {fileID: 32900000, guid: e7f55517f2bd12546a5a412603c637d8, type: 3}
+    side: {fileID: 0}
+  - id: cn-087
+    term: "\u7B49\u4F1A\u513F"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: sequence
+    gloss: "\u7B49 \xB7 \u4E00\u4F1A\u513F"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/3735-6127.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: f1748a301da98e44fb17ca689ee78bae, type: 3}
+    side: {fileID: 0}
+  - id: cn-088
+    term: "\u9A6C\u4E0A"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: alias
+    gloss: "\u5FEB"
+    note: "\u8868\u793A\u7ACB\u523B\uFF0C\u62C7\u6307\u548C\u98DF\u6307\u634F\u5708\uFF0C\u5FEB\u901F\u5411\u4E00\u4FA7\u5212\u52A8"
+    video_file: CSL/0477.mp4
+    recognition_id: 0477
+    clip: {fileID: 32900000, guid: 2554462ac628ea147b875e30a909686f, type: 3}
+    side: {fileID: 0}
+  - id: cn-089
+    term: "\u65E9\u4E0A"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u65E9\u4E0A"
+    note: "\u6E05\u6668"
+    video_file: CSL/1224.mp4
+    recognition_id: 1224
+    clip: {fileID: 32900000, guid: a6bd93f8269145a4ca445f3c6fd0955a, type: 3}
+    side: {fileID: 32900000, guid: 1c0ab3ea0b0e03042bbfb55e269c2268, type: 3}
+  - id: cn-090
+    term: "\u4E2D\u5348"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u4E2D\u5348"
+    note: "\u6B63\u5348"
+    video_file: CSL/3382.mp4
+    recognition_id: 3382
+    clip: {fileID: 32900000, guid: 206cae67639e5ae40bc5f081b9a20cb3, type: 3}
+    side: {fileID: 0}
+  - id: cn-091
+    term: "\u4E0B\u5348"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u4E0B\u5348"
+    note: "\u5348\u540E"
+    video_file: CSL/3645.mp4
+    recognition_id: 3645
+    clip: {fileID: 32900000, guid: 28667f5a460cc10479bb246cba82127f, type: 3}
+    side: {fileID: 32900000, guid: 616c277b4ba647641b6c9ba01aadf998, type: 3}
+  - id: cn-092
+    term: "\u665A\u4E0A"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u665A\u4E0A"
+    note: "\u665A\u4E0A"
+    video_file: CSL/1406.mp4
+    recognition_id: 1406
+    clip: {fileID: 32900000, guid: 9d51ea172a2f9ae40bee130a7f463ab6, type: 3}
+    side: {fileID: 32900000, guid: 79cde167456ca1b4e978ab04b425d244, type: 3}
+  - id: cn-093
+    term: "\u534A\u591C"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u534A\u591C"
+    note: "\u534A\u591C"
+    video_file: CSL/4893.mp4
+    recognition_id: 4893
+    clip: {fileID: 32900000, guid: 6a85c4067accdfe488e3f186613c884e, type: 3}
+    side: {fileID: 0}
+  - id: cn-094
+    term: "\u661F\u671F\u4E00"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u661F\u671F\u4E00"
+    note: "\u5DE6\u624B\u7ACB\u638C\uFF0C\u53F3\u624B\u98DF\u6307\u78B0\u5DE6\u624B\u638C\u5FC3"
+    video_file: CSL/0687.mp4
+    recognition_id: 0687
+    clip: {fileID: 32900000, guid: 4baa2dba85d437042af45535af6bb2dc, type: 3}
+    side: {fileID: 0}
+  - id: cn-095
+    term: "\u661F\u671F\u4E8C"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u5468\u4E8C"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%BA%8C.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-096
+    term: "\u661F\u671F\u4E09"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u5468\u4E09"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%B8%89.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-097
+    term: "\u661F\u671F\u56DB"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u5468\u56DB"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E5%9B%9B.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-098
+    term: "\u661F\u671F\u4E94"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u5468\u4E94"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E4%BA%94.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-099
+    term: "\u661F\u671F\u516D"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u5468\u516D"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E5%85%AD.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-100
+    term: "\u661F\u671F\u65E5"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u5468\u65E5"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%91%A8%E6%97%A5.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-101
+    term: "\u4E00\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: exact
+    gloss: "\u4E00\u6708"
+    note: "\u5DE6\u98DF\u6307\u6A2A\u4F38\uFF0C\u53F3\u98DF\u6307\u5728\u4E0B\u65B9\u6487\u52A8"
+    video_file: CSL/3556.mp4
+    recognition_id: 3556
+    clip: {fileID: 32900000, guid: eb7dd18e8fe7b98488381823d3d1ee9e, type: 3}
+    side: {fileID: 0}
+  - id: cn-102
+    term: "\u4E8C\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u4E8C\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E4%BA%8C%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-103
+    term: "\u4E09\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u4E09\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E4%B8%89%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-104
+    term: "\u56DB\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u56DB\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%9B%9B%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-105
+    term: "\u4E94\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u4E94\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E4%BA%94%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-106
+    term: "\u516D\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u516D\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%85%AD%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-107
+    term: "\u4E03\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u4E03\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E4%B8%83%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-108
+    term: "\u516B\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u516B\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%85%AB%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-109
+    term: "\u4E5D\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u4E5D\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E4%B9%9D%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-110
+    term: "\u5341\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u5341\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%8D%81%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-111
+    term: "\u5341\u4E00\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: online
+    gloss: "\u5341\u4E00\u6708"
+    note: "\u516C\u76CA\u624B\u8BED \xB7 \u5728\u7EBF\u6570\u5B57\u4EBA\u793A\u8303"
+    video_file: https://gysy.org.cn/uploads/dict_video/%E5%8D%81%E4%B8%80%E6%9C%88.mp4
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-112
+    term: "\u5341\u4E8C\u6708"
+    category: "\u65F6\u95F4\u65E5\u671F"
+    kind: excerpt
+    gloss: "\u5341\u4E8C\u6708"
+    note: "\u5DE6\u624B\u98DF\u6307\u4E2D\u6307\u5148\u53E0\u518D\u5206\uFF0C\u53F3\u98DF\u6307\u5728\u4E0B\u65B9\u6487\u52A8"
+    video_file: CSL/5400.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: be5068652b9839d4fb79c941766a7966, type: 3}
+    side: {fileID: 0}
+  - id: cn-113
+    term: "\u96F6"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 0
+    note: "\u6570\u5B570"
+    video_file: CSL/4079.mp4
+    recognition_id: 4079
+    clip: {fileID: 32900000, guid: b64ada09b0d06db4b9ba8e7c65931917, type: 3}
+    side: {fileID: 0}
+  - id: cn-114
+    term: "\u4E00"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 1
+    note: "\u5728\u8EAB\u524D\u7AD6\u8D77\u98DF\u6307"
+    video_file: CSL/5504.mp4
+    recognition_id: 5504
+    clip: {fileID: 32900000, guid: 1b79bec25ce2afd499d01894a368b57b, type: 3}
+    side: {fileID: 0}
+  - id: cn-115
+    term: "\u4E8C"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 2
+    note: "\u98DF\u6307\u548C\u4E2D\u6307\u5206\u5F00\uFF0C\u793A\u8303\u4E2D\u4E24\u6307\u5411\u4E0A"
+    video_file: CSL/2694.mp4
+    recognition_id: 2694
+    clip: {fileID: 32900000, guid: ae3390d59cb7d4d4ab1e5fe0ecf3c066, type: 3}
+    side: {fileID: 32900000, guid: efa82d9b345cb9b4ba10f17a3e1a6e17, type: 3}
+  - id: cn-116
+    term: "\u4E09"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 3
+    note: "\u4E2D\u6307\u3001\u65E0\u540D\u6307\u548C\u5C0F\u6307\u4F38\u76F4\u5206\u5F00\uFF0C\u4FDD\u6301\u624B\u5F62"
+    video_file: CSL/2659.mp4
+    recognition_id: 2659
+    clip: {fileID: 32900000, guid: ca00d34580889384b867ddb679eebffb, type: 3}
+    side: {fileID: 0}
+  - id: cn-117
+    term: "\u56DB"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 4
+    note: "\u6570\u5B574"
+    video_file: CSL/2853.mp4
+    recognition_id: 2853
+    clip: {fileID: 32900000, guid: e2c5aac2aba0dc5448cc3ca28e0f06da, type: 3}
+    side: {fileID: 0}
+  - id: cn-118
+    term: "\u4E94"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 5
+    note: "\u793A\u8303\u4E2D\u638C\u5FC3\u5411\u5916\uFF0C\u4E94\u6307\u5F20\u5F00\u505C\u4F4F"
+    video_file: CSL/5513.mp4
+    recognition_id: 5513
+    clip: {fileID: 32900000, guid: 9976dd0fcdab24144b53da0422725c4e, type: 3}
+    side: {fileID: 0}
+  - id: cn-119
+    term: "\u516D"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 6
+    note: "\u6570\u5B576"
+    video_file: CSL/1230.mp4
+    recognition_id: 1230
+    clip: {fileID: 32900000, guid: 5f8138f974ea4d64b934d5673cade43c, type: 3}
+    side: {fileID: 0}
+  - id: cn-120
+    term: "\u4E03"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 7
+    note: "\u6570\u5B577"
+    video_file: CSL/2676.mp4
+    recognition_id: 2676
+    clip: {fileID: 32900000, guid: 99e5ee472aa34594a9fa814780377488, type: 3}
+    side: {fileID: 0}
+  - id: cn-121
+    term: "\u516B"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 8
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u5F20\u5F00\uFF0C\u5176\u4F59\u4E09\u6307\u6536\u62E2"
+    video_file: CSL/5575.mp4
+    recognition_id: 5575
+    clip: {fileID: 32900000, guid: 2bc7750092639234bb877abfeb806af4, type: 3}
+    side: {fileID: 0}
+  - id: cn-122
+    term: "\u4E5D"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 9
+    note: "\u6570\u5B579"
+    video_file: CSL/0145.mp4
+    recognition_id: 0145
+    clip: {fileID: 32900000, guid: 5979b09dcd5a2854bbb3f0b1d003f70b, type: 3}
+    side: {fileID: 0}
+  - id: cn-123
+    term: "\u5341"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 10
+    note: "\u98DF\u6307\u548C\u4E2D\u6307\u76F8\u53E0\u505C\u4F4F\uFF0C\u6CE8\u610F\u4E0E\u300C\u662F\u300D\u533A\u5206"
+    video_file: CSL/1658.mp4
+    recognition_id: 1658
+    clip: {fileID: 32900000, guid: cde3a1df567a99243a737cc69598adc7, type: 3}
+    side: {fileID: 0}
+  - id: cn-124
+    term: "\u767E"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: 100
+    note: "\u6570\u5B57100\uFF0C\u5373\u4E00\u767E"
+    video_file: CSL/0831.mp4
+    recognition_id: 0831
+    clip: {fileID: 32900000, guid: 7be84d825206bf44ca357e9a793a3813, type: 3}
+    side: {fileID: 0}
+  - id: cn-125
+    term: "\u5343"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: exact
+    gloss: "\u5343"
+    note: "\u4F38\u51FA\u98DF\u6307\uFF0C\u5728\u7A7A\u4E2D\u5199\u5343\uFF0C\u8868\u793A\u4E00\u5343"
+    video_file: CSL/1996.mp4
+    recognition_id: 1996
+    clip: {fileID: 32900000, guid: ca558ee3c39bf454189caddf6b61faf9, type: 3}
+    side: {fileID: 0}
+  - id: cn-126
+    term: "\u7B2C\u4E00"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: exact
+    gloss: "\u7B2C\u4E00"
+    note: "\u53F3\u98DF\u6307\u78B0\u5DE6\u62C7\u6307\u518D\u5411\u4E0A\u79FB"
+    video_file: CSL/4758.mp4
+    recognition_id: 4758
+    clip: {fileID: 32900000, guid: 85a4e4d70f488c245b3d31d3127ca0a6, type: 3}
+    side: {fileID: 0}
+  - id: cn-127
+    term: "\u7B2C\u4E8C"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u5176\u6B21"
+    note: "\u8868\u793A\u5176\u6B21\uFF0C\u53F3\u98DF\u6307\u6572\u5DE6\u98DF\u6307\u5C16"
+    video_file: CSL/1226.mp4
+    recognition_id: 1226
+    clip: {fileID: 32900000, guid: 9b238b136a15b144390e57dd94273e11, type: 3}
+    side: {fileID: 0}
+  - id: cn-128
+    term: "\u591A\u5C11"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u6570"
+    note: "\u95EE\u6570\u91CF\uFF0C\u638C\u5FC3\u671D\u81EA\u5DF1\uFF0C\u4E94\u6307\u5206\u5F00\uFF0C\u6307\u5C16\u4EA4\u66FF\u70B9\u52A8"
+    video_file: CSL/6304.mp4
+    recognition_id: 6304
+    clip: {fileID: 32900000, guid: 5ccdd93916115434fb16376585de4e3c, type: 3}
+    side: {fileID: 0}
+  - id: cn-129
+    term: "\u51E0\u4E2A"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: sequence
+    gloss: "\u6570 \xB7 \u4E2A"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/6304-3213.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: ad3a96789a6a7de4d876d72e12a9d43f, type: 3}
+    side: {fileID: 0}
+  - id: cn-130
+    term: "\u5168\u90E8"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u90FD"
+    note: "\u53CC\u624B\u5411\u4E0B\u5212\u5F27\uFF0C\u638C\u5FC3\u8F6C\u5411\u4E0A\uFF0C\u624B\u8155\u9760\u62E2"
+    video_file: CSL/3587.mp4
+    recognition_id: 3587
+    clip: {fileID: 32900000, guid: 6e8c65e9e9c135144a114996ef7aa687, type: 3}
+    side: {fileID: 32900000, guid: 9f65ec56b6b7b9e44bd40ab2ac661eed, type: 3}
+  - id: cn-131
+    term: "\u4E00\u534A"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u534A"
+    note: "\u534A"
+    video_file: CSL/2692.mp4
+    recognition_id: 2692
+    clip: {fileID: 32900000, guid: 604d660c2c331bc409cdbd21a6ef787a, type: 3}
+    side: {fileID: 0}
+  - id: cn-132
+    term: "\u7EA2\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u7EA2"
+    note: "\u7EA2"
+    video_file: CSL/5855.mp4
+    recognition_id: 5855
+    clip: {fileID: 32900000, guid: cfa84d9d76246674f82ff259252bfe73, type: 3}
+    side: {fileID: 0}
+  - id: cn-133
+    term: "\u9EC4\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u9EC4"
+    note: "\u9EC4\uFF0C\u9009\u7528\u7B2C\u4E00\u79CD\u6253\u6CD5"
+    video_file: CSL/6343.mp4
+    recognition_id: 6343
+    clip: {fileID: 32900000, guid: ccac1854651734145b7750a9813fe48f, type: 3}
+    side: {fileID: 0}
+  - id: cn-134
+    term: "\u84DD\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u84DD"
+    note: "\u84DD\uFF0C\u9009\u7528\u7B2C\u4E8C\u79CD\u6253\u6CD5"
+    video_file: CSL/6645.mp4
+    recognition_id: 6645
+    clip: {fileID: 32900000, guid: 9dcb1b714c97a3940af63f2c55989f1b, type: 3}
+    side: {fileID: 0}
+  - id: cn-135
+    term: "\u7EFF\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u8336"
+    note: "\u8336\uFF0C\u8BCD\u5178\u540C\u5F62\u4E49\u9879\u542B\u7EFF"
+    video_file: CSL/2533.mp4
+    recognition_id: 2533
+    clip: {fileID: 32900000, guid: c38b2a1fcb0ac5141b91d41cb3eb9f4c, type: 3}
+    side: {fileID: 0}
+  - id: cn-136
+    term: "\u9ED1\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u9ED1"
+    note: "\u9ED1"
+    video_file: CSL/4027.mp4
+    recognition_id: 4027
+    clip: {fileID: 32900000, guid: 59cc71647c9193249893bfd0d1f80d98, type: 3}
+    side: {fileID: 0}
+  - id: cn-137
+    term: "\u767D\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u767D"
+    note: "\u767D"
+    video_file: CSL/4485.mp4
+    recognition_id: 4485
+    clip: {fileID: 32900000, guid: e7d2c49815432dd4c899cabd416af503, type: 3}
+    side: {fileID: 0}
+  - id: cn-138
+    term: "\u7070\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: exact
+    gloss: "\u7070\u8272"
+    note: "\u7070\u8272"
+    video_file: CSL/3910.mp4
+    recognition_id: 3910
+    clip: {fileID: 32900000, guid: e2eef5da9d321d443b6d7cade71e800e, type: 3}
+    side: {fileID: 0}
+  - id: cn-139
+    term: "\u6A59\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: exact
+    gloss: "\u6A59\u8272"
+    note: "\u6A59\u8272"
+    video_file: CSL/6369.mp4
+    recognition_id: 6369
+    clip: {fileID: 32900000, guid: 58ff5ac10e6f2fa4483a79fec708e232, type: 3}
+    side: {fileID: 0}
+  - id: cn-140
+    term: "\u7D2B\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u7D2B"
+    note: "\u7D2B"
+    video_file: CSL/5736.mp4
+    recognition_id: 5736
+    clip: {fileID: 32900000, guid: 25046f88b2d8c304c8801d1160302a72, type: 3}
+    side: {fileID: 0}
+  - id: cn-141
+    term: "\u7C89\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u7C89\u7EA2\u8272"
+    note: "\u7C89\u7EA2\u8272"
+    video_file: CSL/4851.mp4
+    recognition_id: 4851
+    clip: {fileID: 32900000, guid: 7a7a8ad070303c44e969bac05081bdcc, type: 3}
+    side: {fileID: 0}
+  - id: cn-142
+    term: "\u68D5\u8272"
+    category: "\u6570\u5B57\u989C\u8272"
+    kind: alias
+    gloss: "\u5496\u5561\u8272"
+    note: "\u5496\u5561\u8272"
+    video_file: CSL/5239.mp4
+    recognition_id: 5239
+    clip: {fileID: 32900000, guid: 06618168ccfcd5249bc64d61e977d1c8, type: 3}
+    side: {fileID: 0}
+  - id: cn-143
+    term: "\u8FD9\u91CC"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u8FD9\u91CC"
+    note: "\u5728\u8EAB\u524D\u5411\u4E0B\u6307\u70B9\u4E24\u6B21"
+    video_file: CSL/4652.mp4
+    recognition_id: 4652
+    clip: {fileID: 32900000, guid: e7fe9c2e6f116b94497856c65f78b7b3, type: 3}
+    side: {fileID: 32900000, guid: 6a006855bbbc4c54bb98d3274666ec0f, type: 3}
+  - id: cn-144
+    term: "\u90A3\u91CC"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u90A3\u91CC"
+    note: "\u98DF\u6307\u671D\u6240\u6307\u5730\u70B9\u70B9\u4E24\u4E0B\uFF0C\u4E2D\u95F4\u7A0D\u6536\u56DE"
+    video_file: CSL/5742.mp4
+    recognition_id: 5742
+    clip: {fileID: 32900000, guid: 59ffa118daf7dc645a08010d2c0485bf, type: 3}
+    side: {fileID: 32900000, guid: fbed64f576407884a9a73eb3ea0d0741, type: 3}
+  - id: cn-145
+    term: "\u54EA\u91CC"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: alias
+    gloss: "\u4EC0\u4E48"
+    note: "\u7AD6\u8D77\u98DF\u6307\u5DE6\u53F3\u6446\u52A8\uFF0C\u914D\u5408\u7591\u95EE\u8868\u60C5\uFF0C\u548C\u201C\u4EC0\u4E48\u201D\u540C\u5F62"
+    video_file: CSL/0109.mp4
+    recognition_id: 0109
+    clip: {fileID: 32900000, guid: 30c1337219067a94c9f0a484c895750c, type: 3}
+    side: {fileID: 32900000, guid: 6b5430d577bd2424caf0701a25fa3e6f, type: 3}
+  - id: cn-146
+    term: "\u5BB6\u91CC"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: alias
+    gloss: "\u5BB6"
+    note: "\u5BB6\uFF0C\u6307\u4F4F\u6240"
+    video_file: CSL/5726.mp4
+    recognition_id: 5726
+    clip: {fileID: 32900000, guid: 0524032ac6f027448a9e82d175fa2f98, type: 3}
+    side: {fileID: 0}
+  - id: cn-147
+    term: "\u5B66\u6821"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u5B66\u6821"
+    note: "\u5B66\u6821"
+    video_file: CSL/1251.mp4
+    recognition_id: 1251
+    clip: {fileID: 32900000, guid: cae5b6f4dbcc3d34c9865157573fbcd0, type: 3}
+    side: {fileID: 0}
+  - id: cn-148
+    term: "\u533B\u9662"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u533B\u9662"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u5728\u989D\u524D\u4EA4\u53C9\uFF0C\u518D\u7528\u53CC\u624B\u642D\u6210\u5C4B\u9876"
+    video_file: CSL/1284.mp4
+    recognition_id: 1284
+    clip: {fileID: 32900000, guid: eb20bf84286e12646b56bcc31bfd3a73, type: 3}
+    side: {fileID: 32900000, guid: 1d96e50bc50e59045a5106a0e50af262, type: 3}
+  - id: cn-149
+    term: "\u5546\u5E97"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u5546\u5E97"
+    note: "\u5546\u5E97"
+    video_file: CSL/4303.mp4
+    recognition_id: 4303
+    clip: {fileID: 32900000, guid: 122fa8b103d84ec479ce9fbd4da929f2, type: 3}
+    side: {fileID: 0}
+  - id: cn-150
+    term: "\u8D85\u5E02"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u8D85\u5E02"
+    note: "\u8D85\u5E02"
+    video_file: CSL/1823.mp4
+    recognition_id: 1823
+    clip: {fileID: 32900000, guid: 83155fca317774a408c23ac06dbe2867, type: 3}
+    side: {fileID: 0}
+  - id: cn-151
+    term: "\u5E02\u573A"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u5E02\u573A"
+    note: "\u5E02\u573A"
+    video_file: CSL/4897.mp4
+    recognition_id: 4897
+    clip: {fileID: 32900000, guid: 91589ea5510cd6b4fa2dbf18adfee30c, type: 3}
+    side: {fileID: 0}
+  - id: cn-152
+    term: "\u94F6\u884C"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u94F6\u884C"
+    note: "\u94F6\u884C"
+    video_file: CSL/3789.mp4
+    recognition_id: 3789
+    clip: {fileID: 32900000, guid: 34a46eb45f3b01447a403faca7e7d981, type: 3}
+    side: {fileID: 0}
+  - id: cn-153
+    term: "\u8F66\u7AD9"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u8F66\u7AD9"
+    note: "\u8F6C\u65B9\u5411\u76D8\u540E\u4E24\u6307\u7ACB\u5728\u638C\u4E0A\uFF0C\u6307\u6C7D\u8F66\u7AD9"
+    video_file: CSL/5894.mp4
+    recognition_id: 5894
+    clip: {fileID: 32900000, guid: 6640c63a0a091b046a5195690e63ffd3, type: 3}
+    side: {fileID: 0}
+  - id: cn-154
+    term: "\u673A\u573A"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u673A\u573A"
+    note: "\u673A\u573A"
+    video_file: CSL/4066.mp4
+    recognition_id: 4066
+    clip: {fileID: 32900000, guid: 43c368e37c8f8c249930fc4fa3b778d9, type: 3}
+    side: {fileID: 0}
+  - id: cn-155
+    term: "\u516C\u56ED"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u516C\u56ED"
+    note: "\u516C\u56ED"
+    video_file: CSL/2838.mp4
+    recognition_id: 2838
+    clip: {fileID: 32900000, guid: 102b6c7901bc0124abf4716a1fd1142f, type: 3}
+    side: {fileID: 0}
+  - id: cn-156
+    term: "\u5395\u6240"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u5395\u6240"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u5F2F\u66F2\uFF0C\u53E6\u4E09\u6307\u76F4\u7ACB\uFF0C\u638C\u5FC3\u671D\u524D\uFF0C\u5DE6\u53F3\u8F7B\u6643"
+    video_file: CSL/6149.mp4
+    recognition_id: 6149
+    clip: {fileID: 32900000, guid: d063f10c85ecbea46b1bcce363400f91, type: 3}
+    side: {fileID: 0}
+  - id: cn-157
+    term: "\u529E\u516C\u5BA4"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u529E\u516C\u5BA4"
+    note: "\u529E\u516C\u5BA4"
+    video_file: CSL/0226.mp4
+    recognition_id: 0226
+    clip: {fileID: 32900000, guid: 83ce698d1fe3a2846905956429a07e79, type: 3}
+    side: {fileID: 0}
+  - id: cn-158
+    term: "\u6559\u5BA4"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u6559\u5BA4"
+    note: "\u6559\u5BA4"
+    video_file: CSL/6488.mp4
+    recognition_id: 6488
+    clip: {fileID: 32900000, guid: 1c924f982fff80a458c8162dd59263d3, type: 3}
+    side: {fileID: 0}
+  - id: cn-159
+    term: "\u56FE\u4E66\u9986"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u56FE\u4E66\u9986"
+    note: "\u56FE\u4E66\u9986"
+    video_file: CSL/5466.mp4
+    recognition_id: 5466
+    clip: {fileID: 32900000, guid: 1d6a31ae406693849acb76e930ed0af6, type: 3}
+    side: {fileID: 0}
+  - id: cn-160
+    term: "\u9910\u5385"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: alias
+    gloss: "\u98DF\u5802"
+    note: "\u98DF\u5802\uFF0C\u6307\u7528\u9910\u573A\u6240"
+    video_file: CSL/2492.mp4
+    recognition_id: 2492
+    clip: {fileID: 32900000, guid: 63e10168a4436f648858f0b54a4fd0b7, type: 3}
+    side: {fileID: 0}
+  - id: cn-161
+    term: "\u996D\u5E97"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: alias
+    gloss: "\u98DF\u5802"
+    note: "\u98DF\u5802\uFF0C\u6307\u7528\u9910\u573A\u6240"
+    video_file: CSL/2492.mp4
+    recognition_id: 2492
+    clip: {fileID: 32900000, guid: 63e10168a4436f648858f0b54a4fd0b7, type: 3}
+    side: {fileID: 0}
+  - id: cn-162
+    term: "\u57CE\u5E02"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: alias
+    gloss: "\u5E02"
+    note: "\u5E02\uFF0C\u9009\u7528\u76F4\u8F96\u5E02\u7684\u6253\u6CD5"
+    video_file: CSL/5650.mp4
+    recognition_id: 5650
+    clip: {fileID: 32900000, guid: b28a026a7d14890428fe8959d4d59da4, type: 3}
+    side: {fileID: 0}
+  - id: cn-163
+    term: "\u4E61\u6751"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: alias
+    gloss: "\u519C\u6751"
+    note: "\u519C\u6751"
+    video_file: CSL/1664.mp4
+    recognition_id: 1664
+    clip: {fileID: 32900000, guid: 5729b59b5e6f4f64ca907dbc1887d10d, type: 3}
+    side: {fileID: 0}
+  - id: cn-164
+    term: "\u5317\u4EAC"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u5317\u4EAC"
+    note: "\u5317\u4EAC"
+    video_file: CSL/6593.mp4
+    recognition_id: 6593
+    clip: {fileID: 32900000, guid: fd0d233d57835854faeaded04b93a0f4, type: 3}
+    side: {fileID: 0}
+  - id: cn-165
+    term: "\u4E0A\u6D77"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u4E0A\u6D77"
+    note: "\u4E0A\u6D77"
+    video_file: CSL/5678.mp4
+    recognition_id: 5678
+    clip: {fileID: 32900000, guid: 693bf5052820fdd4e82a689af6e137aa, type: 3}
+    side: {fileID: 0}
+  - id: cn-166
+    term: "\u5730\u94C1"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u5730\u94C1"
+    note: "\u5730\u94C1"
+    video_file: CSL/2979.mp4
+    recognition_id: 2979
+    clip: {fileID: 32900000, guid: 926160b24bc3c0e4882ed661cbacf67d, type: 3}
+    side: {fileID: 0}
+  - id: cn-167
+    term: "\u516C\u4EA4\u8F66"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u516C\u4EA4\u8F66"
+    note: "\u516C\u4EA4\u8F66"
+    video_file: CSL/5314.mp4
+    recognition_id: 5314
+    clip: {fileID: 32900000, guid: 0f6b13dffa7387b42a87ea2c8985d7d6, type: 3}
+    side: {fileID: 0}
+  - id: cn-168
+    term: "\u6C7D\u8F66"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u6C7D\u8F66"
+    note: "\u6C7D\u8F66\u6216\u9A7E\u9A76"
+    video_file: CSL/2776.mp4
+    recognition_id: 2776
+    clip: {fileID: 32900000, guid: c5951e8ba1678134983974431e566ce7, type: 3}
+    side: {fileID: 0}
+  - id: cn-169
+    term: "\u51FA\u79DF\u8F66"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u51FA\u79DF\u8F66"
+    note: "\u51FA\u79DF\u8F66"
+    video_file: CSL/1383.mp4
+    recognition_id: 1383
+    clip: {fileID: 32900000, guid: 453f051d2b8aac749be79c47f36f2924, type: 3}
+    side: {fileID: 0}
+  - id: cn-170
+    term: "\u81EA\u884C\u8F66"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u81EA\u884C\u8F66"
+    note: "\u9A91\u81EA\u884C\u8F66"
+    video_file: CSL/3887.mp4
+    recognition_id: 3887
+    clip: {fileID: 32900000, guid: 63b265ede1ca3f34ca6f864684a93006, type: 3}
+    side: {fileID: 0}
+  - id: cn-171
+    term: "\u8D70\u8DEF"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: alias
+    gloss: "\u8D70"
+    note: "\u98DF\u6307\u548C\u4E2D\u6307\u5411\u4E0B\uFF0C\u4EA4\u66FF\u5411\u524D\u8D70"
+    video_file: CSL/1887.mp4
+    recognition_id: 1887
+    clip: {fileID: 32900000, guid: 457ca775800e7c740b7fc0b2ec551409, type: 3}
+    side: {fileID: 32900000, guid: 418be135586b81042be7ae784cf0ea20, type: 3}
+  - id: cn-172
+    term: "\u56DE\u5BB6"
+    category: "\u5730\u70B9\u51FA\u884C"
+    kind: exact
+    gloss: "\u56DE\u5BB6"
+    note: "\u5411\u5916\u6325\u624B\u518D\u642D\u5C4B\u9876\uFF0C\u8868\u793A\u5373\u5C06\u56DE\u5BB6"
+    video_file: CSL/0869.mp4
+    recognition_id: 0869
+    clip: {fileID: 32900000, guid: 7d52ee2253621c948aae3b720e897514, type: 3}
+    side: {fileID: 32900000, guid: b3ff6b07b4bcf784d9c437e0656c7128, type: 3}
+  - id: cn-173
+    term: "\u5B66\u4E60"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u5B66\u4E60"
+    note: "\u5B66\u4E60\u77E5\u8BC6"
+    video_file: CSL/4462.mp4
+    recognition_id: 4462
+    clip: {fileID: 32900000, guid: a62d3266c3a829149b8988caa1444cb9, type: 3}
+    side: {fileID: 0}
+  - id: cn-174
+    term: "\u5DE5\u4F5C"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u5DE5\u4F5C"
+    note: "\u5148\u642D\u5DE5\u5B57\u518D\u78B0\u62F3\uFF0C\u4E5F\u53EF\u8868\u793A\u4E0A\u73ED"
+    video_file: CSL/2130.mp4
+    recognition_id: 2130
+    clip: {fileID: 32900000, guid: cd69ccd03add3e64399970c1ab602b4c, type: 3}
+    side: {fileID: 0}
+  - id: cn-175
+    term: "\u4E0A\u73ED"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u4E0A\u73ED"
+    note: "\u5148\u5411\u4E0A\u6307\uFF0C\u518D\u7528\u53F3\u62F3\u6572\u5DE6\u62F3"
+    video_file: CSL/3670.mp4
+    recognition_id: 3670
+    clip: {fileID: 32900000, guid: f54d3d9869bdbf347abd525e4955342f, type: 3}
+    side: {fileID: 0}
+  - id: cn-176
+    term: "\u4E0B\u73ED"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u4E0B\u73ED"
+    note: "\u5148\u5411\u4E0B\u6307\uFF0C\u518D\u7528\u53F3\u62F3\u6572\u5DE6\u62F3"
+    video_file: CSL/0158.mp4
+    recognition_id: 0158
+    clip: {fileID: 32900000, guid: 0e6701a76fcadb74ea093dec45194822, type: 3}
+    side: {fileID: 0}
+  - id: cn-177
+    term: "\u5F00\u4F1A"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u5F00\u4F1A"
+    note: "\u5F00\u4F1A"
+    video_file: CSL/5060.mp4
+    recognition_id: 5060
+    clip: {fileID: 32900000, guid: 9d603ca17d120494183e2da7e1f593c0, type: 3}
+    side: {fileID: 0}
+  - id: cn-178
+    term: "\u4F5C\u4E1A"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u4F5C\u4E1A"
+    note: "\u4F5C\u4E1A"
+    video_file: CSL/5651.mp4
+    recognition_id: 5651
+    clip: {fileID: 32900000, guid: 46e19804070f9014d8522596b3c9b2e2, type: 3}
+    side: {fileID: 0}
+  - id: cn-179
+    term: "\u8003\u8BD5"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u8003\u8BD5"
+    note: "\u6D4B\u9A8C"
+    video_file: CSL/1962.mp4
+    recognition_id: 1962
+    clip: {fileID: 32900000, guid: 5fc93d874ddba964191085c0256eeb1a, type: 3}
+    side: {fileID: 0}
+  - id: cn-180
+    term: "\u7B54\u6848"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u7B54\u6848"
+    note: "\u7B54\u6848"
+    video_file: CSL/0090.mp4
+    recognition_id: 0090
+    clip: {fileID: 32900000, guid: cdd3d30c507856b4d8178177b2da8c87, type: 3}
+    side: {fileID: 0}
+  - id: cn-181
+    term: "\u95EE\u9898"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: alias
+    gloss: "\u95EE\u53F7"
+    note: "\u95EE\u53F7\uFF0C\u8868\u793A\u7591\u95EE"
+    video_file: CSL/4825.mp4
+    recognition_id: 4825
+    clip: {fileID: 32900000, guid: 1c771ff1abb10804bb1de42e84969fee, type: 3}
+    side: {fileID: 0}
+  - id: cn-182
+    term: "\u7EC3\u4E60"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u7EC3\u4E60"
+    note: "\u7EC3\u4E60"
+    video_file: CSL/0253.mp4
+    recognition_id: 0253
+    clip: {fileID: 32900000, guid: caa291c839d6fde4d835594ea3b17879, type: 3}
+    side: {fileID: 0}
+  - id: cn-183
+    term: "\u8BFB\u4E66"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u8BFB\u4E66"
+    note: "\u8BFB\u4E66"
+    video_file: CSL/5142.mp4
+    recognition_id: 5142
+    clip: {fileID: 32900000, guid: 29e4becc08d561948b2bd9fb1c0c77a0, type: 3}
+    side: {fileID: 0}
+  - id: cn-184
+    term: "\u5199\u5B57"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u5199\u5B57"
+    note: "\u5199\u5B57"
+    video_file: CSL/1270.mp4
+    recognition_id: 1270
+    clip: {fileID: 32900000, guid: 3dbe405e2aa7e53438cc470a44236fe1, type: 3}
+    side: {fileID: 0}
+  - id: cn-185
+    term: "\u770B\u4E66"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: alias
+    gloss: "\u8BFB\u4E66"
+    note: "\u8BFB\u4E66\uFF0C\u8868\u793A\u9605\u8BFB"
+    video_file: CSL/5142.mp4
+    recognition_id: 5142
+    clip: {fileID: 32900000, guid: 29e4becc08d561948b2bd9fb1c0c77a0, type: 3}
+    side: {fileID: 0}
+  - id: cn-186
+    term: "\u542C\u8BFE"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: sequence
+    gloss: "\u542C \xB7 \u8BFE"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/4691-1395.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: b1b4ee2fedce55b478d687e5eb46892d, type: 3}
+    side: {fileID: 0}
+  - id: cn-187
+    term: "\u540C\u4E8B"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u540C\u4E8B"
+    note: "\u98DF\u4E2D\u6307\u5206\u5F00\u5411\u524D\uFF0C\u518D\u7528\u53F3\u62F3\u8F7B\u51FB\u5DE6\u62F3"
+    video_file: CSL/1830.mp4
+    recognition_id: 1830
+    clip: {fileID: 32900000, guid: ca4c33f679dbaca45889d0e2a8e4c68e, type: 3}
+    side: {fileID: 32900000, guid: 899d09c567f48744dad9a9bf50b64c97, type: 3}
+  - id: cn-188
+    term: "\u8001\u677F"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u8001\u677F"
+    note: "\u8001\u677F"
+    video_file: CSL/4946.mp4
+    recognition_id: 4946
+    clip: {fileID: 32900000, guid: b3f059fa4f4d6d8498c13886e3fd0206, type: 3}
+    side: {fileID: 0}
+  - id: cn-189
+    term: "\u516C\u53F8"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u516C\u53F8"
+    note: "\u516C\u53F8"
+    video_file: CSL/4904.mp4
+    recognition_id: 4904
+    clip: {fileID: 32900000, guid: b589e879a98de284da7da40b49af86fe, type: 3}
+    side: {fileID: 0}
+  - id: cn-190
+    term: "\u65F6\u95F4\u8868"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: sequence
+    gloss: "\u65F6\u95F4 \xB7 \u8868\u683C"
+    note: "\u53F3\u98DF\u6307\u5411\u4E0B\u8F6C\uFF0C\u53CC\u624B\u642D\u6210\u65B9\u683C\uFF0C\u53F3\u624B\u4E0B\u79FB"
+    video_file: CSL/3429-0921.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: c9928b72e30b52f4398a4b136485e34a, type: 3}
+    side: {fileID: 0}
+  - id: cn-191
+    term: "\u8BA1\u5212"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u8BA1\u5212"
+    note: "\u8BA1\u5212"
+    video_file: CSL/5634.mp4
+    recognition_id: 5634
+    clip: {fileID: 32900000, guid: ea0d7e144f33d5443aaa28a2ed813bd3, type: 3}
+    side: {fileID: 0}
+  - id: cn-192
+    term: "\u5B8C\u6210"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u5B8C\u6210"
+    note: "\u53CC\u638C\u7ACB\u8D77\uFF0C\u6307\u5C16\u5411\u62C7\u6307\u6536\u62E2\uFF0C\u518D\u5411\u4E0B\u7529\u5F00"
+    video_file: CSL/5291.mp4
+    recognition_id: 5291
+    clip: {fileID: 32900000, guid: ab0f7b1b3c2517b41879267ab23539c4, type: 3}
+    side: {fileID: 32900000, guid: f51da1951a6054843994adcd43352a0d, type: 3}
+  - id: cn-193
+    term: "\u5F00\u59CB"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u5F00\u59CB"
+    note: "\u5F00\u59CB"
+    video_file: CSL/3308.mp4
+    recognition_id: 3308
+    clip: {fileID: 32900000, guid: f53d9052188c33241a8c553561e252a0, type: 3}
+    side: {fileID: 0}
+  - id: cn-194
+    term: "\u7ED3\u675F"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: alias
+    gloss: "\u5B8C\u6210"
+    note: "\u540C\u300C\u5B8C\u6210\u300D\uFF0C\u53CC\u638C\u7ACB\u8D77\uFF0C\u6536\u6307\u540E\u5411\u4E0B\u7529\u5F00"
+    video_file: CSL/5291.mp4
+    recognition_id: 5291
+    clip: {fileID: 32900000, guid: ab0f7b1b3c2517b41879267ab23539c4, type: 3}
+    side: {fileID: 32900000, guid: f51da1951a6054843994adcd43352a0d, type: 3}
+  - id: cn-195
+    term: "\u91CD\u8981"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: alias
+    gloss: "\u91CD"
+    note: "\u98DF\u6307\u4F38\u76F4\uFF0C\u62C7\u6307\u6536\u5728\u98DF\u6307\u6839\u90E8\uFF0C\u624B\u80CC\u5411\u4E0B\u843D\u5230\u638C\u4E0A"
+    video_file: CSL/1779.mp4
+    recognition_id: 1779
+    clip: {fileID: 32900000, guid: 9e8c7e5a869b95a4ba17e7b21fc4af6d, type: 3}
+    side: {fileID: 0}
+  - id: cn-196
+    term: "\u5BB9\u6613"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u5BB9\u6613"
+    note: "\u62C7\u6307\u4F38\u51FA\uFF0C\u98DF\u6307\u5728\u592A\u9633\u7A74\u65C1\u5411\u4E0B\u5F2F\u4E24\u6B21"
+    video_file: CSL/0963.mp4
+    recognition_id: 0963
+    clip: {fileID: 32900000, guid: 2ebabd1eb62311c4b8c9743f3fc06e71, type: 3}
+    side: {fileID: 32900000, guid: 52785d3aafe00364a8056e50e3a6a07a, type: 3}
+  - id: cn-197
+    term: "\u56F0\u96BE"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u56F0\u96BE"
+    note: "\u8270\u96BE"
+    video_file: CSL/0701.mp4
+    recognition_id: 0701
+    clip: {fileID: 32900000, guid: 8cb27c9d6d087404aa6ed20447c31cd8, type: 3}
+    side: {fileID: 0}
+  - id: cn-198
+    term: "\u9700\u8981"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u9700\u8981"
+    note: "\u638C\u5FC3\u5411\u4E0A\uFF0C\u5411\u81EA\u5DF1\u8F7B\u6536\u4E24\u4E0B"
+    video_file: CSL/5610.mp4
+    recognition_id: 5610
+    clip: {fileID: 32900000, guid: 4ac00c4d7cc5c5a458b079a5dfeb515b, type: 3}
+    side: {fileID: 32900000, guid: fed0b5d38eee2554dbd90e61faea30a7, type: 3}
+  - id: cn-199
+    term: "\u529E\u6CD5"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u529E\u6CD5"
+    note: "\u529E\u6CD5"
+    video_file: CSL/4729.mp4
+    recognition_id: 4729
+    clip: {fileID: 32900000, guid: 207479c9d04f16b4bb5b34fdb76ffb67, type: 3}
+    side: {fileID: 0}
+  - id: cn-200
+    term: "\u673A\u4F1A"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u673A\u4F1A"
+    note: "\u673A\u4F1A"
+    video_file: CSL/2173.mp4
+    recognition_id: 2173
+    clip: {fileID: 32900000, guid: dbd804bb7c100cf4a88c77ba684e590c, type: 3}
+    side: {fileID: 0}
+  - id: cn-201
+    term: "\u4F11\u5047"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: alias
+    gloss: "\u4F11\u606F"
+    note: "\u540C\u300C\u4F11\u606F\u300D\uFF0C\u53CC\u624B\u4EA4\u53C9\u8D34\u80F8"
+    video_file: CSL/6105.mp4
+    recognition_id: 6105
+    clip: {fileID: 32900000, guid: 0429142aab3842746ad2c3a61089a324, type: 3}
+    side: {fileID: 32900000, guid: 3f6eaef17e3db034da227ca88e611326, type: 3}
+  - id: cn-202
+    term: "\u57F9\u8BAD"
+    category: "\u5B66\u4E60\u5DE5\u4F5C"
+    kind: exact
+    gloss: "\u57F9\u8BAD"
+    note: "\u57F9\u8BAD"
+    video_file: CSL/5218.mp4
+    recognition_id: 5218
+    clip: {fileID: 32900000, guid: 2fe687ff0efe0544f896d75f4b3a61d9, type: 3}
+    side: {fileID: 0}
+  - id: cn-203
+    term: "\u7C73\u996D"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: alias
+    gloss: "\u7C73"
+    note: "\u7C73\uFF0C\u6307\u7C73\u996D\u6216\u7CAE\u98DF"
+    video_file: CSL/5954.mp4
+    recognition_id: 5954
+    clip: {fileID: 32900000, guid: dba3870b8f6be544b96f8d473c54142c, type: 3}
+    side: {fileID: 0}
+  - id: cn-204
+    term: "\u9762\u6761"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u9762\u6761"
+    note: "\u9762\u6761"
+    video_file: CSL/2828.mp4
+    recognition_id: 2828
+    clip: {fileID: 32900000, guid: 4b8b72b2c441e0443b1ab0984cdd6c12, type: 3}
+    side: {fileID: 0}
+  - id: cn-205
+    term: "\u9992\u5934"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u9992\u5934"
+    note: "\u9992\u5934"
+    video_file: CSL/2806.mp4
+    recognition_id: 2806
+    clip: {fileID: 32900000, guid: ad8feff673ee94a4ca04b2d3fe2edea5, type: 3}
+    side: {fileID: 0}
+  - id: cn-206
+    term: "\u5305\u5B50"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u5305\u5B50"
+    note: "\u5305\u5B50"
+    video_file: CSL/6664.mp4
+    recognition_id: 6664
+    clip: {fileID: 32900000, guid: 2af6b321de7d9cb44bcf38138ef3851c, type: 3}
+    side: {fileID: 0}
+  - id: cn-207
+    term: "\u997A\u5B50"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u997A\u5B50"
+    note: "\u997A\u5B50"
+    video_file: CSL/2908.mp4
+    recognition_id: 2908
+    clip: {fileID: 32900000, guid: fddea2c048aa63a4d985cf18106223c4, type: 3}
+    side: {fileID: 0}
+  - id: cn-208
+    term: "\u9762\u5305"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u9762\u5305"
+    note: "\u9762\u5305"
+    video_file: CSL/2985.mp4
+    recognition_id: 2985
+    clip: {fileID: 32900000, guid: 32cf9932f73e3334598e441763343014, type: 3}
+    side: {fileID: 0}
+  - id: cn-209
+    term: "\u9E21\u86CB"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u9E21\u86CB"
+    note: "\u9E21\u86CB"
+    video_file: CSL/1747.mp4
+    recognition_id: 1747
+    clip: {fileID: 32900000, guid: 337237e136964104b8347730a7efc2a0, type: 3}
+    side: {fileID: 0}
+  - id: cn-210
+    term: "\u9E21\u8089"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: sequence
+    gloss: "\u9E21 \xB7 \u8089"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/0021-4270.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 24474490ea0001f4bac0b482d11c3f0e, type: 3}
+    side: {fileID: 0}
+  - id: cn-211
+    term: "\u725B\u8089"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: sequence
+    gloss: "\u725B \xB7 \u8089"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/5912-4270.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: d46f1174bbe808c4b96d8bb1fbc6ac11, type: 3}
+    side: {fileID: 0}
+  - id: cn-212
+    term: "\u9C7C"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u9C7C"
+    note: "\u9C7C"
+    video_file: CSL/0300.mp4
+    recognition_id: 0300
+    clip: {fileID: 32900000, guid: c96aceaa1cdfa1640ae9133e6bea6076, type: 3}
+    side: {fileID: 0}
+  - id: cn-213
+    term: "\u852C\u83DC"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: sequence
+    gloss: "\u83DC \xB7 \u83DC"
+    note: "\u64AE\u6307\u4E0A\u79FB\u5E76\u5F20\u5F00\uFF0C\u505A\u4E24\u6B21\u3002\u793A\u8303\u91CD\u590D\u540C\u4E00\u6BB5"
+    video_file: CSL/0356-0356.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 31c89789ea226a8499026ff70ae2be22, type: 3}
+    side: {fileID: 0}
+  - id: cn-214
+    term: "\u6C34\u679C"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u6C34\u679C"
+    note: "\u6C34\u679C"
+    video_file: CSL/0165.mp4
+    recognition_id: 0165
+    clip: {fileID: 32900000, guid: fd5135af017cf8e48be302481fcc06e7, type: 3}
+    side: {fileID: 0}
+  - id: cn-215
+    term: "\u82F9\u679C"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u82F9\u679C"
+    note: "\u82F9\u679C"
+    video_file: CSL/0514.mp4
+    recognition_id: 0514
+    clip: {fileID: 32900000, guid: 9c5e79d576013a146b8f949ab481ffd7, type: 3}
+    side: {fileID: 0}
+  - id: cn-216
+    term: "\u9999\u8549"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u9999\u8549"
+    note: "\u9999\u8549"
+    video_file: CSL/6195.mp4
+    recognition_id: 6195
+    clip: {fileID: 32900000, guid: 5276e6c2610f40e48bd94e85cf872e2d, type: 3}
+    side: {fileID: 0}
+  - id: cn-217
+    term: "\u6A59\u5B50"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u6A59\u5B50"
+    note: "\u6A59\u5B50"
+    video_file: CSL/3368.mp4
+    recognition_id: 3368
+    clip: {fileID: 32900000, guid: a482cb8a12f87894bb8e40f0e8105be5, type: 3}
+    side: {fileID: 0}
+  - id: cn-218
+    term: "\u725B\u5976"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u725B\u5976"
+    note: "\u725B\u5976"
+    video_file: CSL/0968.mp4
+    recognition_id: 0968
+    clip: {fileID: 32900000, guid: 26267d3046a60d64fbddf0f2a05f139d, type: 3}
+    side: {fileID: 0}
+  - id: cn-219
+    term: "\u5496\u5561"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u5496\u5561"
+    note: "\u5496\u5561"
+    video_file: CSL/5353.mp4
+    recognition_id: 5353
+    clip: {fileID: 32900000, guid: 5ce40ae0375bdf646bc509f86796a3b0, type: 3}
+    side: {fileID: 0}
+  - id: cn-220
+    term: "\u8336"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u8336"
+    note: "\u8336"
+    video_file: CSL/2533.mp4
+    recognition_id: 2533
+    clip: {fileID: 32900000, guid: c38b2a1fcb0ac5141b91d41cb3eb9f4c, type: 3}
+    side: {fileID: 0}
+  - id: cn-221
+    term: "\u996D"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u996D"
+    note: "\u8868\u793A\u8FDB\u9910\uFF0C\u7528\u4E24\u6307\u5F80\u5634\u8FB9\u62E8"
+    video_file: CSL/3388.mp4
+    recognition_id: 3388
+    clip: {fileID: 32900000, guid: d2dab7c508895f7468299846598f1351, type: 3}
+    side: {fileID: 32900000, guid: baf1fec3d100c0e47b1ef9ca32f1a3f8, type: 3}
+  - id: cn-222
+    term: "\u83DC"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u83DC"
+    note: "\u4E94\u6307\u64AE\u5408\uFF0C\u6307\u5C16\u671D\u4E0A\uFF0C\u624B\u7A0D\u62AC\u8D77\u65F6\u5F20\u5F00"
+    video_file: CSL/0356.mp4
+    recognition_id: 0356
+    clip: {fileID: 32900000, guid: f1933c13f1c506d4c954f9bc7ff8e81a, type: 3}
+    side: {fileID: 32900000, guid: a96a2b78973f8384d8fe070d2e96de86, type: 3}
+  - id: cn-223
+    term: "\u65E9\u9910"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: sequence
+    gloss: "\u65E9\u4E0A \xB7 \u996D"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/1224-3388.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 8630bda9ec508b04382f5e72b226c638, type: 3}
+    side: {fileID: 0}
+  - id: cn-224
+    term: "\u5348\u9910"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: sequence
+    gloss: "\u4E2D\u5348 \xB7 \u996D"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/3382-3388.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 45ff7d8ea80b7454fa11711976c8e3d8, type: 3}
+    side: {fileID: 0}
+  - id: cn-225
+    term: "\u665A\u9910"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: sequence
+    gloss: "\u665A\u4E0A \xB7 \u996D"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/1406-3388.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: f3977c762e32bae4f91cd63774ce38e4, type: 3}
+    side: {fileID: 0}
+  - id: cn-226
+    term: "\u4E70"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u4E70"
+    note: "\u53F3\u624B\u80CC\u8F7B\u62CD\u5DE6\u638C\uFF0C\u518D\u5411\u81EA\u5DF1\u6536\u56DE"
+    video_file: CSL/3993.mp4
+    recognition_id: 3993
+    clip: {fileID: 32900000, guid: a24bea987c0f96142840cc1654183971, type: 3}
+    side: {fileID: 32900000, guid: e310e65fc583b3f42a54cf01a25991e0, type: 3}
+  - id: cn-227
+    term: "\u5356"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u5356"
+    note: "\u53F3\u624B\u80CC\u8F7B\u62CD\u5DE6\u638C\uFF0C\u518D\u5411\u5916\u9001\u51FA"
+    video_file: CSL/6254.mp4
+    recognition_id: 6254
+    clip: {fileID: 32900000, guid: 9fc8b1f8f7452874885e1df76b7964e2, type: 3}
+    side: {fileID: 32900000, guid: b3099178e34a5f04f90d213f573695a7, type: 3}
+  - id: cn-228
+    term: "\u4EF7\u683C"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u4EF7\u683C"
+    note: "\u95EE\u4EF7\u5148\u8868\u793A\u94B1\uFF0C\u518D\u7528\u4E94\u6307\u4EA4\u66FF\u70B9\u52A8\u8868\u793A\u591A\u5C11"
+    video_file: CSL/5421.mp4
+    recognition_id: 5421
+    clip: {fileID: 32900000, guid: 4b8913e4646f9bb43bac438c34d01231, type: 3}
+    side: {fileID: 0}
+  - id: cn-229
+    term: "\u4FBF\u5B9C"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u4FBF\u5B9C"
+    note: "\u4FBF\u5B9C"
+    video_file: CSL/3553.mp4
+    recognition_id: 3553
+    clip: {fileID: 32900000, guid: 5df0cd36108c1044b8837b59848a4710, type: 3}
+    side: {fileID: 0}
+  - id: cn-230
+    term: "\u8D35"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u8D35"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u5148\u9760\u62E2\uFF0C\u843D\u5230\u53E6\u4E00\u624B\u638C\u4E0A\u65F6\u5F20\u5F00"
+    video_file: CSL/5051.mp4
+    recognition_id: 5051
+    clip: {fileID: 32900000, guid: 5c0b8144b34c17b4d8edeef938053de2, type: 3}
+    side: {fileID: 0}
+  - id: cn-231
+    term: "\u94B1"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: exact
+    gloss: "\u94B1"
+    note: "\u5DE6\u62C7\u6307\u548C\u98DF\u6307\u634F\u5708\uFF0C\u53F3\u98DF\u6307\u70B9\u4E00\u4E0B\u5DE6\u62C7\u6307"
+    video_file: CSL/3505.mp4
+    recognition_id: 3505
+    clip: {fileID: 32900000, guid: 5d8c534f69c0e56409f852f686104830, type: 3}
+    side: {fileID: 0}
+  - id: cn-232
+    term: "\u4ED8\u6B3E"
+    category: "\u98DF\u7269\u8D2D\u7269"
+    kind: sequence
+    gloss: "\u94B1 \xB7 \u7ED9"
+    note: "\u5148\u8868\u793A\u94B1\uFF0C\u518D\u638C\u5FC3\u5411\u4E0A\u5411\u524D\u9001"
+    video_file: CSL/3505-2961.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 9d6b6bae88659ee489a502aeba217575, type: 3}
+    side: {fileID: 0}
+  - id: cn-233
+    term: "\u5065\u5EB7"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u5065\u5EB7"
+    note: "\u5065\u5EB7"
+    video_file: CSL/2229.mp4
+    recognition_id: 2229
+    clip: {fileID: 32900000, guid: 20146ad4af7c45043bf9b2a23399f3da, type: 3}
+    side: {fileID: 0}
+  - id: cn-234
+    term: "\u751F\u75C5"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: alias
+    gloss: "\u75C5"
+    note: "\u5DE6\u638C\u671D\u4E0A\uFF0C\u53F3\u624B\u5E76\u6307\u6309\u5DE6\u624B\u8155\u5185\u4FA7"
+    video_file: CSL/3153.mp4
+    recognition_id: 3153
+    clip: {fileID: 32900000, guid: f6952ccdb926ab746b7fb5e4641cc8aa, type: 3}
+    side: {fileID: 32900000, guid: dc4a84b8d00d09d479ace6f69ff490fa, type: 3}
+  - id: cn-235
+    term: "\u611F\u5192"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u611F\u5192"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u5F20\u5F00\uFF0C\u5BF9\u7740\u9F3B\u5B50\u5411\u4E0B\u7529\u4E24\u6B21"
+    video_file: CSL/1404.mp4
+    recognition_id: 1404
+    clip: {fileID: 32900000, guid: af4daddc37935bc45addd9a41965a450, type: 3}
+    side: {fileID: 32900000, guid: ac46d6e3036e07d4cb43f1cfea90322f, type: 3}
+  - id: cn-236
+    term: "\u53D1\u70E7"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u53D1\u70E7"
+    note: "\u53D1\u70E7"
+    video_file: CSL/0461.mp4
+    recognition_id: 0461
+    clip: {fileID: 32900000, guid: 40c59e8b420492b4392d851b855850f7, type: 3}
+    side: {fileID: 0}
+  - id: cn-237
+    term: "\u54B3\u55FD"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u54B3\u55FD"
+    note: "\u54B3\u55FD"
+    video_file: CSL/4240.mp4
+    recognition_id: 4240
+    clip: {fileID: 32900000, guid: baf34eb8aa98e384b852b61fb650c856, type: 3}
+    side: {fileID: 0}
+  - id: cn-238
+    term: "\u75BC"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: alias
+    gloss: "\u75BC\u75DB"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u76F8\u634F\uFF0C\u5728\u5634\u8FB9\u5DE6\u53F3\u6643\uFF0C\u505A\u51FA\u96BE\u53D7\u7684\u8868\u60C5"
+    video_file: CSL/1682.mp4
+    recognition_id: 1682
+    clip: {fileID: 32900000, guid: d37c44f21bb7709479979983f8c88138, type: 3}
+    side: {fileID: 32900000, guid: dd0280ce01f84cb459664c7e4b093dea, type: 3}
+  - id: cn-239
+    term: "\u5934"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u5934"
+    note: "\u98DF\u6307\u6307\u4E00\u4E0B\u5934\u90E8"
+    video_file: CSL/1931.mp4
+    recognition_id: 1931
+    clip: {fileID: 32900000, guid: 28ea1caad768fd2498b966777c0dace7, type: 3}
+    side: {fileID: 32900000, guid: 6616c6b87074b4b41b4ee2aecb7dd667, type: 3}
+  - id: cn-240
+    term: "\u773C\u775B"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: alias
+    gloss: "\u773C"
+    note: "\u773C"
+    video_file: CSL/4235.mp4
+    recognition_id: 4235
+    clip: {fileID: 32900000, guid: f7fff83a15004fc4e85af77d3519c5dd, type: 3}
+    side: {fileID: 0}
+  - id: cn-241
+    term: "\u8033\u6735"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: alias
+    gloss: "\u8033"
+    note: "\u8033"
+    video_file: CSL/1314.mp4
+    recognition_id: 1314
+    clip: {fileID: 32900000, guid: 60f0816840085c34faa8c1477df43ae4, type: 3}
+    side: {fileID: 0}
+  - id: cn-242
+    term: "\u9F3B\u5B50"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: alias
+    gloss: "\u9F3B"
+    note: "\u9F3B"
+    video_file: CSL/2488.mp4
+    recognition_id: 2488
+    clip: {fileID: 32900000, guid: 281927179b4ea06488ece0b0e424ba7f, type: 3}
+    side: {fileID: 0}
+  - id: cn-243
+    term: "\u5634"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: alias
+    gloss: "\u53E3"
+    note: "\u5F20\u53E3\uFF0C\u98DF\u6307\u6CBF\u5634\u90E8\u7ED5\u4E00\u5708"
+    video_file: CSL/1167.mp4
+    recognition_id: 1167
+    clip: {fileID: 32900000, guid: 27237d36ec45dda4b8129d36dd9161fb, type: 3}
+    side: {fileID: 0}
+  - id: cn-244
+    term: "\u624B"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u624B"
+    note: "\u624B"
+    video_file: CSL/2502.mp4
+    recognition_id: 2502
+    clip: {fileID: 32900000, guid: ae44feb2dee17514c884cc4dd126a64d, type: 3}
+    side: {fileID: 0}
+  - id: cn-245
+    term: "\u811A"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u811A"
+    note: "\u811A"
+    video_file: CSL/4073.mp4
+    recognition_id: 4073
+    clip: {fileID: 32900000, guid: e05d6379b3601094c9ed88bdaa656973, type: 3}
+    side: {fileID: 0}
+  - id: cn-246
+    term: "\u8EAB\u4F53"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u8EAB\u4F53"
+    note: "\u53CC\u638C\u8D34\u80F8\uFF0C\u4E00\u8D77\u5411\u4E0B\u79FB\u4E00\u6B21"
+    video_file: CSL/2386.mp4
+    recognition_id: 2386
+    clip: {fileID: 32900000, guid: 397513c909fba374fa7719aad92cf4f3, type: 3}
+    side: {fileID: 0}
+  - id: cn-247
+    term: "\u533B\u751F"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u533B\u751F"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u5728\u989D\u524D\u4EA4\u53C9\u6210\u5341\u5B57"
+    video_file: CSL/2102.mp4
+    recognition_id: 2102
+    clip: {fileID: 32900000, guid: 2d866950ea88475499546b915416b6cb, type: 3}
+    side: {fileID: 32900000, guid: 51a412b8e2f383b4eb9261fd85b808eb, type: 3}
+  - id: cn-248
+    term: "\u62A4\u58EB"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u62A4\u58EB"
+    note: "\u62A4\u58EB"
+    video_file: CSL/5166.mp4
+    recognition_id: 5166
+    clip: {fileID: 32900000, guid: a429d10d990fcf546ac377ab86a47ba1, type: 3}
+    side: {fileID: 0}
+  - id: cn-249
+    term: "\u836F"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u836F"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u634F\u5708\uFF0C\u4ECE\u5634\u8FB9\u79FB\u5411\u5589\u90E8"
+    video_file: CSL/5984.mp4
+    recognition_id: 5984
+    clip: {fileID: 32900000, guid: 12463a5e4d7fbcc40bf3f65816be8814, type: 3}
+    side: {fileID: 32900000, guid: b29bfb21f00de6c4089d5f0dc53c199c, type: 3}
+  - id: cn-250
+    term: "\u5C0F\u5FC3"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u5C0F\u5FC3"
+    note: "\u5148\u634F\u62C7\u6307\u548C\u5C0F\u6307\uFF0C\u518D\u7528\u53CC\u624B\u6BD4\u5FC3"
+    video_file: CSL/2420.mp4
+    recognition_id: 2420
+    clip: {fileID: 32900000, guid: 629362adc12720942b67460cecebec06, type: 3}
+    side: {fileID: 0}
+  - id: cn-251
+    term: "\u5371\u9669"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u5371\u9669"
+    note: "\u5DE6\u98DF\u6307\u671D\u524D\uFF0C\u53F3\u624B\u4F38\u62C7\u6307\u548C\u5C0F\u6307\uFF0C\u5C0F\u6307\u62B5\u4F4F\u5DE6\u98DF\u6307\u5DE6\u53F3\u6446\u52A8"
+    video_file: CSL/2310.mp4
+    recognition_id: 2310
+    clip: {fileID: 32900000, guid: a4d60fb52195258438f466bb587813d7, type: 3}
+    side: {fileID: 32900000, guid: d61a6cf550577c1478ea8c27bf53a619, type: 3}
+  - id: cn-252
+    term: "\u5B89\u5168"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u5B89\u5168"
+    note: "\u5B89\u5168"
+    video_file: CSL/3188.mp4
+    recognition_id: 3188
+    clip: {fileID: 32900000, guid: c1da4f26e82fb804a89637250c067be7, type: 3}
+    side: {fileID: 0}
+  - id: cn-253
+    term: "\u62A5\u8B66"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u62A5\u8B66"
+    note: "\u53CC\u638C\u4E0A\u4E0B\u76F8\u5BF9\uFF0C\u4ECE\u5634\u524D\u5411\u524D\u4E0A\u65B9\u79FB\uFF0C\u518D\u5728\u989D\u524D\u5F00\u5408\u624B\u6307"
+    video_file: CSL/2308.mp4
+    recognition_id: 2308
+    clip: {fileID: 32900000, guid: 79d4bc034f5e2aa47a5b239ee54ad048, type: 3}
+    side: {fileID: 32900000, guid: f53d4c306b871f9408c27ec891886d39, type: 3}
+  - id: cn-254
+    term: "\u6551\u547D"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: missing
+    gloss: 
+    note: "\u7F3A\u5C11\u51C6\u786E\u7684\u6C42\u6551\u793A\u8303"
+    video_file: 
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: cn-255
+    term: "\u53E3\u7F69"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u53E3\u7F69"
+    note: "\u53E3\u7F69"
+    video_file: CSL/3946.mp4
+    recognition_id: 3946
+    clip: {fileID: 32900000, guid: 0871e71353e43d241830ae737ff73f4f, type: 3}
+    side: {fileID: 0}
+  - id: cn-256
+    term: "\u6025\u6551"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u6025\u6551"
+    note: "\u6025\u6551"
+    video_file: CSL/0439.mp4
+    recognition_id: 0439
+    clip: {fileID: 32900000, guid: 635615be61fb9a449acc7ade8245d446, type: 3}
+    side: {fileID: 0}
+  - id: cn-257
+    term: "\u4F24\u53E3"
+    category: "\u5065\u5EB7\u5B89\u5168"
+    kind: exact
+    gloss: "\u4F24\u53E3"
+    note: "\u4F24\u53E3"
+    video_file: CSL/6084.mp4
+    recognition_id: 6084
+    clip: {fileID: 32900000, guid: 7484f9da7f75d4442a8f7e650f62359a, type: 3}
+    side: {fileID: 0}
+  - id: cn-258
+    term: "\u9AD8\u5174"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u9AD8\u5174"
+    note: "\u638C\u5FC3\u5411\u4E0A\uFF0C\u53CC\u624B\u540C\u65F6\u4E0A\u63D0\u4E24\u6B21"
+    video_file: CSL/5716.mp4
+    recognition_id: 5716
+    clip: {fileID: 32900000, guid: f265b6c3691a283499b574f7620a6b30, type: 3}
+    side: {fileID: 0}
+  - id: cn-259
+    term: "\u5F00\u5FC3"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u9AD8\u5174"
+    note: "\u540C\u300C\u9AD8\u5174\u300D\uFF0C\u53CC\u624B\u638C\u5FC3\u5411\u4E0A\uFF0C\u540C\u65F6\u4E0A\u63D0\u4E24\u6B21"
+    video_file: CSL/5716.mp4
+    recognition_id: 5716
+    clip: {fileID: 32900000, guid: f265b6c3691a283499b574f7620a6b30, type: 3}
+    side: {fileID: 0}
+  - id: cn-260
+    term: "\u96BE\u8FC7"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u96BE\u53D7"
+    note: "\u4F24\u5FC3\u65F6\u4F4E\u5934\uFF0C\u624B\u865A\u63E1\u62F3\u5728\u80F8\u524D\u7ED5\u4E00\u5708"
+    video_file: CSL/0881.mp4
+    recognition_id: 0881
+    clip: {fileID: 32900000, guid: fd49cfe74039ccd40b9a9e0660cf3151, type: 3}
+    side: {fileID: 32900000, guid: 4673be6f40110fe4d88eabf226daef65, type: 3}
+  - id: cn-261
+    term: "\u751F\u6C14"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u6124\u6012"
+    note: "\u6124\u6012"
+    video_file: CSL/4444.mp4
+    recognition_id: 4444
+    clip: {fileID: 32900000, guid: b7c2cabe273ff7644aeab68b2b7ef2b6, type: 3}
+    side: {fileID: 0}
+  - id: cn-262
+    term: "\u5BB3\u6015"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u5371\u9669"
+    note: "\u4E94\u6307\u5F2F\u66F2\u671D\u80F8\u524D\u6309\u52A8\uFF0C\u6CE8\u610F\u60CA\u60E7\u8868\u60C5"
+    video_file: CSL/1188.mp4
+    recognition_id: 1188
+    clip: {fileID: 32900000, guid: 7dce47f017418b6408695980e4132d4e, type: 3}
+    side: {fileID: 32900000, guid: 2c34c6444be44114db130789e84b63c1, type: 3}
+  - id: cn-263
+    term: "\u7D27\u5F20"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u7D27\u5F20"
+    note: "\u7D27\u5F20"
+    video_file: CSL/6363.mp4
+    recognition_id: 6363
+    clip: {fileID: 32900000, guid: c73395457a8ed084dacd07bbb930a219, type: 3}
+    side: {fileID: 0}
+  - id: cn-264
+    term: "\u7D2F"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u7D2F"
+    note: "\u53F3\u62F3\u5F80\u5DE6\u8098\u7A9D\u5904\u6376\u4E00\u4E0B\uFF0C\u5934\u504F\u5411\u4E00\u65C1"
+    video_file: CSL/2455.mp4
+    recognition_id: 2455
+    clip: {fileID: 32900000, guid: dfb9e6afedee86c4cbce18a9113030b1, type: 3}
+    side: {fileID: 32900000, guid: 3b5b124c3b12d944d8f3feb2f604c672, type: 3}
+  - id: cn-265
+    term: "\u56F0"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u778C\u7761"
+    note: "\u638C\u5FC3\u671D\u81EA\u5DF1\uFF0C\u5F20\u5F00\u4E94\u6307\u5411\u524D\u63E1\u62F3\uFF0C\u540C\u65F6\u4F4E\u5934\u95ED\u773C"
+    video_file: CSL/6514.mp4
+    recognition_id: 6514
+    clip: {fileID: 32900000, guid: 4f4c820a15846c64fbff9c91a7bb1c63, type: 3}
+    side: {fileID: 32900000, guid: c1dc9379c616f2f4b938803030f25c0d, type: 3}
+  - id: cn-266
+    term: "\u997F"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u997F"
+    note: "\u997F"
+    video_file: CSL/4249.mp4
+    recognition_id: 4249
+    clip: {fileID: 32900000, guid: f9fc44635b1171d4e9b1dcb947468831, type: 3}
+    side: {fileID: 0}
+  - id: cn-267
+    term: "\u6E34"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u6E34"
+    note: "\u6E34"
+    video_file: CSL/5807.mp4
+    recognition_id: 5807
+    clip: {fileID: 32900000, guid: 780412b122f7456469b9486f557ebbac, type: 3}
+    side: {fileID: 0}
+  - id: cn-268
+    term: "\u51B7"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u51AC"
+    note: "\u51AC\u7684\u7B2C\u4E8C\u79CD\u6253\u6CD5\uFF0C\u8868\u793A\u5BD2\u51B7"
+    video_file: CSL/6579.mp4
+    recognition_id: 6579
+    clip: {fileID: 32900000, guid: 323a0c1d227d5864fb02ed973e7c9da2, type: 3}
+    side: {fileID: 0}
+  - id: cn-269
+    term: "\u70ED"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u70ED"
+    note: "\u8868\u793A\u708E\u70ED\uFF0C\u5F20\u5F00\u624B\u6307\u4ECE\u989D\u524D\u5411\u5916\u62B9"
+    video_file: CSL/2899.mp4
+    recognition_id: 2899
+    clip: {fileID: 32900000, guid: 2f401c5f618ba8b4fa81b7fab1e10b3d, type: 3}
+    side: {fileID: 0}
+  - id: cn-270
+    term: "\u8212\u670D"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u8212\u670D"
+    note: "\u8212\u670D"
+    video_file: CSL/2648.mp4
+    recognition_id: 2648
+    clip: {fileID: 32900000, guid: fab9bf7ad17de7545b88448182edb5fb, type: 3}
+    side: {fileID: 0}
+  - id: cn-271
+    term: "\u4E0D\u8212\u670D"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: sequence
+    gloss: "\u4E0D \xB7 \u8212\u670D"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/0927-2648.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 801aaaedc610b6b49ab9b09570864f36, type: 3}
+    side: {fileID: 0}
+  - id: cn-272
+    term: "\u559C\u6B22"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u559C\u6B22"
+    note: "\u62C7\u6307\u98DF\u6307\u5F2F\u66F2\uFF0C\u5411\u4E0B\u5DF4\u70B9\u4E24\u4E0B\u5E76\u5FAE\u5FAE\u70B9\u5934"
+    video_file: CSL/2462.mp4
+    recognition_id: 2462
+    clip: {fileID: 32900000, guid: 29cc0002e43da5e4db5639d593a51702, type: 3}
+    side: {fileID: 32900000, guid: 56a70c4f7a52fc04392abc738b36ebdc, type: 3}
+  - id: cn-273
+    term: "\u4E0D\u559C\u6B22"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u4E0D\u559C\u6B22"
+    note: "\u62C7\u6307\u4ECE\u5634\u89D2\u5411\u524D\u4E0B\u5212\u4E24\u6B21\u5E76\u6447\u5934\uFF0C\u7247\u4E2D\u6B21\u6570\u4E0D\u6E05"
+    video_file: CSL/1201.mp4
+    recognition_id: 1201
+    clip: {fileID: 32900000, guid: 8507cda649c45d04faaba2ae1bf949b4, type: 3}
+    side: {fileID: 32900000, guid: 89c4e0b29409b434aa5fa6551fd76549, type: 3}
+  - id: cn-274
+    term: "\u7231"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u7231"
+    note: "\u7231"
+    video_file: CSL/3672.mp4
+    recognition_id: 3672
+    clip: {fileID: 32900000, guid: 40c5d8278a6a3664ba8630aadd2c0a6c, type: 3}
+    side: {fileID: 0}
+  - id: cn-275
+    term: "\u6211\u7231\u4F60"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: sequence
+    gloss: "\u6211 \xB7 \u7231 \xB7 \u4F60"
+    note: "\u5148\u6307\u81EA\u5DF1\uFF0C\u53F3\u624B\u8F7B\u629A\u5DE6\u62C7\u6307\uFF0C\u518D\u6307\u5411\u5BF9\u65B9"
+    video_file: CSL/1928-3672-1925.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 5922188b991311541ad84e0da97e291d, type: 3}
+    side: {fileID: 0}
+  - id: cn-276
+    term: "\u60F3"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u601D\u60F3"
+    note: "\u8868\u793A\u601D\u8003\uFF0C\u98DF\u6307\u5728\u592A\u9633\u7A74\u65C1\u7ED5\u5708"
+    video_file: CSL/4489.mp4
+    recognition_id: 4489
+    clip: {fileID: 32900000, guid: 134b879d10d81d746bb3073d59ffa5b6, type: 3}
+    side: {fileID: 0}
+  - id: cn-277
+    term: "\u77E5\u9053"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u77E5\u9053"
+    note: "\u98DF\u6307\u5728\u592A\u9633\u7A74\u65C1\u70B9\u4E24\u4E0B"
+    video_file: CSL/6654.mp4
+    recognition_id: 6654
+    clip: {fileID: 32900000, guid: 4c56c03a7dd24fb4aae17d97efb82a59, type: 3}
+    side: {fileID: 32900000, guid: caa5494009b912e4bbb5bfba499418bc, type: 3}
+  - id: cn-278
+    term: "\u4E0D\u77E5\u9053"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u4E0D\u77E5\u9053"
+    note: "\u4E0D\u77E5\u9053"
+    video_file: CSL/3147.mp4
+    recognition_id: 3147
+    clip: {fileID: 32900000, guid: 8727147d953a18344bad190d5e2655f8, type: 3}
+    side: {fileID: 0}
+  - id: cn-279
+    term: "\u660E\u767D"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u77E5\u9053"
+    note: "\u540C\u300C\u77E5\u9053\u300D\uFF0C\u98DF\u6307\u5728\u592A\u9633\u7A74\u65C1\u70B9\u4E24\u4E0B"
+    video_file: CSL/6654.mp4
+    recognition_id: 6654
+    clip: {fileID: 32900000, guid: 4c56c03a7dd24fb4aae17d97efb82a59, type: 3}
+    side: {fileID: 32900000, guid: caa5494009b912e4bbb5bfba499418bc, type: 3}
+  - id: cn-280
+    term: "\u4E0D\u660E\u767D"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u4E0D\u77E5\u9053"
+    note: "\u4E0D\u77E5\u9053\uFF0C\u8868\u793A\u4E0D\u61C2"
+    video_file: CSL/4639.mp4
+    recognition_id: 4639
+    clip: {fileID: 32900000, guid: 8143bf5132499024fb8ef33b5aa26bb1, type: 3}
+    side: {fileID: 0}
+  - id: cn-281
+    term: "\u6F02\u4EAE"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: alias
+    gloss: "\u7F8E"
+    note: "\u7F8E"
+    video_file: CSL/4871.mp4
+    recognition_id: 4871
+    clip: {fileID: 32900000, guid: 7cee07a84f8b9364eaad1814ba1d3e5f, type: 3}
+    side: {fileID: 0}
+  - id: cn-282
+    term: "\u597D"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u597D"
+    note: "\u62C7\u6307\u7AD6\u8D77\u5E76\u4FDD\u6301\uFF0C\u5176\u4F59\u56DB\u6307\u5F2F\u66F2"
+    video_file: CSL/2092.mp4
+    recognition_id: 2092
+    clip: {fileID: 32900000, guid: 932eeaf596dde404eaba81c184a26061, type: 3}
+    side: {fileID: 32900000, guid: d7d337f941ffb91459774dd7e77f84a1, type: 3}
+  - id: cn-283
+    term: "\u574F"
+    category: "\u60C5\u7EEA\u63CF\u8FF0"
+    kind: exact
+    gloss: "\u574F"
+    note: "\u574F"
+    video_file: CSL/1688.mp4
+    recognition_id: 1688
+    clip: {fileID: 32900000, guid: c49340fc799e04f4bb4a01a5f86f6571, type: 3}
+    side: {fileID: 0}
+  - id: cn-284
+    term: "\u662F"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: exact
+    gloss: "\u662F"
+    note: "\u98DF\u6307\u548C\u4E2D\u6307\u76F8\u53E0\uFF0C\u6307\u5C16\u671D\u524D\u4E0A\u65B9\uFF0C\u5411\u4E0B\u4E00\u987F"
+    video_file: CSL/0198.mp4
+    recognition_id: 0198
+    clip: {fileID: 32900000, guid: fa715099cdf93d14aa21aa300b1ed64a, type: 3}
+    side: {fileID: 32900000, guid: a0676544b86bec24e8f454a489375293, type: 3}
+  - id: cn-285
+    term: "\u4E0D\u662F"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: exact
+    gloss: "\u4E0D\u662F"
+    note: "\u98DF\u6307\u548C\u4E2D\u6307\u76F8\u53E0\uFF0C\u5DE6\u53F3\u6447\u4E24\u4E0B\uFF0C\u7247\u4E2D\u6B21\u6570\u4E0D\u6E05"
+    video_file: CSL/3439.mp4
+    recognition_id: 3439
+    clip: {fileID: 32900000, guid: 55d8956cada89e8429eeb4682617d392, type: 3}
+    side: {fileID: 0}
+  - id: cn-286
+    term: "\u6709"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: exact
+    gloss: "\u6709"
+    note: "\u638C\u5FC3\u671D\u4E0A\uFF0C\u98DF\u6307\u5185\u5F2F\uFF0C\u7247\u4E2D\u6B21\u6570\u4E0D\u6E05"
+    video_file: CSL/4910.mp4
+    recognition_id: 4910
+    clip: {fileID: 32900000, guid: 98990e74576a91a4d8ee373b1c3da84f, type: 3}
+    side: {fileID: 32900000, guid: 79620843cdb914f47af7906ed681fa36, type: 3}
+  - id: cn-287
+    term: "\u6CA1\u6709"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: exact
+    gloss: "\u6CA1\u6709"
+    note: "\u4E94\u6307\u634F\u6210\u5708\uFF0C\u5DE6\u53F3\u6643\u52A8"
+    video_file: CSL/0999.mp4
+    recognition_id: 0999
+    clip: {fileID: 32900000, guid: 87b776d4a907e794dbc70b71495002c4, type: 3}
+    side: {fileID: 32900000, guid: ae63ee49486d3814e9f42204db3af196, type: 3}
+  - id: cn-288
+    term: "\u53EF\u4EE5"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: exact
+    gloss: "\u53EF\u4EE5"
+    note: "\u638C\u5FC3\u5411\u5916\u7ACB\u8D77\uFF0C\u56DB\u6307\u5F2F\u4E00\u4E0B\uFF0C\u914D\u5408\u80AF\u5B9A\u8868\u60C5"
+    video_file: CSL/2498.mp4
+    recognition_id: 2498
+    clip: {fileID: 32900000, guid: 1406d1c947668754d9c621a31cac6f55, type: 3}
+    side: {fileID: 32900000, guid: bd312967d6f13584f9e428c6edfabf35, type: 3}
+  - id: cn-289
+    term: "\u4E0D\u53EF\u4EE5"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: alias
+    gloss: "\u4E0D\u884C"
+    note: "\u8868\u793A\u5916\u754C\u7981\u6B62\uFF0C\u98DF\u6307\u5411\u4E0B\u7529"
+    video_file: CSL/2958.mp4
+    recognition_id: 2958
+    clip: {fileID: 32900000, guid: 235f4fd3c82c8b44ba13c7aaa3cd1f82, type: 3}
+    side: {fileID: 32900000, guid: 4a2c79567245cbe499be1f0902f36741, type: 3}
+  - id: cn-290
+    term: "\u4F1A"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: exact
+    gloss: "\u4F1A"
+    note: "\u5E76\u6307\u89E6\u989D\u518D\u5411\u524D\u4F38\uFF0C\u4F1A\u8BAE\u8BF7\u67E5\u5F00\u4F1A"
+    video_file: CSL/5554.mp4
+    recognition_id: 5554
+    clip: {fileID: 32900000, guid: 4be5c692b92571e45b48344bfac38959, type: 3}
+    side: {fileID: 32900000, guid: 0b9d9184d341e6f40aa9982c9819fef8, type: 3}
+  - id: cn-291
+    term: "\u4E0D\u4F1A"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: alias
+    gloss: "\u4E0D\u77E5\u9053"
+    note: "\u4E0D\u77E5\u9053\uFF0C\u6307\u4E0D\u61C2\u6216\u4E0D\u4F1A\u505A"
+    video_file: CSL/4639.mp4
+    recognition_id: 4639
+    clip: {fileID: 32900000, guid: 8143bf5132499024fb8ef33b5aa26bb1, type: 3}
+    side: {fileID: 0}
+  - id: cn-292
+    term: "\u8981"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: exact
+    gloss: "\u8981"
+    note: "\u638C\u5FC3\u671D\u4E0A\u5411\u81EA\u5DF1\u6536\u4E00\u4E0B\uFF0C\u4E5F\u53EF\u8868\u793A\u9700\u8981"
+    video_file: CSL/0317.mp4
+    recognition_id: 0317
+    clip: {fileID: 32900000, guid: 5c96a9cb6a6c60749b18b67be538539b, type: 3}
+    side: {fileID: 32900000, guid: bdb7715fc1d18d347b20e313dee407c8, type: 3}
+  - id: cn-293
+    term: "\u4E0D\u8981"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: alias
+    gloss: "\u4E0D"
+    note: "\u4E0D\uFF0C\u8868\u793A\u522B\u6216\u52FF"
+    video_file: CSL/0927.mp4
+    recognition_id: 0927
+    clip: {fileID: 32900000, guid: a94df9bfe49f5fa4bb7ee164304e11d3, type: 3}
+    side: {fileID: 0}
+  - id: cn-294
+    term: "\u60F3\u8981"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: alias
+    gloss: "\u8981"
+    note: "\u8868\u793A\u60F3\u5F97\u5230\uFF0C\u638C\u5FC3\u5411\u4E0A\u6536\u4E00\u4E0B"
+    video_file: CSL/0317.mp4
+    recognition_id: 0317
+    clip: {fileID: 32900000, guid: 5c96a9cb6a6c60749b18b67be538539b, type: 3}
+    side: {fileID: 32900000, guid: bdb7715fc1d18d347b20e313dee407c8, type: 3}
+  - id: cn-295
+    term: "\u4E0D\u80FD"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: alias
+    gloss: "\u4E0D\u884C"
+    note: "\u8868\u793A\u81EA\u8EAB\u6761\u4EF6\u4E0D\u5141\u8BB8\uFF0C\u5C0F\u6307\u5411\u4E0B\u7529"
+    video_file: CSL/5877.mp4
+    recognition_id: 5877
+    clip: {fileID: 32900000, guid: 748ffd97b4078d34385b3a6731b35abe, type: 3}
+    side: {fileID: 32900000, guid: 774ba3c45ed4f304a841df8149d498c9, type: 3}
+  - id: cn-296
+    term: "\u80FD"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: alias
+    gloss: "\u53EF\u4EE5"
+    note: "\u8868\u793A\u80FD\u591F\uFF0C\u638C\u5FC3\u5411\u5916\uFF0C\u56DB\u6307\u5F2F\u4E00\u4E0B"
+    video_file: CSL/2498.mp4
+    recognition_id: 2498
+    clip: {fileID: 32900000, guid: 1406d1c947668754d9c621a31cac6f55, type: 3}
+    side: {fileID: 32900000, guid: bd312967d6f13584f9e428c6edfabf35, type: 3}
+  - id: cn-297
+    term: "\u8BF7\u91CD\u590D"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: sequence
+    gloss: "\u8BF7 \xB7 \u53CD\u590D"
+    note: "\u8BCD\u6C47\u7EC4\u5408\u6F14\u793A"
+    video_file: CSL/3903-5574.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 27cd88305d549344186b7ff7fb919014, type: 3}
+    side: {fileID: 0}
+  - id: cn-298
+    term: "\u6162\u4E00\u70B9"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: alias
+    gloss: "\u6162"
+    note: "\u6162\uFF0C\u8868\u8FBE\u901F\u5EA6\u7F13\u6162"
+    video_file: CSL/0369.mp4
+    recognition_id: 0369
+    clip: {fileID: 32900000, guid: b965cb2ff8805604d97b496de14fa634, type: 3}
+    side: {fileID: 0}
+  - id: cn-299
+    term: "\u5FEB\u4E00\u70B9"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: alias
+    gloss: "\u5FEB"
+    note: "\u8868\u793A\u8FC5\u901F\uFF0C\u62C7\u6307\u548C\u98DF\u6307\u634F\u5708\uFF0C\u5FEB\u901F\u5411\u4E00\u4FA7\u5212\u52A8"
+    video_file: CSL/0477.mp4
+    recognition_id: 0477
+    clip: {fileID: 32900000, guid: 2554462ac628ea147b875e30a909686f, type: 3}
+    side: {fileID: 0}
+  - id: cn-300
+    term: "\u542C\u4E0D\u89C1"
+    category: "\u4EA4\u6D41\u529F\u80FD"
+    kind: missing
+    gloss: 
+    note: "\u7F3A\u5C11\u542C\u4E0D\u89C1\u7684\u6574\u8BCD\u793A\u8303"
+    video_file: 
+    recognition_id: 
+    clip: {fileID: 0}
+    side: {fileID: 0}
+  - id: phrase-001
+    term: "\u70ED\u6C34"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u70ED\u6C34"
+    note: "\u53CC\u638C\u4ECE\u8179\u524D\u4E0A\u79FB\uFF0C\u518D\u7528\u98DF\u6307\u8F7B\u89E6\u4E0B\u5507"
+    video_file: CSL/Phrases/6596.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 8a69fb6bf7854ab43a478eb0a2c2a457, type: 3}
+    side: {fileID: 0}
+  - id: phrase-002
+    term: "\u70ED\u7231"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u70ED\u7231"
+    note: "\u53CC\u638C\u4ECE\u8179\u524D\u4E0A\u79FB\uFF0C\u518D\u8F7B\u629A\u53E6\u4E00\u624B\u7684\u62C7\u6307"
+    video_file: CSL/Phrases/0703.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 15474047715884140bb42631475cd2cf, type: 3}
+    side: {fileID: 0}
+  - id: phrase-003
+    term: "\u75BC\u7231"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u75BC\u7231"
+    note: "\u5148\u5728\u624B\u80CC\u505A\u63D0\u634F\u52A8\u4F5C\uFF0C\u518D\u8F7B\u629A\u62C7\u6307"
+    video_file: CSL/Phrases/0956.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 59be370ac284aec4487d7b1999c577a6, type: 3}
+    side: {fileID: 0}
+  - id: phrase-004
+    term: "\u662F\u4E0D\u662F"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u662F\u5426"
+    note: "\u98DF\u6307\u548C\u4E2D\u6307\u76F8\u53E0\u5DE6\u53F3\u6643\uFF0C\u914D\u5408\u7591\u95EE\u8868\u60C5"
+    video_file: CSL/Phrases/2384.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 7b0279c95ca5b93439e5c0fe721e5931, type: 3}
+    side: {fileID: 0}
+  - id: phrase-005
+    term: "\u6C34\u7B14"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u6C34\u7B14"
+    note: "\u5148\u7528\u98DF\u6307\u8F7B\u89E6\u4E0B\u5507\uFF0C\u518D\u505A\u63E1\u7B14\u4E66\u5199\u7684\u52A8\u4F5C"
+    video_file: CSL/Phrases/5482.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: d53d772678a25104bbfa71b5de06600a, type: 3}
+    side: {fileID: 0}
+  - id: phrase-006
+    term: "\u836F\u6C34"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u836F\u6C34"
+    note: "\u5148\u505A\u836F\u7684\u624B\u52BF\uFF0C\u518D\u7528\u98DF\u6307\u8F7B\u89E6\u4E0B\u5507"
+    video_file: CSL/Phrases/6323.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 16abe180497fb8847a96d2f42d814f55, type: 3}
+    side: {fileID: 0}
+  - id: phrase-007
+    term: "\u4E8C\u624B\u5E02\u573A"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u8DF3\u86A4\u5E02\u573A"
+    note: "\u5148\u6BD4\u4E8C\uFF0C\u518D\u62CD\u624B\u80CC\uFF0C\u53CC\u624B\u6307\u5C16\u671D\u4E0B\u5411\u524D\u79FB"
+    video_file: CSL/Phrases/2802.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: d2488b030cedc0c45904e25c559eeff1, type: 3}
+    side: {fileID: 0}
+  - id: phrase-008
+    term: "\u60F3\u5FF5"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u60F3\u5FF5"
+    note: "\u98DF\u6307\u5728\u592A\u9633\u7A74\u65C1\u7ED5\u5708\uFF0C\u518D\u7528\u624B\u638C\u62CD\u4E00\u4E0B\u524D\u989D"
+    video_file: CSL/Phrases/3330.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: c020684505f01594ebf2d1eb1c0d8095, type: 3}
+    side: {fileID: 0}
+  - id: phrase-009
+    term: "\u56DE\u5230\u5BB6"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u56DE\u5BB6"
+    note: "\u4F38\u62C7\u6307\u548C\u5C0F\u6307\u5411\u5185\u6536\uFF0C\u518D\u642D\u5C4B\u9876\uFF0C\u8868\u793A\u5DF2\u5230\u5BB6"
+    video_file: CSL/Phrases/2940.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: df420eb674b65af41af52ef86ccbb986, type: 3}
+    side: {fileID: 0}
+  - id: phrase-010
+    term: "\u6CA1\u6709\u5173\u8054"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u6CA1\u5173\u7CFB"
+    note: "\u53CC\u624B\u5957\u73AF\u540E\u62C9\u5F00\u4E00\u6B21\uFF0C\u8868\u793A\u4EBA\u6216\u4E8B\u6CA1\u6709\u5173\u8054"
+    video_file: CSL/Phrases/3423.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: c4dda09d3e4d76b498bcad7921f91f34, type: 3}
+    side: {fileID: 0}
+  - id: phrase-011
+    term: "\u54EA\u4E9B"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u54EA\u4E9B"
+    note: "\u5148\u7528\u98DF\u6307\u5411\u4E0B\u5206\u5904\u70B9\u6307\uFF0C\u518D\u7AD6\u8D77\u98DF\u6307\u5DE6\u53F3\u6643\u52A8"
+    video_file: CSL/Phrases/0858.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 86ea918714a10f04095b4ccf73f55669, type: 3}
+    side: {fileID: 0}
+  - id: phrase-012
+    term: "\u54EA\u51E0\u4E2A"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u54EA\u4E9B"
+    note: "\u5148\u7AD6\u8D77\u98DF\u6307\u5DE6\u53F3\u6643\u52A8\uFF0C\u518D\u638C\u5FC3\u5411\u5185\u5F20\u5F00\u4E94\u6307\u4EA4\u66FF\u70B9\u52A8"
+    video_file: CSL/Phrases/1919.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: bf008d0d67ccd714e86b05f785498edf, type: 3}
+    side: {fileID: 0}
+  - id: phrase-013
+    term: "\u8C01"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u8C01"
+    note: "\u7528\u98DF\u6307\u7ED5\u8138\u4E00\u5708\uFF0C\u518D\u7AD6\u8D77\u98DF\u6307\u5DE6\u53F3\u8F7B\u6643"
+    video_file: CSL/Phrases/5637.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 3ac5ea94aec2d894991f854055f560c9, type: 3}
+    side: {fileID: 0}
+  - id: phrase-014
+    term: "\u4E3A\u4EC0\u4E48"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u4E3A\u4EC0\u4E48"
+    note: "\u4F38\u51FA\u62C7\u6307\u548C\u98DF\u6307\uFF0C\u98DF\u6307\u671D\u524D\uFF0C\u5DE6\u53F3\u8F6C\u52A8\u624B\u8155"
+    video_file: CSL/Phrases/3492.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: 78546a846ad6c1749a981a70b8efbe1e, type: 3}
+    side: {fileID: 0}
+  - id: phrase-015
+    term: "\u600E\u6837"
+    category: "\u8865\u5145\u77ED\u8BED"
+    kind: exact
+    gloss: "\u600E\u6837"
+    note: "\u53CC\u624B\u62C7\u6307\u4E0E\u98DF\u6307\u6210\u76F4\u89D2\uFF0C\u5728\u8138\u988A\u4E24\u4FA7\u4EA4\u66FF\u4E0A\u4E0B\u52A8\uFF0C\u518D\u638C\u5FC3\u5411\u4E0A\u5411\u4E24\u4FA7\u5206\u5F00"
+    video_file: CSL/Phrases/4525.mp4
+    recognition_id: 
+    clip: {fileID: 32900000, guid: a57bbf7de4e1910449ef3786aec227fa, type: 3}
+    side: {fileID: 0}
+  - id: sense-0109
+    term: "\u4EC0\u4E48"
+    category: "\u540C\u5F62\u8BCD"
+    kind: alias
+    gloss: "\u4EC0\u4E48"
+    note: "\u7AD6\u8D77\u98DF\u6307\u5DE6\u53F3\u6446\u52A8\uFF0C\u7559\u610F\u7591\u95EE\u8868\u60C5\uFF0C\u4E0E\u54EA\u91CC\u540C\u5F62"
+    video_file: CSL/0109.mp4
+    recognition_id: 0109
+    clip: {fileID: 32900000, guid: 30c1337219067a94c9f0a484c895750c, type: 3}
+    side: {fileID: 32900000, guid: 6b5430d577bd2424caf0701a25fa3e6f, type: 3}
+  - id: sense-5648
+    term: "\u5BA2\u6237"
+    category: "\u540C\u5F62\u8BCD"
+    kind: alias
+    gloss: "\u5BA2\u6237"
+    note: "\u53CC\u638C\u5411\u4E0A\u524D\u540E\u4EA4\u66FF\uFF0C\u518D\u642D\u5C4B\u9876\uFF0C\u4E0E\u5BA2\u5385\u540C\u5F62"
+    video_file: CSL/5648.mp4
+    recognition_id: 5648
+    clip: {fileID: 32900000, guid: d7b4943e818ca2c4898c7fbadfa0b765, type: 3}
+    side: {fileID: 32900000, guid: 84006bbefa05fd949861d4d5b62fdca3, type: 3}
+  - id: sense-0477
+    term: "\u5FEB"
+    category: "\u540C\u5F62\u8BCD"
+    kind: alias
+    gloss: "\u5FEB"
+    note: "\u62C7\u6307\u548C\u98DF\u6307\u634F\u5708\uFF0C\u5FEB\u901F\u5411\u4E00\u4FA7\u5212\u52A8"
+    video_file: CSL/0477.mp4
+    recognition_id: 0477
+    clip: {fileID: 32900000, guid: 2554462ac628ea147b875e30a909686f, type: 3}
+    side: {fileID: 0}
+  - id: sense-6304
+    term: "\u6570\u91CF"
+    category: "\u540C\u5F62\u8BCD"
+    kind: alias
+    gloss: "\u6570"
+    note: "\u638C\u5FC3\u671D\u81EA\u5DF1\uFF0C\u4E94\u6307\u5206\u5F00\u4EA4\u66FF\u70B9\u52A8\uFF0C\u8868\u793A\u6570\u91CF"
+    video_file: CSL/6304.mp4
+    recognition_id: 6304
+    clip: {fileID: 32900000, guid: 5ccdd93916115434fb16376585de4e3c, type: 3}
+    side: {fileID: 0}
+  chineseFont: {fileID: 12800000, guid: c4d2f72d9e90f2142983b57a3f87c702, type: 3}
+--- !u!4 &957766765
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 957766763}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 957766765}

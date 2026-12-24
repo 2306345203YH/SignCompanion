@@ -1,0 +1,1001 @@
+#id,label_zh,label_en
+000,是,be
+001,我,I
+002,了,perfective marker
+003,在,at
+004,有,have
+005,你,you
+006,和,and
+007,就,then
+008,也,also
+009,可以,can
+010,都,all
+011,1,one
+012,他,he
+013,不,not
+014,会,be able to
+015,要,want
+016,2,two
+017,什么,what
+018,3,three
+019,用,use
+020,好,good
+021,说,say
+022,人,person
+023,对,correct
+024,上,up
+025,如果,if
+026,为,for
+027,到,arrive
+028,个,general classifier
+029,等,wait
+030,0,zero
+031,自己,oneself
+032,去,go
+033,还,still
+034,20,twenty
+035,多,many
+036,现在,now
+037,5,five
+038,做,do
+039,10,ten
+040,4,four
+041,把,object marker
+042,给,give
+043,我们,we
+044,年,year
+045,又,again
+046,下,down
+047,被,passive marker
+048,来,come
+049,治疗,treat
+050,从,from
+051,大,big
+052,不是,not be
+053,30,thirty
+054,请,please
+055,高,high
+056,50,fifty
+057,6,six
+058,时间,time
+059,一般,generally
+060,比较,compare
+061,买,buy
+062,方法,method
+063,小,small
+064,情况,situation
+065,爱,love
+066,8,eight
+067,7,seven
+068,应该,should
+069,他们,they
+070,为什么,why
+071,大家,everyone
+072,知道,know (a fact)
+073,开始,begin
+074,克,gram
+075,或者,or
+076,60,sixty
+077,找,look for
+078,比,than
+079,内,inside
+080,打,hit
+081,公司,company
+082,系统,system
+083,喜欢,like
+084,朋友,friend
+085,100,one hundred
+086,影响,affect
+087,天,day
+088,9,nine
+089,中国,China
+090,感觉,feel
+091,不同,different
+092,问,ask
+093,正常,normal
+094,是否,whether
+095,长,long
+096,原因,reason
+097,以后,afterward
+098,跟,with
+099,40,forty
+100,游戏,game
+101,谁,who
+102,主要,main
+103,发生,happen
+104,希望,hope
+105,同时,at the same time
+106,任务,task
+107,作用,function
+108,80,eighty
+109,一直,always
+110,可是,but
+111,向,towards
+112,检查,check
+113,容易,easy
+114,医院,hospital
+115,功能,function
+116,次,occurrence classifier
+117,认为,think
+118,地方,place
+119,要求,require
+120,下载,download
+121,怎样,how
+122,根据,according to
+123,皮肤,skin
+124,食物,food
+125,最后,finally
+126,以前,before
+127,小时,hour
+128,别人,others
+129,必须,must
+130,少,few
+131,每天,every day
+132,增加,increase
+133,你们,you (plural)
+134,像,resemble
+135,症状,symptom
+136,每,each
+137,钱,money
+138,发展,develop
+139,生活,life
+140,对于,regarding
+141,快,fast
+142,安装,install
+143,企业,enterprise
+144,另外,additionally
+145,方式,way
+146,今天,today
+147,身体,body
+148,老,old
+149,帮助,help
+150,基金,fund
+151,换,change
+152,专业,specialty
+153,能力,ability
+154,医生,doctor
+155,结果,result
+156,过程,process
+157,价格,price
+158,关于,about
+159,解决,solve
+160,活动,activity
+161,软件,software
+162,走,walk
+163,国家,country
+164,外,outside
+165,提供,provide
+166,分钟,minute
+167,提高,improve
+168,全,whole
+169,发,send
+170,生,be born
+171,卖,sell
+172,强,strong
+173,单位,unit
+174,技术,technology
+175,70,seventy
+176,喝,drink
+177,办法,method
+178,产品,product
+179,拿,take
+180,90,ninety
+181,任何,any
+182,求,seek
+183,起来,rise
+184,意思,meaning
+185,速度,speed
+186,这里,here
+187,美国,United States
+188,具体,specific
+189,安全,safety
+190,说明,explain
+191,形成,form
+192,心,heart
+193,字,Chinese character
+194,信息,information
+195,操作,operate
+196,进,enter
+197,管理,manage
+198,简单,simple
+199,手术,surgery
+200,条件,condition
+201,首先,first
+202,部分,part
+203,考虑,consider
+204,药,medicine
+205,区,area
+206,听,listen
+207,运动,exercise
+208,减少,reduce
+209,怀孕,be pregnant
+210,白,white
+211,控制,control
+212,保持,maintain
+213,越,the more
+214,市场,market
+215,花,flower
+216,内容,content
+217,经验,experience
+218,晚上,evening
+219,健康,health
+220,单,single
+221,放,put
+222,分析,analyze
+223,女,female
+224,准备,prepare
+225,除了,except
+226,老师,teacher
+227,严重,serious
+228,家,home
+229,手,hand
+230,介绍,introduce
+231,万,ten thousand
+232,手机,mobile phone
+233,干,dry
+234,质量,quality
+235,完成,complete
+236,学校,school
+237,支持,support
+238,恢复,recover
+239,那里,there
+240,属性,attribute
+241,研究,research
+242,结婚,marry
+243,北京,Beijing
+244,病,illness
+245,现象,phenomenon
+246,自然,natural
+247,经济,economy
+248,密码,password
+249,处,place
+250,武器,weapon
+251,申请,apply
+252,肯定,certainly
+253,美,beautiful
+254,服务,service
+255,输入,input
+256,红,red
+257,线,line
+258,月经,menstruation
+259,标准,standard
+260,颜色,color
+261,连,connect
+262,平时,usually
+263,投资,invest
+264,经过,pass through
+265,送,send
+266,表示,indicate
+267,决定,decide
+268,认识,recognize
+269,相信,believe
+270,拉,pull
+271,甲,first
+272,电话,telephone
+273,龙,dragon
+274,调整,adjust
+275,银行,bank
+276,女孩,girl
+277,王,king
+278,感情,emotion
+279,学生,student
+280,反应,reaction
+281,洗,wash
+282,网络,network
+283,上海,Shanghai
+284,变化,change
+285,设计,design
+286,保证,guarantee
+287,病毒,virus
+288,杀,kill
+289,精神,mental state
+290,按照,according to
+291,原来,originally
+292,男,male
+293,参加,participate
+294,周,week
+295,地址,address
+296,职业,occupation
+297,联系,contact
+298,分别,respectively
+299,服务器,server
+300,衣服,clothing
+301,专家,expert
+302,跑,run
+303,基础,foundation
+304,双,pair
+305,答案,answer
+306,内存,RAM
+307,机会,opportunity
+308,股票,stock
+309,错误,mistake
+310,普通,ordinary
+311,差,difference
+312,刺激,stimulate
+313,力,force
+314,程度,degree
+315,接受,accept
+316,满,full
+317,突然,suddenly
+318,头,head
+319,鱼,fish
+320,数,number
+321,风,wind
+322,脂肪,fat
+323,食品,food
+324,马,horse
+325,麻烦,trouble
+326,书,book
+327,爱情,romantic love
+328,正,correct
+329,硬盘,hard disk
+330,图片,picture
+331,平,flat
+332,特点,characteristic
+333,清楚,clear
+334,站,stand
+335,范围,scope
+336,知识,knowledge
+337,水平,level
+338,防止,prevent
+339,黑,black
+340,门,door
+341,担心,worry
+342,登陆,log in
+343,目标,target
+344,计算,calculate
+345,大学,university
+346,坚持,persist
+347,方向,direction
+348,更新,update
+349,QQ,QQ
+350,肉,meat
+351,历史,history
+352,头发,hair
+353,第一次,first time
+354,汤,soup
+355,期间,during
+356,习惯,habit
+357,模式,mode
+358,理解,understand
+359,代表,represent
+360,半,half
+361,靠,rely on
+362,煮,cook
+363,故障,malfunction
+364,目的,purpose
+365,免费,free
+366,温度,temperature
+367,心理,psychological
+368,丰富,rich
+369,行为,behavior
+370,声音,sound
+371,近,near
+372,干净,clean
+373,工具,tool
+374,口,mouth
+375,象,elephant
+376,曾,once
+377,盐,salt
+378,预防,prevent
+379,水果,fruit
+380,牛奶,milk
+381,幸福,happiness
+382,股,share
+383,梦,dream
+384,细胞,cell
+385,促进,promote
+386,价值,value
+387,剑,sword
+388,方,direction
+389,石,stone
+390,接触,contact
+391,必要,necessary
+392,蛋白质,protein
+393,文章,article
+394,连续,continuous
+395,项目,project
+396,感冒,common cold
+397,实现,realize
+398,茶,tea
+399,电影,movie
+400,年龄,age
+401,计算机,computer
+402,人类,humanity
+403,改善,improve
+404,客户,client
+405,意见,opinion
+406,睡觉,sleep
+407,表面,surface
+408,深,deep
+409,休息,rest
+410,移动,move
+411,结构,structure
+412,钙,calcium
+413,锅,pot
+414,解释,explain
+415,出血,bleeding
+416,努力,make an effort
+417,教育,education
+418,胃,stomach
+419,机构,organization
+420,良好,good
+421,一个月,one month
+422,特殊,special
+423,相同,same
+424,酒,alcohol
+425,动作,movement
+426,力量,strength
+427,昨天,yesterday
+428,完美,perfect
+429,估计,estimate
+430,反复,repeatedly
+431,肌肉,muscle
+432,鸡蛋,egg (chicken)
+433,生长,grow
+434,香,fragrant
+435,差不多,almost
+436,成本,cost
+437,短,short
+438,切,cut
+439,动物,animal
+440,提,lift
+441,不够,insufficient
+442,便宜,cheap
+443,痛苦,suffering
+444,坐,sit
+445,网页,web page
+446,这时,at this time
+447,眼,eye
+448,收入,income
+449,计划,plan
+450,业务,business
+451,发育,development
+452,子宫,uterus
+453,大约,approximately
+454,固定,fixed
+455,倍,times
+456,周围,around
+457,空,empty
+458,传统,traditional
+459,边,side
+460,坏,bad
+461,肝,liver
+462,毕业,graduate
+463,星,star
+464,暂时,temporarily
+465,参考,reference
+466,合同,contract
+467,意义,meaning
+468,判断,judge
+469,相当,quite
+470,块,piece
+471,掌握,master
+472,升,rise
+473,安,safe
+474,大便,stool
+475,母亲,mother
+476,系列,series
+477,紧张,nervous
+478,铁,iron
+479,平衡,balance
+480,刀,knife
+481,倒,fall over
+482,经营,manage
+483,厘米,centimeter
+484,理论,theory
+485,超,exceed
+486,雷,thunder
+487,满足,satisfy
+488,咳嗽,cough
+489,面积,area
+490,离婚,divorce
+491,中药,Chinese herbal medicine
+492,原则,principle
+493,组成,form
+494,诊断,diagnose
+495,法律,law
+496,炒,stir-fry
+497,中间,middle
+498,菜,dish
+499,工资,salary
+500,李,Li (surname)
+501,部,department
+502,心情,mood
+503,糖,sugar
+504,局部,local
+505,综合,comprehensive
+506,段,segment
+507,性格,personality
+508,苹果,apple
+509,厉害,formidable
+510,远,far
+511,农历,Chinese lunar calendar
+512,够,enough
+513,主动,proactive
+514,身份证,ID card
+515,植物,plant
+516,成绩,achievement
+517,牛,cow
+518,擦,wipe
+519,科学,science
+520,战士,soldier
+521,牙齿,tooth
+522,词,word
+523,贴,stick
+524,父亲,father
+525,血管,blood vessel
+526,视频,video
+527,海,sea
+528,贵,expensive
+529,加强,strengthen
+530,执行,execute
+531,婴儿,infant
+532,宠物,pet
+533,装修,renovate
+534,破,broken
+535,彻底,completely
+536,优势,advantage
+537,左,left
+538,清除,clear
+539,物理,physics
+540,针对,target
+541,不喜欢,dislike
+542,孕妇,pregnant woman
+543,哭,cry
+544,照片,photograph
+545,故事,story
+546,煎,pan-fry
+547,盖,cover
+548,全面,comprehensive
+549,时期,period
+550,乙,second
+551,行业,industry
+552,统一,unify
+553,鼠标,computer mouse
+554,抓,grab
+555,中医,traditional Chinese medicine
+556,独立,independent
+557,现代,modern
+558,平均,average
+559,拍,take a photo
+560,牌子,brand
+561,肾,kidney
+562,原料,raw material
+563,思想,thought
+564,明天,tomorrow
+565,每年,every year
+566,偏,biased
+567,方案,plan
+568,陈,Chen (surname)
+569,脸,face
+570,常常,often
+571,工程,engineering
+572,神经,nerve
+573,戴,wear
+574,鬼,ghost
+575,会计,accountant
+576,舒服,comfortable
+577,骨,bone
+578,细菌,bacteria
+579,香港,Hong Kong
+580,垃圾,garbage
+581,培养,cultivate
+582,雪,snow
+583,呼吸,breathe
+584,太阳,sun
+585,林,forest
+586,高兴,happy
+587,共同,together
+588,仍然,still
+589,猫,cat
+590,现实,reality
+591,负责,be responsible for
+592,高血压,hypertension
+593,安排,arrange
+594,地球,Earth
+595,提升,improve
+596,编辑,edit
+597,假,fake
+598,追求,pursue
+599,贷款,loan
+600,专门,specialized
+601,硬件,hardware
+602,商品,commodity
+603,查询,look up
+604,理由,reason
+605,股市,stock market
+606,飞机,airplane
+607,男孩,boy
+608,保险,insurance
+609,德国,Germany
+610,停止,stop
+611,电池,battery
+612,缓解,alleviate
+613,忘记,forget
+614,科,department
+615,省,province
+616,角,angle
+617,旅游,travel
+618,练习,practice
+619,理想,ideal
+620,英雄,hero
+621,概念,concept
+622,肺,lung
+623,硬,hard
+624,消化,digest
+625,手续,procedure
+626,数学,mathematics
+627,便秘,constipation
+628,准确,accurate
+629,轻,lightweight
+630,跳,jump
+631,损伤,injury
+632,英国,United Kingdom
+633,关心,care about
+634,累,tired
+635,笑,laugh
+636,卷,roll
+637,背,back
+638,鸡,chicken
+639,信,letter
+640,军,army
+641,户口,household registration
+642,毛,hair
+643,资源,resource
+644,宽,wide
+645,癫痫,epilepsy
+646,诗,poem
+647,广告,advertisement
+648,正式,formal
+649,压,press
+650,唯一,only
+651,拒绝,refuse
+652,交流,communicate
+653,糖尿病,diabetes
+654,吸,inhale
+655,自由,freedom
+656,原理,principle
+657,塔,tower
+658,证券,securities
+659,网址,web address
+660,广州,Guangzhou
+661,集中,concentrate
+662,建设,build
+663,复杂,complex
+664,损失,loss
+665,同事,colleague
+666,元素,element
+667,喂,hello
+668,享受,enjoy
+669,失眠,insomnia
+670,粥,porridge
+671,制造,manufacture
+672,号码,number
+673,符合,comply with
+674,顶,top
+675,右,right
+676,排,row
+677,抑制,inhibit
+678,危害,harm
+679,电子,electronic
+680,人民币,renminbi
+681,记忆,memory
+682,协议,agreement
+683,等于,equal
+684,醋,vinegar
+685,作品,work
+686,其次,secondly
+687,刺,thorn
+688,劳动,labor
+689,区域,region
+690,猪,pig
+691,紫,purple
+692,兴趣,interest
+693,圆,round
+694,道具,prop
+695,体质,physical constitution
+696,细,fine
+697,短信,text message
+698,表明,indicate
+699,放心,feel relieved
+700,白天,daytime
+701,打算,plan
+702,科目,subject
+703,步骤,step
+704,发票,invoice
+705,台湾,Taiwan
+706,激光,laser
+707,老人,older adult
+708,日期,date
+709,湿,wet
+710,胆,gallbladder
+711,乱,disorderly
+712,培训,train
+713,直,straight
+714,欧洲,Europe
+715,有利于,benefit
+716,插,insert
+717,性质,nature
+718,熟,cooked
+719,代,generation
+720,微博,Weibo
+721,特征,feature
+722,时代,era
+723,世纪,century
+724,加工,process
+725,人民,the people
+726,丁,fourth
+727,政策,policy
+728,腰,waist
+729,事业,career
+730,姜,ginger
+731,法国,France
+732,描述,describe
+733,咖啡,coffee
+734,村,village
+735,混合,mix
+736,任,appoint
+737,腹泻,diarrhea
+738,关节,joint
+739,以来,since
+740,密,dense
+741,年代,decade
+742,深圳,Shenzhen
+743,满意,satisfied
+744,CT,CT scan
+745,样子,appearance
+746,光盘,optical disc
+747,突出,prominent
+748,敌人,enemy
+749,弱,weak
+750,呕吐,vomiting
+751,品种,variety
+752,古代,ancient times
+753,命令,command
+754,信号,signal
+755,断,break
+756,韩国,South Korea
+757,著名,famous
+758,青,blue-green
+759,针,needle
+760,障碍,obstacle
+761,翻译,translate
+762,凉,cool
+763,接近,approach
+764,账户,account
+765,沟通,communicate
+766,适应,adapt
+767,晕,dizzy
+768,阴,overcast
+769,狼,wolf
+770,流行,popular
+771,怀疑,doubt
+772,辅助,assist
+773,痰,phlegm
+774,激素,hormone
+775,望,hope
+776,贫血,anemia
+777,成立,establish
+778,评价,evaluate
+779,纸,paper
+780,草,grass
+781,战争,war
+782,规则,rule
+783,种类,type
+784,忙,busy
+785,完整,complete
+786,雨,rain
+787,优点,advantage
+788,厚,thick
+789,周期,cycle
+790,发挥,exert
+791,风格,style
+792,特色,distinctive feature
+793,感受,feel
+794,输出,output
+795,感谢,thank
+796,界面,interface
+797,注射,inject
+798,天气,weather
+799,分布,distribute
+800,浓度,concentration
+801,随时,at any time
+802,后期,later period
+803,链接,link
+804,天然,natural
+805,抱,hold
+806,承担,bear
+807,认真,serious
+808,发表,publish
+809,指甲,fingernail
+810,空调,air conditioning
+811,背景,background
+812,整体,overall
+813,艺术,art
+814,缺点,shortcoming
+815,传说,legend
+816,老板,boss
+817,观点,viewpoint
+818,创造,create
+819,瘦,slim
+820,姓,surname
+821,信心,confidence
+822,严格,strict
+823,民族,ethnic group
+824,鼻,nose
+825,纤维,fiber
+826,蛇,snake
+827,土地,land
+828,保留,retain
+829,每月,every month
+830,利益,interest
+831,熟悉,be familiar with
+832,酱油,soy sauce
+833,团,group
+834,利润,profit
+835,血压,blood pressure
+836,地位,status
+837,耐心,patience
+838,重视,value
+839,部队,troops
+840,定期,regularly
+841,证书,certificate
+842,代理,agent
+843,宫,palace
+844,目录,directory
+845,医学,medicine
+846,指标,indicator
+847,公式,formula
+848,合作,cooperate
+849,没事,no problem
+850,优秀,excellent
+851,陪,accompany
+852,股份,share (stock)
+853,先进,advanced
+854,味精,monosodium glutamate
+855,乳房,breast
+856,保养,maintain
+857,整理,organize
+858,旧,old
+859,标志,symbol
+860,试验,experiment
+861,分配,allocate
+862,缺,lack
+863,小心,be careful
+864,打印机,printer
+865,姐姐,older sister
+866,流产,miscarriage
+867,刘,Liu (surname)
+868,镇,town
+869,遗传,heredity
+870,权利,right
+871,医疗,healthcare
+872,实行,implement
+873,公斤,kilogram
+874,旁边,beside
+875,制定,formulate
+876,小说,novel
+877,核心,core
+878,虎,tiger
+879,对手,opponent
+880,B超,ultrasound
+881,频率,frequency
+882,恋爱,romantic relationship
+883,赚,earn (money)
+884,形象,image
+885,键盘,keyboard
+886,那时,at that time
+887,顺利,smoothly
+888,舌,tongue
+889,导弹,missile
+890,会员,member
+891,烫,scald
+892,电压,voltage
+893,污染,pollution
+894,资格,qualification
+895,美容,beauty treatment
+896,体现,reflect
+897,承认,admit
+898,机关,institution
+899,难受,feel unwell
+900,宝石,gem
+901,鸟,bird
+902,附件,attachment
+903,化学,chemistry
+904,互相,each other
+905,对话,dialogue
+906,笔记本,notebook
+907,对应,correspond
+908,意大利,Italy
+909,见面,meet
+910,薄,thin
+911,辣椒,chili pepper
+912,高中,senior high school
+913,委托,entrust
+914,饮料,beverage
+915,大陆,mainland
+916,填,fill in
+917,典型,typical
+918,资本,capital
+919,季节,season
+920,戒指,ring (jewelry)
+921,肠,intestine
+922,直线,straight line
+923,卫生,hygiene
+924,体积,volume
+925,礼物,gift
+926,开水,boiled water
+927,智力,intelligence
+928,票,ticket
+929,淡,mild
+930,恶心,nausea
+931,电流,electric current
+932,频繁,frequently
+933,丢,lose
+934,松,loose
+935,出口,exit
+936,公务员,civil servant
+937,燃烧,burn
+938,莫,do not
+939,蒸,steam
+940,毫米,millimeter
+941,咬,bite
+942,人数,number of people
+943,浪费,waste
+944,羊,sheep
+945,充满,be full of
+946,锁,lock
+947,鞋,shoe
+948,3D,3D
+949,维修,repair
+950,自信,confident
+951,蛋白,protein
+952,降,descend
+953,兴奋,excited
+954,涉及,involve
+955,延长,extend
+956,负担,burden
+957,重量,weight
+958,举行,hold
+959,胖,overweight
+960,事实,fact
+961,南京,Nanjing
+962,教师,teacher
+963,饭,meal
+964,天堂,heaven
+965,就业,employment
+966,落,fall
+967,发烧,fever
+968,事物,thing
+969,当天,same day
+970,农村,rural area
+971,跌,fall
+972,弹,bounce
+973,耳,ear
+974,讨论,discuss
+975,身份,identity
+976,加油,cheer on
+977,包含,contain
+978,释放,release
+979,桥,bridge
+980,湿疹,eczema
+981,品质,quality
+982,股东,shareholder
+983,分子,molecule
+984,运气,luck
+985,玻璃,glass
+986,天津,Tianjin
+987,法院,court of law
+988,脱落,fall off
+989,思维,thinking
+990,醒,wake up
+991,尊敬,respect
+992,循环,cycle
+993,稍微,slightly
+994,不满,dissatisfied
+995,浏览,browse
+996,重庆,Chongqing
+997,猜,guess
+998,露,dew
+999,差别,difference

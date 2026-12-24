@@ -1,0 +1,592 @@
+{
+  "source": "65ae533a27eb6b65307e0ca59787b577da247b6c5cc3d5755653b963bca60341",
+  "model": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+  "previous": "f945c79da35cbf292db048fc9de3dce53f43fae87a0d431e9d2dda9b07b1b00e",
+  "runtime": "0a9414a6b52454e4352b5b21beac7427632205f4c25c5cb1bc503464adda8502",
+  "folds": [
+    "3adddb2d50ad9dd7335d11e3e24ce5333188e832c5cda69b87cb00fc044ce035",
+    "75f8df47283e1759747e3791dcb34b3b2fbf5b1b9a57dc5afc752152b8374077",
+    "2fa11d477badb8b6a5374261672bdd14fa5f058afc644315c3ba15b622fdb58a",
+    "d0d5d016262fc09d895198b28788278c434b21ac4b8dcc555e8f8fd055b00c4b",
+    "1ab23aaa935d4be598bdc450cfcffe800a6eb625e20d2411c68a3456001aff17",
+    "2b9513a262c3b09cd4474e005f2fa42d8fb29a93131f0914e37a01622f9c0327",
+    "0c84b5d1c6690ffe651492bcd16e56691fd31309833763bf97f7fefae90edf1e",
+    "6533a007a8e1de645b4ed4a417719d078e0ceed861d7a9765c25abee8ee4a065"
+  ],
+  "inputs": "d3514995627d7a4acb885fdead0dc7c89f55e5b0d4d6553166d2d6d52261f3c1",
+  "raw": {
+    "n": 38877,
+    "before": {
+      "direct": 3088,
+      "compare": 1169,
+      "partial": 171,
+      "single": 81,
+      "retry": 34368
+    },
+    "after": {
+      "direct": 3105,
+      "compare": 1161,
+      "partial": 171,
+      "single": 73,
+      "retry": 34367
+    },
+    "added": 42,
+    "removed": 25,
+    "greetings": 1128,
+    "hello": 253,
+    "time": 37
+  },
+  "changes": "9e0d6503cc5fc12a873b003cec906fd6e28aaa38598e0938234c6d861c546715",
+  "stats": {
+    "hello": {
+      "n": 434,
+      "before": {
+        "direct": 280,
+        "compare": 11,
+        "partial": 0,
+        "single": 0,
+        "retry": 143
+      },
+      "after": {
+        "direct": 280,
+        "compare": 11,
+        "partial": 0,
+        "single": 0,
+        "retry": 143
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 280,
+      "hello": 167,
+      "time": 0
+    },
+    "adjacent": {
+      "n": 616,
+      "before": {
+        "direct": 26,
+        "compare": 58,
+        "partial": 170,
+        "single": 0,
+        "retry": 362
+      },
+      "after": {
+        "direct": 26,
+        "compare": 58,
+        "partial": 170,
+        "single": 0,
+        "retry": 362
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 26,
+      "hello": 0,
+      "time": 0
+    },
+    "adjacent_negative": {
+      "n": 2240,
+      "before": {
+        "direct": 73,
+        "compare": 72,
+        "partial": 0,
+        "single": 0,
+        "retry": 2095
+      },
+      "after": {
+        "direct": 73,
+        "compare": 72,
+        "partial": 0,
+        "single": 0,
+        "retry": 2095
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 73,
+      "hello": 0,
+      "time": 0
+    },
+    "pending": {
+      "n": 12,
+      "before": {
+        "direct": 0,
+        "compare": 1,
+        "partial": 0,
+        "single": 0,
+        "retry": 11
+      },
+      "after": {
+        "direct": 0,
+        "compare": 1,
+        "partial": 0,
+        "single": 0,
+        "retry": 11
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 0,
+      "hello": 0,
+      "time": 0
+    },
+    "time": {
+      "n": 104,
+      "before": {
+        "direct": 52,
+        "compare": 8,
+        "partial": 0,
+        "single": 0,
+        "retry": 44
+      },
+      "after": {
+        "direct": 52,
+        "compare": 8,
+        "partial": 0,
+        "single": 0,
+        "retry": 44
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 52,
+      "hello": 0,
+      "time": 26
+    },
+    "singles": {
+      "n": 5440,
+      "before": {
+        "direct": 1848,
+        "compare": 318,
+        "partial": 0,
+        "single": 63,
+        "retry": 3211
+      },
+      "after": {
+        "direct": 1870,
+        "compare": 306,
+        "partial": 0,
+        "single": 57,
+        "retry": 3207
+      },
+      "added": 32,
+      "removed": 10,
+      "greetings": 0,
+      "hello": 0,
+      "time": 0
+    },
+    "triples": {
+      "n": 15936,
+      "before": {
+        "direct": 345,
+        "compare": 209,
+        "partial": 1,
+        "single": 0,
+        "retry": 15381
+      },
+      "after": {
+        "direct": 345,
+        "compare": 209,
+        "partial": 1,
+        "single": 0,
+        "retry": 15381
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 345,
+      "hello": 0,
+      "time": 1
+    },
+    "catalog": {
+      "n": 456,
+      "before": {
+        "direct": 0,
+        "compare": 6,
+        "partial": 0,
+        "single": 0,
+        "retry": 450
+      },
+      "after": {
+        "direct": 0,
+        "compare": 6,
+        "partial": 0,
+        "single": 0,
+        "retry": 450
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 0,
+      "hello": 0,
+      "time": 0
+    },
+    "pairs": {
+      "n": 13216,
+      "before": {
+        "direct": 302,
+        "compare": 470,
+        "partial": 0,
+        "single": 16,
+        "retry": 12428
+      },
+      "after": {
+        "direct": 297,
+        "compare": 474,
+        "partial": 0,
+        "single": 14,
+        "retry": 12431
+      },
+      "added": 10,
+      "removed": 15,
+      "greetings": 196,
+      "hello": 1,
+      "time": 2
+    },
+    "controls": {
+      "n": 32464,
+      "before": {
+        "direct": 746,
+        "compare": 815,
+        "partial": 171,
+        "single": 16,
+        "retry": 30716
+      },
+      "after": {
+        "direct": 741,
+        "compare": 819,
+        "partial": 171,
+        "single": 14,
+        "retry": 30719
+      },
+      "added": 10,
+      "removed": 15,
+      "greetings": 640,
+      "hello": 1,
+      "time": 3
+    },
+    "total": {
+      "n": 38454,
+      "before": {
+        "direct": 2926,
+        "compare": 1153,
+        "partial": 171,
+        "single": 79,
+        "retry": 34125
+      },
+      "after": {
+        "direct": 2943,
+        "compare": 1145,
+        "partial": 171,
+        "single": 71,
+        "retry": 34124
+      },
+      "added": 42,
+      "removed": 25,
+      "greetings": 972,
+      "hello": 168,
+      "time": 29
+    },
+    "other": {
+      "n": 21456,
+      "before": {
+        "direct": 2275,
+        "compare": 874,
+        "partial": 0,
+        "single": 79,
+        "retry": 18228
+      },
+      "after": {
+        "direct": 2292,
+        "compare": 866,
+        "partial": 0,
+        "single": 71,
+        "retry": 18227
+      },
+      "added": 42,
+      "removed": 25,
+      "greetings": 321,
+      "hello": 1,
+      "time": 28
+    },
+    "you_other": {
+      "n": 5312,
+      "before": {
+        "direct": 0,
+        "compare": 0,
+        "partial": 1,
+        "single": 0,
+        "retry": 5311
+      },
+      "after": {
+        "direct": 0,
+        "compare": 0,
+        "partial": 1,
+        "single": 0,
+        "retry": 5311
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 0,
+      "hello": 0,
+      "time": 0
+    },
+    "other_good": {
+      "n": 5312,
+      "before": {
+        "direct": 33,
+        "compare": 124,
+        "partial": 0,
+        "single": 0,
+        "retry": 5155
+      },
+      "after": {
+        "direct": 33,
+        "compare": 124,
+        "partial": 0,
+        "single": 0,
+        "retry": 5155
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 33,
+      "hello": 0,
+      "time": 0
+    },
+    "separated": {
+      "n": 5312,
+      "before": {
+        "direct": 312,
+        "compare": 85,
+        "partial": 0,
+        "single": 0,
+        "retry": 4915
+      },
+      "after": {
+        "direct": 312,
+        "compare": 85,
+        "partial": 0,
+        "single": 0,
+        "retry": 4915
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 312,
+      "hello": 0,
+      "time": 1
+    },
+    "first": {
+      "n": 3600,
+      "before": {
+        "direct": 28,
+        "compare": 64,
+        "partial": 0,
+        "single": 1,
+        "retry": 3507
+      },
+      "after": {
+        "direct": 27,
+        "compare": 64,
+        "partial": 0,
+        "single": 1,
+        "retry": 3508
+      },
+      "added": 0,
+      "removed": 1,
+      "greetings": 7,
+      "hello": 0,
+      "time": 0
+    },
+    "last": {
+      "n": 3576,
+      "before": {
+        "direct": 109,
+        "compare": 227,
+        "partial": 0,
+        "single": 9,
+        "retry": 3231
+      },
+      "after": {
+        "direct": 97,
+        "compare": 236,
+        "partial": 0,
+        "single": 9,
+        "retry": 3234
+      },
+      "added": 1,
+      "removed": 13,
+      "greetings": 49,
+      "hello": 0,
+      "time": 0
+    },
+    "r_first": {
+      "n": 1664,
+      "before": {
+        "direct": 11,
+        "compare": 11,
+        "partial": 0,
+        "single": 2,
+        "retry": 1640
+      },
+      "after": {
+        "direct": 16,
+        "compare": 8,
+        "partial": 0,
+        "single": 1,
+        "retry": 1639
+      },
+      "added": 5,
+      "removed": 0,
+      "greetings": 9,
+      "hello": 0,
+      "time": 0
+    },
+    "r_last": {
+      "n": 1656,
+      "before": {
+        "direct": 37,
+        "compare": 79,
+        "partial": 0,
+        "single": 0,
+        "retry": 1540
+      },
+      "after": {
+        "direct": 38,
+        "compare": 78,
+        "partial": 0,
+        "single": 0,
+        "retry": 1540
+      },
+      "added": 2,
+      "removed": 1,
+      "greetings": 27,
+      "hello": 0,
+      "time": 0
+    },
+    "order": {
+      "n": 288,
+      "before": {
+        "direct": 18,
+        "compare": 30,
+        "partial": 0,
+        "single": 3,
+        "retry": 237
+      },
+      "after": {
+        "direct": 19,
+        "compare": 29,
+        "partial": 0,
+        "single": 3,
+        "retry": 237
+      },
+      "added": 1,
+      "removed": 0,
+      "greetings": 10,
+      "hello": 0,
+      "time": 0
+    },
+    "prefix": {
+      "n": 384,
+      "before": {
+        "direct": 28,
+        "compare": 25,
+        "partial": 0,
+        "single": 0,
+        "retry": 331
+      },
+      "after": {
+        "direct": 28,
+        "compare": 25,
+        "partial": 0,
+        "single": 0,
+        "retry": 331
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 24,
+      "hello": 0,
+      "time": 0
+    },
+    "suffix": {
+      "n": 384,
+      "before": {
+        "direct": 17,
+        "compare": 15,
+        "partial": 0,
+        "single": 0,
+        "retry": 352
+      },
+      "after": {
+        "direct": 17,
+        "compare": 15,
+        "partial": 0,
+        "single": 0,
+        "retry": 352
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 17,
+      "hello": 0,
+      "time": 0
+    },
+    "outside_first": {
+      "n": 704,
+      "before": {
+        "direct": 11,
+        "compare": 6,
+        "partial": 0,
+        "single": 0,
+        "retry": 687
+      },
+      "after": {
+        "direct": 11,
+        "compare": 6,
+        "partial": 0,
+        "single": 0,
+        "retry": 687
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 11,
+      "hello": 0,
+      "time": 2
+    },
+    "outside_last": {
+      "n": 704,
+      "before": {
+        "direct": 3,
+        "compare": 0,
+        "partial": 0,
+        "single": 1,
+        "retry": 700
+      },
+      "after": {
+        "direct": 4,
+        "compare": 0,
+        "partial": 0,
+        "single": 0,
+        "retry": 700
+      },
+      "added": 1,
+      "removed": 0,
+      "greetings": 2,
+      "hello": 0,
+      "time": 0
+    },
+    "ambiguous": {
+      "n": 192,
+      "before": {
+        "direct": 28,
+        "compare": 4,
+        "partial": 0,
+        "single": 0,
+        "retry": 160
+      },
+      "after": {
+        "direct": 28,
+        "compare": 4,
+        "partial": 0,
+        "single": 0,
+        "retry": 160
+      },
+      "added": 0,
+      "removed": 0,
+      "greetings": 28,
+      "hello": 1,
+      "time": 0
+    }
+  }
+}

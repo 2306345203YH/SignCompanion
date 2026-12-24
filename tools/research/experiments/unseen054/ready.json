@@ -1,0 +1,11 @@
+{
+  "frozen.json": "11ced91785e176fc3fb44baab4f609004b258df9d0eb6675c7658e858d6f0241",
+  "inputs.csv": "91c348596bedd94873fd4e34f5382d505d7f32b1e4ff62cc305c5657a50a5df9",
+  "clips.bin": "d9464dadab4920aa6ba850b0a9a98687d631523a6eccc4c98ac017762f5e7e36",
+  "aspect": 0.75,
+  "fps": 12,
+  "window": 3.6,
+  "n": 144,
+  "frames": 13163,
+  "samples": 5260
+}

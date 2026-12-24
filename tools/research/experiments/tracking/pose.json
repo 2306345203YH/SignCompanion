@@ -1,0 +1,282 @@
+[
+  {
+    "word": "1925",
+    "person": 1,
+    "frames": 15,
+    "active": 0,
+    "elapsed_s": 0.8278
+  },
+  {
+    "word": "1925",
+    "person": 2,
+    "frames": 10,
+    "active": 2,
+    "elapsed_s": 0.569
+  },
+  {
+    "word": "1925",
+    "person": 3,
+    "frames": 15,
+    "active": 2,
+    "elapsed_s": 0.8112
+  },
+  {
+    "word": "1925",
+    "person": 4,
+    "frames": 15,
+    "active": 2,
+    "elapsed_s": 0.8255
+  },
+  {
+    "word": "1925",
+    "person": 5,
+    "frames": 15,
+    "active": 3,
+    "elapsed_s": 0.8619
+  },
+  {
+    "word": "1925",
+    "person": 6,
+    "frames": 12,
+    "active": 3,
+    "elapsed_s": 0.6643
+  },
+  {
+    "word": "1925",
+    "person": 7,
+    "frames": 10,
+    "active": 2,
+    "elapsed_s": 0.576
+  },
+  {
+    "word": "1925",
+    "person": 8,
+    "frames": 10,
+    "active": 2,
+    "elapsed_s": 0.6021
+  },
+  {
+    "word": "2092",
+    "person": 1,
+    "frames": 17,
+    "active": 3,
+    "elapsed_s": 0.8943
+  },
+  {
+    "word": "2092",
+    "person": 2,
+    "frames": 15,
+    "active": 3,
+    "elapsed_s": 0.7686
+  },
+  {
+    "word": "2092",
+    "person": 3,
+    "frames": 12,
+    "active": 1,
+    "elapsed_s": 0.6474
+  },
+  {
+    "word": "2092",
+    "person": 4,
+    "frames": 15,
+    "active": 1,
+    "elapsed_s": 0.6852
+  },
+  {
+    "word": "2092",
+    "person": 5,
+    "frames": 20,
+    "active": 4,
+    "elapsed_s": 1.0207
+  },
+  {
+    "word": "2092",
+    "person": 6,
+    "frames": 17,
+    "active": 3,
+    "elapsed_s": 0.8812
+  },
+  {
+    "word": "2092",
+    "person": 7,
+    "frames": 15,
+    "active": 2,
+    "elapsed_s": 0.7549
+  },
+  {
+    "word": "2092",
+    "person": 8,
+    "frames": 12,
+    "active": 2,
+    "elapsed_s": 0.5484
+  },
+  {
+    "word": "5094",
+    "person": 1,
+    "frames": 11,
+    "active": 2,
+    "elapsed_s": 0.5031
+  },
+  {
+    "word": "5094",
+    "person": 2,
+    "frames": 10,
+    "active": 2,
+    "elapsed_s": 0.4569
+  },
+  {
+    "word": "5094",
+    "person": 3,
+    "frames": 10,
+    "active": 2,
+    "elapsed_s": 0.4995
+  },
+  {
+    "word": "5094",
+    "person": 4,
+    "frames": 13,
+    "active": 2,
+    "elapsed_s": 0.7235
+  },
+  {
+    "word": "5094",
+    "person": 5,
+    "frames": 10,
+    "active": 2,
+    "elapsed_s": 0.58
+  },
+  {
+    "word": "5094",
+    "person": 6,
+    "frames": 13,
+    "active": 1,
+    "elapsed_s": 0.6914
+  },
+  {
+    "word": "5094",
+    "person": 7,
+    "frames": 13,
+    "active": 2,
+    "elapsed_s": 0.7356
+  },
+  {
+    "word": "5094",
+    "person": 8,
+    "frames": 11,
+    "active": 1,
+    "elapsed_s": 0.6002
+  },
+  {
+    "word": "1325",
+    "person": 1,
+    "frames": 17,
+    "active": 5,
+    "elapsed_s": 0.9721
+  },
+  {
+    "word": "1325",
+    "person": 2,
+    "frames": 17,
+    "active": 4,
+    "elapsed_s": 0.8362
+  },
+  {
+    "word": "1325",
+    "person": 3,
+    "frames": 15,
+    "active": 4,
+    "elapsed_s": 0.7163
+  },
+  {
+    "word": "1325",
+    "person": 4,
+    "frames": 20,
+    "active": 4,
+    "elapsed_s": 1.0319
+  },
+  {
+    "word": "1325",
+    "person": 5,
+    "frames": 20,
+    "active": 6,
+    "elapsed_s": 1.1064
+  },
+  {
+    "word": "1325",
+    "person": 6,
+    "frames": 20,
+    "active": 4,
+    "elapsed_s": 1.0889
+  },
+  {
+    "word": "1325",
+    "person": 7,
+    "frames": 15,
+    "active": 5,
+    "elapsed_s": 0.7593
+  },
+  {
+    "word": "1325",
+    "person": 8,
+    "frames": 15,
+    "active": 1,
+    "elapsed_s": 0.8022
+  },
+  {
+    "word": "5742",
+    "person": 1,
+    "frames": 15,
+    "active": 3,
+    "elapsed_s": 0.8199
+  },
+  {
+    "word": "5742",
+    "person": 2,
+    "frames": 12,
+    "active": 2,
+    "elapsed_s": 0.6779
+  },
+  {
+    "word": "5742",
+    "person": 3,
+    "frames": 15,
+    "active": 2,
+    "elapsed_s": 0.7706
+  },
+  {
+    "word": "5742",
+    "person": 4,
+    "frames": 17,
+    "active": 4,
+    "elapsed_s": 0.8276
+  },
+  {
+    "word": "5742",
+    "person": 5,
+    "frames": 17,
+    "active": 4,
+    "elapsed_s": 0.9065
+  },
+  {
+    "word": "5742",
+    "person": 6,
+    "frames": 12,
+    "active": 3,
+    "elapsed_s": 0.6572
+  },
+  {
+    "word": "5742",
+    "person": 7,
+    "frames": 10,
+    "active": 2,
+    "elapsed_s": 0.5968
+  },
+  {
+    "word": "5742",
+    "person": 8,
+    "frames": 15,
+    "active": 4,
+    "elapsed_s": 0.851
+  }
+]

@@ -1,0 +1,11 @@
+--- a/unity/Assets/Scripts/SignRecognizer.cs
++++ b/unity/Assets/Scripts/SignRecognizer.cs
+@@ -107,7 +107,7 @@
+             if (hand < 0) break;
+             usedSide = side;
+             usedHand = hand;
+-            if (frame.Pose[(15+side)*3+1] - shoulderY >= .8f * scale) continue;
++            if (frame.Pose[(15+side)*3+1] - shoulderY >= 1.25f * scale) continue;
+             int start = 3 + hand * 65;
+             var shape = new float[63];
+             float sum = 0;

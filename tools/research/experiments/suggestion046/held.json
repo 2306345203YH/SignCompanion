@@ -1,0 +1,77 @@
+{
+  "old": "93e15bd15ac8d986ce9e98403eab69fd3f136f29b91b4405a7f914e7d0c89a93",
+  "source": "f945c79da35cbf292db048fc9de3dce53f43fae87a0d431e9d2dda9b07b1b00e",
+  "model": "5a13c8fba369684e388bf40d84da80d93da15d2d36c322d7a164411a8b79e0f4",
+  "people": [
+    9,
+    10
+  ],
+  "groups": {
+    "blind_033": {
+      "total": 400,
+      "direct": 13,
+      "direct_hit": 0,
+      "pair": 10,
+      "pair_hit": 0,
+      "single": 1,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 376
+    },
+    "contrast": {
+      "total": 32,
+      "direct": 0,
+      "direct_hit": 0,
+      "pair": 1,
+      "pair_hit": 0,
+      "single": 1,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 30
+    },
+    "greeting": {
+      "total": 2,
+      "direct": 1,
+      "direct_hit": 1,
+      "pair": 0,
+      "pair_hit": 0,
+      "single": 0,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 1
+    },
+    "isolated": {
+      "total": 472,
+      "direct": 306,
+      "direct_hit": 305,
+      "pair": 50,
+      "pair_hit": 50,
+      "single": 4,
+      "single_hit": 4,
+      "partial": 0,
+      "retry": 112
+    },
+    "novel_031": {
+      "total": 100,
+      "direct": 3,
+      "direct_hit": 0,
+      "pair": 3,
+      "pair_hit": 0,
+      "single": 0,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 94
+    },
+    "unseen": {
+      "total": 100,
+      "direct": 2,
+      "direct_hit": 0,
+      "pair": 3,
+      "pair_hit": 0,
+      "single": 0,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 95
+    }
+  }
+}

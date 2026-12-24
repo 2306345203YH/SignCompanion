@@ -1,0 +1,98 @@
+{
+  "09": {
+    "n": 13,
+    "good": 13,
+    "detected": 9,
+    "predict": null,
+    "score": 0.67174417,
+    "retry": "动作未确定，请完整做一次并放下双手",
+    "Trace": {
+      "top": [
+        "9001",
+        "5742",
+        "4542"
+      ],
+      "handFrames": 7,
+      "nearest": 34.483154,
+      "gap": 0.55817574,
+      "joint": 0.6149599606449995,
+      "raisedThumb": true,
+      "parts": {
+        "first": 2,
+        "mid": 7,
+        "last": 11,
+        "thumbFrames": [
+          9,
+          10,
+          11
+        ],
+        "left": {
+          "id": "1925",
+          "score": 0.12221701832913558,
+          "next": 0.023110588723111322,
+          "other": "5742",
+          "rival": 0.48462445867387394
+        },
+        "right": {
+          "id": "2092",
+          "score": 0.31750151326158094,
+          "next": null,
+          "other": "1325",
+          "rival": 0.171257542948417
+        }
+      },
+      "failed": []
+    },
+    "Comparison": [],
+    "GreetingTerm": null,
+    "Reviewed": true
+  },
+  "10": {
+    "n": 12,
+    "good": 12,
+    "detected": 10,
+    "predict": "9001",
+    "score": 0.6536094,
+    "retry": null,
+    "Trace": {
+      "top": [
+        "9001",
+        "2648",
+        "0369"
+      ],
+      "handFrames": 7,
+      "nearest": 35.08268,
+      "gap": 0.5608083,
+      "joint": 0.6072088403608682,
+      "raisedThumb": true,
+      "parts": {
+        "first": 2,
+        "mid": 6,
+        "last": 10,
+        "thumbFrames": [
+          7,
+          8,
+          9
+        ],
+        "left": {
+          "id": "1925",
+          "score": 0.10835457417588396,
+          "next": 0.03285431174305216,
+          "other": "5877",
+          "rival": 0.1403707424976257
+        },
+        "right": {
+          "id": "2092",
+          "score": 0.40319582113213276,
+          "next": null,
+          "other": "1325",
+          "rival": 0.14895052817908117
+        }
+      },
+      "failed": []
+    },
+    "Comparison": [],
+    "GreetingTerm": null,
+    "Reviewed": true
+  }
+}

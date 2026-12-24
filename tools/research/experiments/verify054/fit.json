@@ -1,0 +1,22 @@
+{
+  "frames": 23966,
+  "kept": 637,
+  "excluded": [
+    "01-242",
+    "01-355",
+    "02-209"
+  ],
+  "width": 40,
+  "ridge": 0.1,
+  "models": [
+    "1819f3e1c8a045d46d963fc159abec9de4a7d32458716c334b3632f656dea84c",
+    "2a29f036e6ab374143df916fe0d66f610ad70d87fdd37d52d8ebf8f6f1c2efe5",
+    "e5dbcdf8dfb64533e5913175e76821555771ebf63d708f9e97fc8a5fe0797d03",
+    "40fef82091da014b882e8e688f52758a32603e8243df64abe9ac0e71bfb8af75",
+    "dc9f0dd52c2bd0b720f765aa0115c22a863afdefb7287b79b0c0d091ac6f0c40",
+    "cbc06e4fd3411ecfac3d2cbe29b75f80d24a82fd8c10f3538e4d8dd1d92e0a7e",
+    "5778d024ec2d7ac1eb6487ca5219090bf8a7013bf89f9bea2ad155882cd0c7a6",
+    "a449d9b658d4a7941e93fccb84c0fbf426c82fd80e0625a99ef610cd1993e676",
+    "2ea2cb44c466404e620e5944abca0bf26ebd5f8e4f36ccdac6d6ed70a1274257"
+  ]
+}

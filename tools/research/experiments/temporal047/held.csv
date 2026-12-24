@@ -1,0 +1,16 @@
+person,group,target,previous,result,first,second
+9,isolated,1682,single,single,1682,2462
+9,isolated,2676,pair,direct,2676,2498
+9,isolated,3672,pair,direct,3672,5218
+9,isolated,4079,direct,single,4079,0999
+9,isolated,4485,pair,direct,4485,2498
+9,isolated,4893,pair,direct,4893,1406
+9,isolated,5984,single,single,5984,5554
+9,blind_033,1545,single,single,1406,4825
+10,isolated,0869,pair,direct,0869,0886
+10,isolated,2009,pair,direct,2009,2908
+10,isolated,2598,single,single,2598,2488
+10,isolated,3784,retry,direct,3784,6369
+10,isolated,2133,single,single,2133,6304
+10,contrast,1395,single,single,5504,2498
+10,blind_033,0699,direct,pair,3910,4893

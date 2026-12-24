@@ -1,0 +1,401 @@
+{
+  "before": "b1b87ec009f3786e34da569cbefda428a47996599db9fcc368d2180fa4156869",
+  "after": "a2df4aaf0522ddc7126acbda9fa263d63720b464203dda5da10f92a7c7997a01",
+  "folds": [
+    "c4f93951dfd5e6d951568ec5e708e4ee67a723f0acc1ac0445dee9332bf3dfc2",
+    "d290c9b28b8552c30ce689badd0dde8a26f76d4ed353273d30d1cc0f421ba3aa",
+    "994e0875342d0ce68b7f9de0292778847c019231a8dc4b17424e8945ea1d3203",
+    "03e56c4fece247e650c485db114a7fa0cf2cf4a3877bd092a3f520b9ece7fdbb",
+    "91a6333d21b9174242f1c68d1241d02cacc1f64029067644daeb119477ecf818",
+    "912e906a54accb4508397d75eeaad0b03e507e9bb7aca3c2ef7444fcb7917374",
+    "0333c8b3f49b2a70902211b032378e0f9e1ff632266c951e0788ea21bfab5f74",
+    "8de8ecc5418fe23f625dd1f88c490e165cf0c9e7ca0a0ee311abf3a4ed7a6121"
+  ],
+  "results": "618435cbaa657e02ab14abc28571f23d8dcc058b787c2cc823c9ccbfb752ae61",
+  "counts": {
+    "front": {
+      "positive": {
+        "n": 88,
+        "generic_or_specific": 72,
+        "specific_before": 13,
+        "specific_after": 19,
+        "unique": 77,
+        "extra_unique": 5,
+        "people": [
+          5,
+          8
+        ]
+      },
+      "other": {
+        "n": 568,
+        "generic_or_specific": 42,
+        "specific_before": 1,
+        "specific_after": 1,
+        "unique": 568,
+        "extra_unique": 0,
+        "people": []
+      }
+    },
+    "portrait": {
+      "positive": {
+        "n": 88,
+        "generic_or_specific": 66,
+        "specific_before": 10,
+        "specific_after": 17,
+        "unique": 77,
+        "extra_unique": 6,
+        "people": [
+          5,
+          8
+        ]
+      },
+      "other": {
+        "n": 568,
+        "generic_or_specific": 44,
+        "specific_before": 0,
+        "specific_after": 0,
+        "unique": 568,
+        "extra_unique": 0,
+        "people": []
+      }
+    },
+    "continuous": {
+      "positive": {
+        "n": 88,
+        "generic_or_specific": 65,
+        "specific_before": 10,
+        "specific_after": 16,
+        "unique": 77,
+        "extra_unique": 5,
+        "people": [
+          5,
+          8
+        ]
+      },
+      "other": {
+        "n": 568,
+        "generic_or_specific": 36,
+        "specific_before": 0,
+        "specific_after": 0,
+        "unique": 568,
+        "extra_unique": 0,
+        "people": []
+      }
+    },
+    "nat": {
+      "positive": {
+        "n": 168,
+        "generic_or_specific": 130,
+        "specific_before": 18,
+        "specific_after": 31,
+        "unique": 123,
+        "extra_unique": 10,
+        "people": [
+          1,
+          5,
+          8
+        ]
+      },
+      "other": {
+        "n": 11016,
+        "generic_or_specific": 89,
+        "specific_before": 0,
+        "specific_after": 0,
+        "unique": 11016,
+        "extra_unique": 0,
+        "people": []
+      }
+    },
+    "robust": {
+      "positive": {
+        "n": 126,
+        "generic_or_specific": 53,
+        "specific_before": 8,
+        "specific_after": 20,
+        "unique": 80,
+        "extra_unique": 7,
+        "people": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "other": {
+        "n": 5042,
+        "generic_or_specific": 42,
+        "specific_before": 0,
+        "specific_after": 0,
+        "unique": 5036,
+        "extra_unique": 0,
+        "people": []
+      }
+    }
+  },
+  "changes": [
+    [
+      1,
+      "nat",
+      "other",
+      "peakA"
+    ],
+    [
+      1,
+      "nat",
+      "other",
+      "pause"
+    ],
+    [
+      1,
+      "nat",
+      "other",
+      "delayA"
+    ],
+    [
+      1,
+      "nat",
+      "other",
+      "delayB"
+    ],
+    [
+      1,
+      "robust",
+      "r_hello",
+      "011"
+    ],
+    [
+      1,
+      "robust",
+      "r_hello",
+      "012"
+    ],
+    [
+      1,
+      "robust",
+      "r_hello",
+      "021"
+    ],
+    [
+      1,
+      "robust",
+      "r_hello",
+      "022"
+    ],
+    [
+      1,
+      "robust",
+      "r_hello",
+      "212"
+    ],
+    [
+      1,
+      "robust",
+      "r_hello",
+      "222"
+    ],
+    [
+      2,
+      "robust",
+      "r_hello",
+      "001"
+    ],
+    [
+      3,
+      "robust",
+      "r_hello",
+      "012"
+    ],
+    [
+      3,
+      "robust",
+      "r_hello",
+      "022"
+    ],
+    [
+      3,
+      "robust",
+      "r_hello",
+      "212"
+    ],
+    [
+      3,
+      "robust",
+      "r_hello",
+      "222"
+    ],
+    [
+      4,
+      "robust",
+      "r_hello",
+      "202"
+    ],
+    [
+      5,
+      "front",
+      "joined",
+      "1925+2092/cut11"
+    ],
+    [
+      5,
+      "front",
+      "joined",
+      "1925+2092/longB"
+    ],
+    [
+      5,
+      "portrait",
+      "joined",
+      "1925+2092/cut10"
+    ],
+    [
+      5,
+      "portrait",
+      "joined",
+      "1925+2092/cut01"
+    ],
+    [
+      5,
+      "portrait",
+      "joined",
+      "1925+2092/cut11"
+    ],
+    [
+      5,
+      "portrait",
+      "joined",
+      "1925+2092/longB"
+    ],
+    [
+      5,
+      "continuous",
+      "joined",
+      "1925+2092/cut10"
+    ],
+    [
+      5,
+      "continuous",
+      "joined",
+      "1925+2092/cut01"
+    ],
+    [
+      5,
+      "continuous",
+      "joined",
+      "1925+2092/cut11"
+    ],
+    [
+      5,
+      "nat",
+      "changes",
+      "cut11"
+    ],
+    [
+      5,
+      "nat",
+      "changes",
+      "longB"
+    ],
+    [
+      8,
+      "front",
+      "hello",
+      "1925+2092/base"
+    ],
+    [
+      8,
+      "front",
+      "joined",
+      "1925+2092/cut12"
+    ],
+    [
+      8,
+      "front",
+      "joined",
+      "1925+2092/cut22"
+    ],
+    [
+      8,
+      "front",
+      "joined",
+      "1925+2092/near"
+    ],
+    [
+      8,
+      "portrait",
+      "joined",
+      "1925+2092/cut12"
+    ],
+    [
+      8,
+      "portrait",
+      "joined",
+      "1925+2092/cut22"
+    ],
+    [
+      8,
+      "portrait",
+      "joined",
+      "1925+2092/near"
+    ],
+    [
+      8,
+      "continuous",
+      "joined",
+      "1925+2092/cut12"
+    ],
+    [
+      8,
+      "continuous",
+      "joined",
+      "1925+2092/cut22"
+    ],
+    [
+      8,
+      "continuous",
+      "joined",
+      "1925+2092/near"
+    ],
+    [
+      8,
+      "nat",
+      "hello",
+      "base"
+    ],
+    [
+      8,
+      "nat",
+      "changes",
+      "cut12"
+    ],
+    [
+      8,
+      "nat",
+      "changes",
+      "cut22"
+    ],
+    [
+      8,
+      "nat",
+      "changes",
+      "near"
+    ],
+    [
+      8,
+      "nat",
+      "other",
+      "peakB"
+    ],
+    [
+      8,
+      "nat",
+      "other",
+      "after"
+    ],
+    [
+      8,
+      "nat",
+      "other",
+      "keepA"
+    ]
+  ]
+}

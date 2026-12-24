@@ -1,0 +1,292 @@
+{
+  "classifier": "a2df4aaf0522ddc7126acbda9fa263d63720b464203dda5da10f92a7c7997a01",
+  "runtime": "0a9414a6b52454e4352b5b21beac7427632205f4c25c5cb1bc503464adda8502",
+  "folds": [
+    "c4f93951dfd5e6d951568ec5e708e4ee67a723f0acc1ac0445dee9332bf3dfc2",
+    "d290c9b28b8552c30ce689badd0dde8a26f76d4ed353273d30d1cc0f421ba3aa",
+    "994e0875342d0ce68b7f9de0292778847c019231a8dc4b17424e8945ea1d3203",
+    "03e56c4fece247e650c485db114a7fa0cf2cf4a3877bd092a3f520b9ece7fdbb",
+    "91a6333d21b9174242f1c68d1241d02cacc1f64029067644daeb119477ecf818",
+    "912e906a54accb4508397d75eeaad0b03e507e9bb7aca3c2ef7444fcb7917374",
+    "0333c8b3f49b2a70902211b032378e0f9e1ff632266c951e0788ea21bfab5f74",
+    "8de8ecc5418fe23f625dd1f88c490e165cf0c9e7ca0a0ee311abf3a4ed7a6121"
+  ],
+  "results": "7f22193950e2430731634abd013641210a2827b45f8d015fcbfd3beb7dc0f2f7",
+  "counts": {
+    "front": {
+      "hello": {
+        "n": 8,
+        "greeting": 8,
+        "other": 0,
+        "compare": 0,
+        "compare_greeting": 0,
+        "retry": 0,
+        "detail": {
+          "\u4f60\u597d": 3
+        }
+      },
+      "joined": {
+        "n": 80,
+        "greeting": 64,
+        "other": 0,
+        "compare": 2,
+        "compare_greeting": 2,
+        "retry": 14,
+        "detail": {
+          "\u4f60\u597d": 16
+        }
+      },
+      "time": {
+        "n": 24,
+        "greeting": 16,
+        "other": 0,
+        "compare": 3,
+        "compare_greeting": 3,
+        "retry": 5,
+        "detail": {
+          "\u665a\u4e0a\u597d": 3,
+          "\u4e0b\u5348\u597d": 2,
+          "\u65e9\u4e0a\u597d": 1
+        }
+      },
+      "catalog": {
+        "n": 152,
+        "greeting": 0,
+        "other": 0,
+        "compare": 3,
+        "compare_greeting": 3,
+        "retry": 149,
+        "detail": {}
+      },
+      "prefix": {
+        "n": 128,
+        "greeting": 10,
+        "other": 0,
+        "compare": 5,
+        "compare_greeting": 3,
+        "retry": 113,
+        "detail": {}
+      },
+      "suffix": {
+        "n": 128,
+        "greeting": 5,
+        "other": 0,
+        "compare": 6,
+        "compare_greeting": 6,
+        "retry": 117,
+        "detail": {}
+      },
+      "ambiguous": {
+        "n": 64,
+        "greeting": 11,
+        "other": 0,
+        "compare": 3,
+        "compare_greeting": 3,
+        "retry": 50,
+        "detail": {
+          "\u4f60\u597d": 1
+        }
+      },
+      "order": {
+        "n": 24,
+        "greeting": 0,
+        "other": 0,
+        "compare": 2,
+        "compare_greeting": 0,
+        "retry": 22,
+        "detail": {}
+      },
+      "single": {
+        "n": 48,
+        "greeting": 0,
+        "other": 5,
+        "compare": 6,
+        "compare_greeting": 0,
+        "retry": 37,
+        "detail": {}
+      }
+    },
+    "portrait": {
+      "hello": {
+        "n": 8,
+        "greeting": 7,
+        "other": 0,
+        "compare": 0,
+        "compare_greeting": 0,
+        "retry": 1,
+        "detail": {
+          "\u4f60\u597d": 2
+        }
+      },
+      "joined": {
+        "n": 80,
+        "greeting": 59,
+        "other": 0,
+        "compare": 2,
+        "compare_greeting": 2,
+        "retry": 19,
+        "detail": {
+          "\u4f60\u597d": 15
+        }
+      },
+      "time": {
+        "n": 24,
+        "greeting": 16,
+        "other": 0,
+        "compare": 1,
+        "compare_greeting": 1,
+        "retry": 7,
+        "detail": {
+          "\u665a\u4e0a\u597d": 4,
+          "\u65e9\u4e0a\u597d": 2,
+          "\u4e0b\u5348\u597d": 3
+        }
+      },
+      "catalog": {
+        "n": 152,
+        "greeting": 0,
+        "other": 0,
+        "compare": 4,
+        "compare_greeting": 4,
+        "retry": 148,
+        "detail": {}
+      },
+      "prefix": {
+        "n": 128,
+        "greeting": 10,
+        "other": 2,
+        "compare": 5,
+        "compare_greeting": 5,
+        "retry": 111,
+        "detail": {}
+      },
+      "suffix": {
+        "n": 128,
+        "greeting": 7,
+        "other": 0,
+        "compare": 5,
+        "compare_greeting": 5,
+        "retry": 116,
+        "detail": {}
+      },
+      "ambiguous": {
+        "n": 64,
+        "greeting": 11,
+        "other": 0,
+        "compare": 2,
+        "compare_greeting": 2,
+        "retry": 51,
+        "detail": {}
+      },
+      "order": {
+        "n": 24,
+        "greeting": 0,
+        "other": 0,
+        "compare": 5,
+        "compare_greeting": 1,
+        "retry": 19,
+        "detail": {}
+      },
+      "single": {
+        "n": 48,
+        "greeting": 0,
+        "other": 5,
+        "compare": 7,
+        "compare_greeting": 0,
+        "retry": 36,
+        "detail": {}
+      }
+    },
+    "continuous": {
+      "hello": {
+        "n": 8,
+        "greeting": 6,
+        "other": 0,
+        "compare": 0,
+        "compare_greeting": 0,
+        "retry": 2,
+        "detail": {
+          "\u4f60\u597d": 2
+        }
+      },
+      "joined": {
+        "n": 80,
+        "greeting": 59,
+        "other": 0,
+        "compare": 0,
+        "compare_greeting": 0,
+        "retry": 21,
+        "detail": {
+          "\u4f60\u597d": 14
+        }
+      },
+      "time": {
+        "n": 24,
+        "greeting": 15,
+        "other": 0,
+        "compare": 2,
+        "compare_greeting": 2,
+        "retry": 7,
+        "detail": {
+          "\u665a\u4e0a\u597d": 3,
+          "\u4e0b\u5348\u597d": 2,
+          "\u65e9\u4e0a\u597d": 1
+        }
+      },
+      "catalog": {
+        "n": 152,
+        "greeting": 0,
+        "other": 0,
+        "compare": 4,
+        "compare_greeting": 4,
+        "retry": 148,
+        "detail": {}
+      },
+      "prefix": {
+        "n": 128,
+        "greeting": 8,
+        "other": 2,
+        "compare": 5,
+        "compare_greeting": 5,
+        "retry": 113,
+        "detail": {}
+      },
+      "suffix": {
+        "n": 128,
+        "greeting": 4,
+        "other": 0,
+        "compare": 4,
+        "compare_greeting": 4,
+        "retry": 120,
+        "detail": {}
+      },
+      "ambiguous": {
+        "n": 64,
+        "greeting": 9,
+        "other": 0,
+        "compare": 3,
+        "compare_greeting": 3,
+        "retry": 52,
+        "detail": {}
+      },
+      "order": {
+        "n": 24,
+        "greeting": 0,
+        "other": 1,
+        "compare": 5,
+        "compare_greeting": 1,
+        "retry": 18,
+        "detail": {}
+      },
+      "single": {
+        "n": 48,
+        "greeting": 0,
+        "other": 7,
+        "compare": 5,
+        "compare_greeting": 0,
+        "retry": 36,
+        "detail": {}
+      }
+    }
+  }
+}

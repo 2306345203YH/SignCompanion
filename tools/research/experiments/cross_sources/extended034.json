@@ -1,0 +1,4451 @@
+{
+  "version": "ea706694402a770d022b5f6018fc31df389f1d9a",
+  "fps": 12,
+  "seconds": 3.6,
+  "size": [
+    480,
+    640
+  ],
+  "sha256": {
+    "SignRecognizer.cs": "01d08173dccb1f76df42bb347550fb469d26e24b627096bdab1a978cc022f49f",
+    "SignModel.bytes": "5e35d17af52b858fff220f97032567ac62d4ade73e60a839dd2df4212eb86832",
+    "sign_catalog_300.json": "87e6049a1a920a203087c7a5ce422f86d7c04d19bd1407c4aab9368a03a1d165",
+    "Replay.cs": "3ed959c68d993cc9fecdc3312c1294efbc7bd67330d268d23343c11376cd99e1",
+    "hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "pose_landmarker_lite.task": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+    "evaluate.py": "208c1fc2290a95b761b2fcbd17ed5bcfafa9360992d3525c4d50aaf517c7e7f1",
+    "probe.py": "42ac84c4f2d8446e1d3a2f247a8eb0a961e5ca122b5362dce507e4e0a12e694e",
+    "extract_hands.py": "1b1cf4d4e6f63e13c8acf3501a96d8c4baa8e258649b07a177ea490efae6cf67",
+    "extended.py": "64ee78c23ca2c319ec4d78c41e4a3a9cffd4d620e0202bf9391c3d99a3649bd4"
+  },
+  "items": [
+    {
+      "key": 477146,
+      "expected": "2065",
+      "sha256": "345af4a308170c3a507abf9ba394e7e2a19fe6fec048a42bb9028573e3d31ef7",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 95,
+        "seconds": 3.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 25,
+        "predict": null,
+        "score": 0.21727207,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358133,
+      "expected": "1770",
+      "sha256": "2b2451562644a94f43f3562dd4519aa8a6b9cb00e9e91b28d6e08c95735218c3",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 63,
+        "seconds": 2.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 22,
+        "predict": null,
+        "score": 0.3008271,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 353641,
+      "expected": "5651",
+      "sha256": "691ef76c9302032b0b653bfd4c7d91766779937f85594be7c1dd15d78c763152",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 81,
+        "seconds": 3.24
+      },
+      "split": "train",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 27,
+        "predict": null,
+        "score": 0.3415541,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 380166,
+      "expected": "2229",
+      "sha256": "463b1a1f06918056741c8c9a11796e3acbf75d64427bf24d162f7d82f550b3e4",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 66,
+        "seconds": 2.64
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 24,
+        "predict": null,
+        "score": 0.3285158,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358208,
+      "expected": "4303",
+      "sha256": "60941eb0d8894304818745c05eeed02dfce1705619fd64e81a6ed3038184b882",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 81,
+        "seconds": 3.24
+      },
+      "split": "train",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 33,
+        "predict": null,
+        "score": 0.2401734,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 383857,
+      "expected": "1688",
+      "sha256": "02fb1e6afc4e534ddff22b4eca329bf13168ccdd470d36256ef1d7e340c6b364",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 66,
+        "seconds": 2.64
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 18,
+        "predict": "1688",
+        "score": 0.40180585,
+        "retry": null
+      }
+    },
+    {
+      "key": 389017,
+      "expected": "5650",
+      "sha256": "c16437c50e050c6f56b13c0a88e1e6381aad7f26314f86bbab23799b6163834a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 89,
+        "seconds": 2.96667
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 32,
+        "predict": null,
+        "score": 0.1568125,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 360548,
+      "expected": "2832",
+      "sha256": "bf4babdbac261bdc635bde569f248b81e84efc3249bf0a8f7739230f269a9d0b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 70,
+        "seconds": 2.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 23,
+        "predict": null,
+        "score": 0.24032927,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367628,
+      "expected": "1251",
+      "sha256": "24f0a545cb716a9cb3f0ab7c9c4fc547adae61c1dbabaa039913ddcc08097826",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 67,
+        "seconds": 2.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 27,
+        "predict": null,
+        "score": 0.22525075,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364268,
+      "expected": "2130",
+      "sha256": "1b4782548d968eaec98092ce9af8732a1d3dc53410fca664d83ec302f043fec7",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 71,
+        "seconds": 2.84
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 22,
+        "predict": null,
+        "score": 0.16438329,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 368397,
+      "expected": "5094",
+      "sha256": "fa8b415653d03a4efa0effe95f132a38d406eb712c7a40ab03794521d5aebbe7",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 57,
+        "seconds": 2.28
+      },
+      "split": "train",
+      "phone": {
+        "n": 28,
+        "good": 28,
+        "detected": 23,
+        "predict": "5094",
+        "score": 0.6091095,
+        "retry": null
+      }
+    },
+    {
+      "key": 367421,
+      "expected": "1769",
+      "sha256": "907790d116aeaee3773815675923c19fa11e4e95947e0eb51e8c4faa2711464a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 65,
+        "seconds": 2.6
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 23,
+        "predict": null,
+        "score": 0.15910847,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393892,
+      "expected": "1928",
+      "sha256": "1f3cc714840537d7e6ae9e4a80b738516bf37c4a53872d42e928630c8545ad68",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 51,
+        "seconds": 2.04
+      },
+      "split": "train",
+      "phone": {
+        "n": 25,
+        "good": 25,
+        "detected": 8,
+        "predict": null,
+        "score": 0.3099732,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393902,
+      "expected": "0488",
+      "sha256": "6a4ac92fedf29b29d93485d25fb47ee734dd177601bd02b3d7387a1fe20f31b1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 69,
+        "seconds": 2.76
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 20,
+        "predict": null,
+        "score": 0.0985216,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358132,
+      "expected": "4542",
+      "sha256": "d8bbb85986ec7dda6745b3ef713a5d9868f4b5934ffde01199d6c9657b5b75c1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 76,
+        "seconds": 3.04
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 29,
+        "predict": null,
+        "score": 0.20403859,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358136,
+      "expected": "0687",
+      "sha256": "034882a82ab1ee273d8981c715865abf38502d62af12cb48687691e4e73909f1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 82,
+        "seconds": 3.28
+      },
+      "split": "train",
+      "phone": {
+        "n": 40,
+        "good": 40,
+        "detected": 32,
+        "predict": null,
+        "score": 0.23727094,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358134,
+      "expected": "4466",
+      "sha256": "899dc66b0d02f718a89583721edf072f8df9ac68c077891de90f95a61e198f0f",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 80,
+        "seconds": 3.2
+      },
+      "split": "train",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 38,
+        "predict": null,
+        "score": 0.16606395,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 360122,
+      "expected": "2346",
+      "sha256": "55a9074124bf0db8f62e1874bddeb9d2d31e17a0f402b9662e5b18edfba98e8f",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 48,
+        "seconds": 1.92
+      },
+      "split": "train",
+      "phone": {
+        "n": 24,
+        "good": 24,
+        "detected": 11,
+        "predict": null,
+        "score": 0.3944914,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358417,
+      "expected": "5753",
+      "sha256": "414e3c0d36c6a9b3f6f472b22f900972d7f03062c0a166bc4bc61aa9a669b634",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 77,
+        "seconds": 3.08
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 31,
+        "predict": "5753",
+        "score": 0.48222142,
+        "retry": null
+      }
+    },
+    {
+      "key": 357205,
+      "expected": "5816",
+      "sha256": "bc223440be00418ec62686fecb37bff578a228f12901e373d5f993b7fae2d1dd",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 97,
+        "seconds": 3.88
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 35,
+        "predict": null,
+        "score": 0.13183595,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358122,
+      "expected": "2776",
+      "sha256": "1fb21cadecb13a66fedb4d8e57459b6a8890a1aef568e3b06a03c8377083fdb1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.72
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 25,
+        "predict": null,
+        "score": 0.38442874,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 392633,
+      "expected": "3672",
+      "sha256": "08c7be6a2b51d550448eb31bc76e808a41d21f7ca03fb02169483ac2a6ddae18",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 88,
+        "seconds": 3.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 26,
+        "predict": null,
+        "score": 0.34828013,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367581,
+      "expected": "5736",
+      "sha256": "66656d751297b8666b098689da05b76b68036e5faaf3a4e25f9064d9a736f2a4",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 3.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 30,
+        "predict": null,
+        "score": 0.19997686,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 383782,
+      "expected": "2455",
+      "sha256": "f4fdfb0ac92e442acc23a6770e1806e80a0cd4fd3883b8ff133df48eabdb2810",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 78,
+        "seconds": 3.12
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 25,
+        "predict": "2455",
+        "score": 0.45316324,
+        "retry": null
+      }
+    },
+    {
+      "key": 358159,
+      "expected": "5855",
+      "sha256": "40a6ae62e573d3c8ce0c4c81d70ac45bbeb8a1ec4da3df3d36c1069448efaa79",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 59,
+        "seconds": 2.36
+      },
+      "split": "train",
+      "phone": {
+        "n": 29,
+        "good": 29,
+        "detected": 22,
+        "predict": "5855",
+        "score": 0.5193165,
+        "retry": null
+      }
+    },
+    {
+      "key": 367530,
+      "expected": "3374",
+      "sha256": "75ccd643fb9aa9965209b821a82372484bb4fa2880097ab7d0427a0aa613ac76",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 66,
+        "seconds": 2.64
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 26,
+        "predict": null,
+        "score": 0.3309065,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358255,
+      "expected": "2533",
+      "sha256": "92c7185380cc1932e61ea94fc18f13dd61f052e8b87bb453b37ff2b56080d034",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 3.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 33,
+        "predict": null,
+        "score": 0.20273693,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 368455,
+      "expected": "2386",
+      "sha256": "4131e186295511a5dd93839134087132f6e369c2fe9c0d6e72daf1068548f5ee",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 55,
+        "seconds": 2.2
+      },
+      "split": "train",
+      "phone": {
+        "n": 27,
+        "good": 27,
+        "detected": 17,
+        "predict": "2386",
+        "score": 0.49330646,
+        "retry": null
+      }
+    },
+    {
+      "key": 369439,
+      "expected": "0881",
+      "sha256": "b384ff0db458bd069d5b45c96e4dcb270798d8aeb5ed594375ba3ea65f2640ce",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 86,
+        "seconds": 2.86667
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 27,
+        "predict": "1188",
+        "score": 0.48967114,
+        "retry": null
+      }
+    },
+    {
+      "key": 472341,
+      "expected": "0881",
+      "sha256": "5e01aa7d592e6dc6c597ce16cd16e422eede23c7897dc595b084f02da6428fde",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 84,
+        "seconds": 2.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 26,
+        "predict": "1188",
+        "score": 0.48434344,
+        "retry": null
+      }
+    },
+    {
+      "key": 358508,
+      "expected": "0300",
+      "sha256": "458d32fd7ef0ddded850f8cffddc2b426b84740daba732fa8a99f2b4598e82e1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 67,
+        "seconds": 2.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 27,
+        "predict": null,
+        "score": 0.2438318,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358262,
+      "expected": "6343",
+      "sha256": "8579edecb789f873333ad62b67bd93c7bbb1fe5dfdbd77feec465fd0d5058c5b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 64,
+        "seconds": 2.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 25,
+        "predict": null,
+        "score": 0.28860494,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 359480,
+      "expected": "2692",
+      "sha256": "9f0984514b20643ee8eba45dcd6c82281337b05dc316e6426ad15f8a715a56b0",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 62,
+        "seconds": 2.48
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 21,
+        "predict": "2692",
+        "score": 0.5819163,
+        "retry": null
+      }
+    },
+    {
+      "key": 367445,
+      "expected": "3556",
+      "sha256": "4eca344cfc2b0d767598c0a2a3b5ed7e595aa6f6874292db46552c44608da1bf",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 99,
+        "seconds": 3.96
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 38,
+        "predict": null,
+        "score": 0.16211821,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393635,
+      "expected": "2676",
+      "sha256": "618cbc8f6c847e0dbdf282d202766dbbd4436047a88f42c91b1fc5e82a25d187",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 80,
+        "seconds": 3.2
+      },
+      "split": "train",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 21,
+        "predict": null,
+        "score": 0.17138883,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393630,
+      "expected": "2659",
+      "sha256": "23ab0a996128b5b38ed71989899b355348b85dcf3d1377a0d93d775d07951e04",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 74,
+        "seconds": 2.96
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 18,
+        "predict": null,
+        "score": 0.21597731,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358210,
+      "expected": "3645",
+      "sha256": "9a758aea5dd0c0100b7f37dec56e7d313bc16d7fded241b3a801df316899e22c",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 61,
+        "seconds": 2.44
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 24,
+        "predict": null,
+        "score": 0.440449,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 379861,
+      "expected": "1201",
+      "sha256": "7e83c803ce3cc2bccded4f99e4807aed76b4fc69672abf4f784eba95de242e67",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 113,
+        "seconds": 4.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 20,
+        "predict": null,
+        "score": 0.16762665,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358226,
+      "expected": "3382",
+      "sha256": "775b444ecaf0e30048e6dd5774a0193108af4664e5831b1aa459dd5554fbfd07",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.72
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 22,
+        "predict": null,
+        "score": 0.27618998,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393639,
+      "expected": "0145",
+      "sha256": "82b8dd944930ea1f89b4475b49c4c804fa0fe093c81a83ebb7c3bcce996f2ade",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 81,
+        "seconds": 3.24
+      },
+      "split": "train",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 17,
+        "predict": "0145",
+        "score": 0.4377101,
+        "retry": null
+      }
+    },
+    {
+      "key": 393632,
+      "expected": "5513",
+      "sha256": "d8dcb0a1ba237ccf05d86d483cf56cf7b5a6a57078597bd7fe2a0edb99fa60d4",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 72,
+        "seconds": 2.88
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 21,
+        "predict": "6304",
+        "score": 0.5021807,
+        "retry": null
+      }
+    },
+    {
+      "key": 394067,
+      "expected": "3587",
+      "sha256": "bcaa2336248aca0a2cdf537c4fb16486751cf3ac3fc1abdef7419edd46193454",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.72
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 18,
+        "predict": null,
+        "score": 0.18744117,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393636,
+      "expected": "5575",
+      "sha256": "4bbda4a245b440f9ac28380f5f5070c3d52a871ab230081cc3accd28afa03f64",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 74,
+        "seconds": 2.96
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 19,
+        "predict": null,
+        "score": 0.2963919,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 368360,
+      "expected": "1230",
+      "sha256": "20e9591990c032dc064cdfe709a840ed6a5cba735e59f7603ead24517f8502c5",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 66,
+        "seconds": 2.64
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 32,
+        "predict": null,
+        "score": 0.24260019,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393640,
+      "expected": "1658",
+      "sha256": "28ee2440717874d9c8194794e20a9101f620810c3bedee98fcd7892ee5d3da55",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 61,
+        "seconds": 2.44
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 12,
+        "predict": null,
+        "score": 0.25664797,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 353011,
+      "expected": "2462",
+      "sha256": "03ab94bd986f538e3d6b76fc0683b8d310d8b0c2f81fe572fa2f0a013c943364",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 91,
+        "seconds": 3.03333
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 24,
+        "predict": null,
+        "score": 0.34470978,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 359986,
+      "expected": "2853",
+      "sha256": "8f00944ff6567085f48d1c25068a87fb8b0444fad127f8d6281d7047919804b6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 52,
+        "seconds": 2.08
+      },
+      "split": "train",
+      "phone": {
+        "n": 25,
+        "good": 25,
+        "detected": 17,
+        "predict": null,
+        "score": 0.22224721,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367378,
+      "expected": "1188",
+      "sha256": "55ca19a917b531adddcf584fe6af2fc4b61e88befd70d70a529c6c23c78f3922",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 50,
+        "seconds": 2.0
+      },
+      "split": "train",
+      "phone": {
+        "n": 24,
+        "good": 24,
+        "detected": 19,
+        "predict": null,
+        "score": 0.24638967,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 360641,
+      "expected": "3308",
+      "sha256": "43ed44349d8c34875cfa626a9b7f959a4da4ceffbac1c12143401a5c87dbc921",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 55,
+        "seconds": 2.2
+      },
+      "split": "train",
+      "phone": {
+        "n": 27,
+        "good": 27,
+        "detected": 19,
+        "predict": null,
+        "score": 0.20190053,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 392974,
+      "expected": "0317",
+      "sha256": "635a325b85739fbe8cf7307e3dc8fd9153ce1bb31f6e5e451f45bddd5fa8619c",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 78,
+        "seconds": 3.12
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 19,
+        "predict": null,
+        "score": 0.14912017,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367412,
+      "expected": "3910",
+      "sha256": "a55ef04634e0a81502ad502622b174253b59101bed17760d4b1562a395226f23",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 75,
+        "seconds": 3.0
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 29,
+        "predict": null,
+        "score": 0.2250213,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 352972,
+      "expected": "6618",
+      "sha256": "d63be680321c471435108adb22d41b7bc0266f0952fcfe567e103964df973c4f",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 69,
+        "seconds": 2.3
+      },
+      "split": "train",
+      "phone": {
+        "n": 28,
+        "good": 28,
+        "detected": 21,
+        "predict": null,
+        "score": 0.15586703,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364585,
+      "expected": "4444",
+      "sha256": "524a4f58e266f278bb226da9ab1f291743e3eefc9d04f21c7a072abbc5c36c80",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 67,
+        "seconds": 2.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 21,
+        "predict": "4444",
+        "score": 0.40553683,
+        "retry": null
+      }
+    },
+    {
+      "key": 358153,
+      "expected": "4485",
+      "sha256": "9216f2ae9cd1c88b401f80c390f9784ac991bdc1503fb17adb87defd2ff5331b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 81,
+        "seconds": 3.24
+      },
+      "split": "train",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 30,
+        "predict": null,
+        "score": 0.13737871,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 383885,
+      "expected": "1226",
+      "sha256": "f2131a89076b89bd821e489cf582d75f3b01b00230df727d912aef159d5e5e64",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 77,
+        "seconds": 3.08
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 26,
+        "predict": null,
+        "score": 0.20730595,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 379159,
+      "expected": "0317",
+      "sha256": "42b38f4db85d2463580c7968f5cdfa8fc95df5ed7f6043b9cd50a5fe93c67655",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 120,
+        "seconds": 4.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 28,
+        "predict": null,
+        "score": 0.17345278,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367776,
+      "expected": "4079",
+      "sha256": "ebe12eeff4844796c85cda50c23175325a87c04fa2ceeb9308ef755fb1f6e440",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 61,
+        "seconds": 2.44
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 23,
+        "predict": null,
+        "score": 0.3689689,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 358184,
+      "expected": "4249",
+      "sha256": "b1fa9e4921b624dd8bca450bd509ad4c7bb5bbaca07687fabd4031e469dfe737",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 65,
+        "seconds": 2.6
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 13,
+        "predict": null,
+        "score": 0,
+        "retry": "没有看清抬手动作，请让双手完整入镜"
+      }
+    },
+    {
+      "key": 355274,
+      "expected": "0477",
+      "sha256": "07c33ae8d2c32b8bacc05835c4e39e262df604d0b16adaadc6bb2b4c111086cc",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 62,
+        "seconds": 2.06667
+      },
+      "split": "train",
+      "phone": {
+        "n": 25,
+        "good": 25,
+        "detected": 17,
+        "predict": null,
+        "score": 0.21144979,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 384212,
+      "expected": "5716",
+      "sha256": "5182bd31e6d2b875d3540d1e896d4dadec38051435e24eb55f8ec29604949224",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 70,
+        "seconds": 2.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 21,
+        "predict": null,
+        "score": 0.23100688,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 357740,
+      "expected": "4046",
+      "sha256": "b7548270e03ae249816ca236a22840b4623478298fbd817c1a402ddec3173627",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 61,
+        "seconds": 2.44
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 24,
+        "predict": null,
+        "score": 0.20554188,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367540,
+      "expected": "1104",
+      "sha256": "eb9c0bd60c0431d80724c4d8e3652b6638041f3ecdcb35afe238d726787282ef",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 58,
+        "seconds": 2.32
+      },
+      "split": "train",
+      "phone": {
+        "n": 28,
+        "good": 28,
+        "detected": 19,
+        "predict": null,
+        "score": 0.3008874,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 365295,
+      "expected": "4462",
+      "sha256": "cf9bf056783556770074a8b4880a2e66645f6c9eb08398035b9f5720cb1d5fe3",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 48,
+        "seconds": 1.92
+      },
+      "split": "train",
+      "phone": {
+        "n": 24,
+        "good": 24,
+        "detected": 11,
+        "predict": null,
+        "score": 0.17044477,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358125,
+      "expected": "0526",
+      "sha256": "3504dc2ba8b8b7342d1cc0d44e9969913f6c11dbaf124020a274b5a2e52281f0",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 65,
+        "seconds": 2.6
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 25,
+        "predict": "0526",
+        "score": 0.4731377,
+        "retry": null
+      }
+    },
+    {
+      "key": 358244,
+      "expected": "6488",
+      "sha256": "4f77a0afa53364bad3c38fb2402d1d3447307d083e67c0d9dfa9b4a1e94173a6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 80,
+        "seconds": 3.2
+      },
+      "split": "train",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 32,
+        "predict": "6488",
+        "score": 0.5185364,
+        "retry": null
+      }
+    },
+    {
+      "key": 379198,
+      "expected": "6654",
+      "sha256": "38065bbaed0d3ad036dd653826ff9c585a544c67fbe9024811b330977763a0f8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 108,
+        "seconds": 4.32
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 17,
+        "predict": null,
+        "score": 0.16067359,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358260,
+      "expected": "1962",
+      "sha256": "0370a7368c063448b74f442bcfb13658196e4f29f2178d6fce7b437a1079ba85",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 67,
+        "seconds": 2.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 27,
+        "predict": null,
+        "score": 0.21341476,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 394659,
+      "expected": "4639",
+      "sha256": "83245a6919fa123832e680b689ae98ad1b7e29864e00d4ed511f6103120dbcca",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 70,
+        "seconds": 2.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 21,
+        "predict": null,
+        "score": 0.20351143,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 394660,
+      "expected": "3147",
+      "sha256": "7d2714a999cd04874be6601f60df24159ddcf422746d5d60f09fb839715cbc3a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 75,
+        "seconds": 3.0
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 5,
+        "predict": null,
+        "score": 0.2675992,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 392280,
+      "expected": "5877",
+      "sha256": "ed98036ac51d8ff296820367d15dbc1d7d380d493ea537b438be8819ac0d9868",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 88,
+        "seconds": 3.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 21,
+        "predict": null,
+        "score": 0.2834189,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393901,
+      "expected": "6450",
+      "sha256": "cabed885ae1b25cbcc85b39ef58548e7b17cb0335e0a97a24fdc074d1156a618",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 83,
+        "seconds": 3.32
+      },
+      "split": "train",
+      "phone": {
+        "n": 40,
+        "good": 40,
+        "detected": 22,
+        "predict": null,
+        "score": 0.18129946,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393887,
+      "expected": "2441",
+      "sha256": "803fd6f8b794fe4323c3c52751ff2daa2a97f792c7245164e5a4140d8c9e8cc1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 58,
+        "seconds": 2.32
+      },
+      "split": "train",
+      "phone": {
+        "n": 28,
+        "good": 28,
+        "detected": 4,
+        "predict": null,
+        "score": 0.13426138,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 379936,
+      "expected": "6105",
+      "sha256": "950da1fcb0ae76dc10605bf31d61f76c5fb700373a419f7c9121a23423880430",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 130,
+        "seconds": 5.2
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 33,
+        "predict": "6105",
+        "score": 0.7841987,
+        "retry": null
+      }
+    },
+    {
+      "key": 391315,
+      "expected": "5716",
+      "sha256": "6b2abba83b23ca962d71f81a25d472585dd51e6a27910c98c6505742f8678ebe",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 71,
+        "seconds": 2.84
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 18,
+        "predict": null,
+        "score": 0.15499498,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367864,
+      "expected": "2310",
+      "sha256": "39ebc74e237e55fa018f7116971e046f8199e81d3f22a443555664d102ed7a64",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 94,
+        "seconds": 3.13333
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 31,
+        "predict": null,
+        "score": 0.16703576,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 357924,
+      "expected": "6149",
+      "sha256": "8c8a3d7eb626892cfc2c3c1f9d76637a457e492c9a7a4196c7c8213f245391c1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 87,
+        "seconds": 3.48
+      },
+      "split": "train",
+      "phone": {
+        "n": 42,
+        "good": 42,
+        "detected": 36,
+        "predict": null,
+        "score": 0.23244606,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 392535,
+      "expected": "2498",
+      "sha256": "7c432490dfdb44544650917129702f6c74b4abdfbf683bc02f05478b85175520",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 85,
+        "seconds": 3.4
+      },
+      "split": "train",
+      "phone": {
+        "n": 41,
+        "good": 41,
+        "detected": 21,
+        "predict": null,
+        "score": 0.26115823,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 472467,
+      "expected": "0109",
+      "sha256": "8120632b794b0c78c304028225c2b4c5026f1285fbffe27885f1d0ff42a627ca",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 59,
+        "seconds": 1.96667
+      },
+      "split": "train",
+      "phone": {
+        "n": 24,
+        "good": 24,
+        "detected": 19,
+        "predict": null,
+        "score": 0.27175346,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 357523,
+      "expected": "6304",
+      "sha256": "df75b9d3899f9859b1d5036cc34a1df10245d904655ef0fac17d6f1b6645e125",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 48,
+        "seconds": 1.92
+      },
+      "split": "train",
+      "phone": {
+        "n": 24,
+        "good": 24,
+        "detected": 18,
+        "predict": null,
+        "score": 0.28882548,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 392401,
+      "expected": "5291",
+      "sha256": "1e596955a5d7e88d80b3e3757d272a631712ec01afa95a2ce9c389ebc827bb9c",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 91,
+        "seconds": 3.64
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 25,
+        "predict": null,
+        "score": 0.33824414,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 473398,
+      "expected": "0963",
+      "sha256": "22bc4312b5a80c3bae13c673b299cf0ccb269a6f45e50ba647a436421e6fa79e",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 53,
+        "seconds": 2.12
+      },
+      "split": "train",
+      "phone": {
+        "n": 26,
+        "good": 26,
+        "detected": 21,
+        "predict": null,
+        "score": 0.25382826,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 383874,
+      "expected": "0963",
+      "sha256": "e91f77dc3f998b7cdec80a36246f020b4868738e9e204d683395c26c8226822b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 69,
+        "seconds": 2.76
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 22,
+        "predict": null,
+        "score": 0.24118252,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 379171,
+      "expected": "4489",
+      "sha256": "3e1a337265fc37b03990d343832ba9b87d26f4daae35d9c858cda9702d79c674",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 124,
+        "seconds": 4.96
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 22,
+        "predict": null,
+        "score": 0.17699632,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 395251,
+      "expected": "0198",
+      "sha256": "a2345ffc84b10701153e10026ca851bc11a205cfe8ff9a40e46936a4b192e4fe",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 72,
+        "seconds": 2.88
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 14,
+        "predict": null,
+        "score": 0.3209796,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 379169,
+      "expected": "4910",
+      "sha256": "88871e332b2401aa144d93e64ae96d2581a276950945f251f4e51cbeaa8d0f35",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 89,
+        "seconds": 3.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 22,
+        "predict": null,
+        "score": 0.28135893,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 368912,
+      "expected": "2173",
+      "sha256": "3a1388b5eeccf46fd1fec6f39181bf8319329e81e96ee6c8b3ba151a81db9682",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 65,
+        "seconds": 2.6
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 23,
+        "predict": "2173",
+        "score": 0.37669015,
+        "retry": null
+      }
+    },
+    {
+      "key": 394052,
+      "expected": "0999",
+      "sha256": "215a9a11640c21c244968940e579586119fa2da3acda1d6455d4fbcc3e511e0b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.72
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 11,
+        "predict": null,
+        "score": 0.27084485,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367990,
+      "expected": "4871",
+      "sha256": "6950b280eb5710505f56e3a4c9aa95994b3deb6c63d16cdd6b8d602ac847a973",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 72,
+        "seconds": 2.4
+      },
+      "split": "train",
+      "phone": {
+        "n": 29,
+        "good": 29,
+        "detected": 19,
+        "predict": null,
+        "score": 0.39638135,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 353369,
+      "expected": "2899",
+      "sha256": "35e9a3c69b75058d5ef7c9dd5b6b37027e93ed23ea8e3a3ba02df877e8b9c560",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 102,
+        "seconds": 3.4
+      },
+      "split": "train",
+      "phone": {
+        "n": 41,
+        "good": 41,
+        "detected": 25,
+        "predict": "5716",
+        "score": 0.39396408,
+        "retry": null
+      }
+    },
+    {
+      "key": 386434,
+      "expected": "0090",
+      "sha256": "89e965a1ca5b14106a5b84bd44f169d75a66fd09ca5630659c9e286852efe4a8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 67,
+        "seconds": 2.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 18,
+        "predict": null,
+        "score": 0.27819288,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 354123,
+      "expected": "5291",
+      "sha256": "0a430c03a5b15cf706a45a283bb0916f3075022ad6fe5fbdf76523f7825528a8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 69,
+        "seconds": 2.76
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 26,
+        "predict": null,
+        "score": 0.10355004,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 384167,
+      "expected": "2498",
+      "sha256": "13df97514219cc613d9deaba2093f0e6b7a607a9731c65827dcd07b69615abc6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 75,
+        "seconds": 3.0
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 24,
+        "predict": null,
+        "score": 0.3585811,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 364731,
+      "expected": "5634",
+      "sha256": "131488ec7f949abecb4c1602ffa7113e44bc11fb0d56a58207bc8878f50e7d4c",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 69,
+        "seconds": 2.76
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 27,
+        "predict": "5634",
+        "score": 0.531096,
+        "retry": null
+      }
+    },
+    {
+      "key": 472308,
+      "expected": "3903",
+      "sha256": "6cee47ba1d03321832d2addfcba787f916369dc65df816380a948b8d17ea5bb5",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 65,
+        "seconds": 2.16667
+      },
+      "split": "train",
+      "phone": {
+        "n": 26,
+        "good": 26,
+        "detected": 17,
+        "predict": null,
+        "score": 0.18464015,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 355255,
+      "expected": "5742",
+      "sha256": "a3b7dac44bf8e1d35613db65e65f9ed4897bb29c24e9547c1045b7fd28d01a98",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 87,
+        "seconds": 2.9
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 32,
+        "predict": null,
+        "score": 0.25560296,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 371379,
+      "expected": "1779",
+      "sha256": "6d39ed966d79ae011829a098f3f52ffcccc0f9e265e7abbd322fbede59a6ab44",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 98,
+        "seconds": 3.26993
+      },
+      "split": "train",
+      "phone": {
+        "n": 40,
+        "good": 40,
+        "detected": 24,
+        "predict": null,
+        "score": 0.25945458,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 379178,
+      "expected": "5610",
+      "sha256": "ec661ef4da7ccca6daaea208ecf8f0c4516f0450c86dd345c4ca07dac7237f6c",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 112,
+        "seconds": 4.48
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 6,
+        "predict": null,
+        "score": 0.19961292,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 357870,
+      "expected": "5648",
+      "sha256": "f2c7b2912ebf10efc05d2702fd5d5f704e7f3c45d40010256d78a4009ec9af73",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 89,
+        "seconds": 3.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 31,
+        "predict": null,
+        "score": 0.13406481,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 360093,
+      "expected": "0396",
+      "sha256": "b6e2dec212b94143250502a31821c0d985269c46fb871dd4fa942679b36cdcd0",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 62,
+        "seconds": 2.48
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 19,
+        "predict": null,
+        "score": 0.20036498,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 381150,
+      "expected": "6682",
+      "sha256": "7adbc54d13cf155a629c95bd3849f62396daa18a5ca91e1df97276dec9391f3a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 109,
+        "seconds": 4.36
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 28,
+        "predict": null,
+        "score": 0.1631955,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 391817,
+      "expected": "0253",
+      "sha256": "a06bafeadf93fd29ab23e3facbe79ac2c0f109abd27702a415f68cc7ea720b20",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 3.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 25,
+        "predict": null,
+        "score": 0.09922618,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367575,
+      "expected": "5421",
+      "sha256": "d26c9792f3f66f62be75b93131e7ad517b412af78b20c895efd7eb04a43009a0",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 52,
+        "seconds": 2.08
+      },
+      "split": "train",
+      "phone": {
+        "n": 25,
+        "good": 25,
+        "detected": 20,
+        "predict": null,
+        "score": 0.22367921,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 353821,
+      "expected": "4904",
+      "sha256": "472c88a4dd53199e65b3cef04aea4337a58dbe701dd629c5115d86a0523e5c2b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 61,
+        "seconds": 2.44
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 23,
+        "predict": null,
+        "score": 0.3598114,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367515,
+      "expected": "0226",
+      "sha256": "d494d12c42940b4444a9a8d558d06cf98c354f467f3e56d7ec0977025179b450",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 92,
+        "seconds": 3.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 34,
+        "predict": null,
+        "score": 0.34622115,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 353191,
+      "expected": "6254",
+      "sha256": "032b95c36df739abe65f7c0d3d23e53fcd89e5073eca9336ea3a4dbd00d13972",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 63,
+        "seconds": 2.1
+      },
+      "split": "train",
+      "phone": {
+        "n": 26,
+        "good": 26,
+        "detected": 16,
+        "predict": null,
+        "score": 0.21948309,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 352374,
+      "expected": "1830",
+      "sha256": "f0e684f82780f06c530263af46cb35a4531643cecb6384092d567cc3562d352c",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 64,
+        "seconds": 2.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 19,
+        "predict": null,
+        "score": 0.32151058,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367465,
+      "expected": "5466",
+      "sha256": "6a7d369bdd8671eb7a2391cc022b4b641583e8f26b6fb95293413c33fb7437b0",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 84,
+        "seconds": 3.36
+      },
+      "split": "train",
+      "phone": {
+        "n": 41,
+        "good": 41,
+        "detected": 38,
+        "predict": null,
+        "score": 0.19711235,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 385185,
+      "expected": "4897",
+      "sha256": "06a653d939e915b923994222749fce357892d57d1752892c6aa13d6862b46a33",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 118,
+        "seconds": 3.93727
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 33,
+        "predict": null,
+        "score": 0.1694051,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 368904,
+      "expected": "4946",
+      "sha256": "a3272435e89215fbd1eaa721d096da9c216e293579015da7c2fd13318ff4d4e6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 63,
+        "seconds": 2.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 22,
+        "predict": null,
+        "score": 0.15415639,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367484,
+      "expected": "3505",
+      "sha256": "dee078bbb159813a64f63b01a4a182f50857d86dc1011837b47bac593d735e24",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 61,
+        "seconds": 2.44
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 24,
+        "predict": null,
+        "score": 0.1166619,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358314,
+      "expected": "3789",
+      "sha256": "07f1c451bb926cec662387fdf344797f83eacffde3187e023914cd5da3bb2c94",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 77,
+        "seconds": 3.08
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 32,
+        "predict": null,
+        "score": 0.2277105,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 488949,
+      "expected": "6593",
+      "sha256": "34a356d43a503ff09f201034648bf176610da0a6b03648c4903f8f35a4017652",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 63,
+        "seconds": 2.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 17,
+        "predict": "6593",
+        "score": 0.44872808,
+        "retry": null
+      }
+    },
+    {
+      "key": 383441,
+      "expected": "4066",
+      "sha256": "f7ef15365387f43e193d238a39ef2eade9b956d82dff9583423c808193c50a71",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 85,
+        "seconds": 3.4
+      },
+      "split": "train",
+      "phone": {
+        "n": 41,
+        "good": 41,
+        "detected": 29,
+        "predict": null,
+        "score": 0.29728454,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358573,
+      "expected": "3278",
+      "sha256": "c1fa20a5a1f49778128a16e423052fa07f9633ecb7b3b6ab187aa77dc1b0466e",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 3.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 32,
+        "predict": "3278",
+        "score": 0.5293182,
+        "retry": null
+      }
+    },
+    {
+      "key": 358460,
+      "expected": "5353",
+      "sha256": "a7fdfc12b9c98108cf554c8761f287ba3be735ff1cfdf4415c560d84d334162a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.72
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 28,
+        "predict": "5353",
+        "score": 0.62427187,
+        "retry": null
+      }
+    },
+    {
+      "key": 352343,
+      "expected": "3368",
+      "sha256": "dea42fd65f0105b1fb82b0e9d76c7579112721e07f30860eefdea91387324fce",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 99,
+        "seconds": 3.3
+      },
+      "split": "train",
+      "phone": {
+        "n": 40,
+        "good": 40,
+        "detected": 34,
+        "predict": null,
+        "score": 0.17360274,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358522,
+      "expected": "0165",
+      "sha256": "1e749a681fecaa684c1e668a6e6c5b5a6929eaad5b4a0e2782f22cde0a9f442a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 71,
+        "seconds": 2.84
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 24,
+        "predict": null,
+        "score": 0.30604312,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 363812,
+      "expected": "0968",
+      "sha256": "c6ab510c37c460e333ba3e1abb99d59848f89c09df5e61b909a0e10536d3f945",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 66,
+        "seconds": 2.64
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 23,
+        "predict": null,
+        "score": 0.17460783,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367602,
+      "expected": "5954",
+      "sha256": "56e5751262b8cc63f208854e37ce7190401cad952a446e149cfeacefb43f2531",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.72
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 26,
+        "predict": null,
+        "score": 0.17277995,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358326,
+      "expected": "0514",
+      "sha256": "9396ffcf2316c95973195899c99616383113ccd264da3d6a2d08d0c5f13e35d8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 3.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 31,
+        "predict": null,
+        "score": 0.20410003,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358388,
+      "expected": "2985",
+      "sha256": "627b982a028c640c2694aa1967cabb175fea00c1cfe67ef2de6ad4482b57f842",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 72,
+        "seconds": 2.88
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 29,
+        "predict": "2985",
+        "score": 0.64638066,
+        "retry": null
+      }
+    },
+    {
+      "key": 360611,
+      "expected": "2828",
+      "sha256": "2e6132fa62a18155cc80583fae718aff1d955dd8e80ab15efd9e18bd0493742c",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 74,
+        "seconds": 2.96
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 29,
+        "predict": null,
+        "score": 0.21331674,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 371356,
+      "expected": "2908",
+      "sha256": "ec9902ad66eb160c4a296d881be5b7bea3fb77d657f27da35a48044238e66258",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 109,
+        "seconds": 3.63697
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 38,
+        "predict": null,
+        "score": 0.2839131,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358349,
+      "expected": "6195",
+      "sha256": "42e8318e0fab16c5b2dba008d750c9ad1dbca350a95b3ac6d59838778b68c4c9",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 70,
+        "seconds": 2.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 26,
+        "predict": null,
+        "score": 0.1581148,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367429,
+      "expected": "4861",
+      "sha256": "56cd890325330da6180b33a894fea8869f8b14197e1d43853122d9b591ef8798",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 63,
+        "seconds": 2.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 29,
+        "predict": null,
+        "score": 0.13836811,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367325,
+      "expected": "3784",
+      "sha256": "93f30cdf380d72ddb7474f76ceecad53ae87d35297cab54f737afd13e0a676f6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 67,
+        "seconds": 2.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 27,
+        "predict": null,
+        "score": 0.16547646,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367760,
+      "expected": "4861",
+      "sha256": "c1127d6c940b9aad4875a3e4594c9b1495cb565808edecc024526ccccbff5143",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 70,
+        "seconds": 2.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 30,
+        "predict": null,
+        "score": 0.147643,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367235,
+      "expected": "1719",
+      "sha256": "9a7deaf8a07e70d7fc30f9ffdaec1638b3a91bd8bd6823646de16a1c91c8f066",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 76,
+        "seconds": 3.04
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 31,
+        "predict": "1719",
+        "score": 0.498937,
+        "retry": null
+      }
+    },
+    {
+      "key": 358111,
+      "expected": "6418",
+      "sha256": "fcda400606d6296ace1af372887c4794011848ca773e3a3af63da50aad10793d",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 70,
+        "seconds": 2.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 23,
+        "predict": null,
+        "score": 0.21559247,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367291,
+      "expected": "2835",
+      "sha256": "62f2ba79ef26be147cdfc0da07289f21c368bdf0a8620bb21abe8a4b0f9cb737",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 63,
+        "seconds": 2.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 26,
+        "predict": null,
+        "score": 0.2523064,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 368900,
+      "expected": "3887",
+      "sha256": "041b6a294d0a6d2105aee36fb00e3237b60066f65adee9592e9532ac2730d769",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 95,
+        "seconds": 3.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 36,
+        "predict": null,
+        "score": 0.29822415,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 389046,
+      "expected": "3299",
+      "sha256": "a3adef6953bda0d7f3fb02999c09dbd5c07d17eed1ed624f205b5ccf1fd2bb82",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 64,
+        "seconds": 2.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 18,
+        "predict": null,
+        "score": 0.29662675,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 383768,
+      "expected": "6579",
+      "sha256": "c1d0de67606b11d4ebb3600e959ee05b52a79fc22d65c989b9e3756ac5eb2a73",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 69,
+        "seconds": 2.76
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 24,
+        "predict": "6579",
+        "score": 0.706681,
+        "retry": null
+      }
+    },
+    {
+      "key": 367367,
+      "expected": "4235",
+      "sha256": "d0fe703bca6719863f7cff1934629a708405f69b03400a2b53bd8cb874d0f8cd",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 60,
+        "seconds": 2.4
+      },
+      "split": "train",
+      "phone": {
+        "n": 29,
+        "good": 29,
+        "detected": 24,
+        "predict": null,
+        "score": 0.19054559,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367346,
+      "expected": "1314",
+      "sha256": "373d0ba4cfedee1b66dd551448fc834127639ec9c586f1cf1aa84158084d712d",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 64,
+        "seconds": 2.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 23,
+        "predict": null,
+        "score": 0.17100966,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367509,
+      "expected": "2488",
+      "sha256": "71eeab191b376474207493da42c98561c34c8d84daad46acc9535677bfc64cf8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 47,
+        "seconds": 1.88
+      },
+      "split": "train",
+      "phone": {
+        "n": 23,
+        "good": 23,
+        "detected": 19,
+        "predict": null,
+        "score": 0.16958703,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358174,
+      "expected": "2102",
+      "sha256": "9e04b03d2321f17176208c6d55d24d5cf64b71da9193aa8721baf300b7e0f049",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 78,
+        "seconds": 3.12
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 14,
+        "predict": null,
+        "score": 0.17860204,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358204,
+      "expected": "1284",
+      "sha256": "0ddd867fe093a1f895abef0fa651e14675c639e06ea29b62fd2e9f90ba6c368a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 64,
+        "seconds": 2.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 22,
+        "predict": null,
+        "score": 0.34697583,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 367380,
+      "expected": "0461",
+      "sha256": "70f6c6896f988771cf7c4d77dadd87ccca57c73e33f56d1f5fe9e428b1243ba5",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 3.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 32,
+        "predict": null,
+        "score": 0.101251744,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358846,
+      "expected": "4240",
+      "sha256": "2543fe83ffff924b1057e57026509ce2f1698003f3e558892c498ff0f54be1e7",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 67,
+        "seconds": 2.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 22,
+        "predict": null,
+        "score": 0.17797184,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367390,
+      "expected": "0439",
+      "sha256": "d0914385441b96c62fdd0c9bfcc3a164575d655801f7856bdcf7567f0d8aaff0",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 73,
+        "seconds": 2.92
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 27,
+        "predict": null,
+        "score": 0.13975178,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 368474,
+      "expected": "1404",
+      "sha256": "1329a12bdf622df5a7a300cf93fda3c51cac2ab8d3ef4a37eb3df86aad070ca8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 53,
+        "seconds": 2.12
+      },
+      "split": "train",
+      "phone": {
+        "n": 26,
+        "good": 26,
+        "detected": 21,
+        "predict": null,
+        "score": 0.30216375,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 367511,
+      "expected": "5166",
+      "sha256": "0aefe9b202b16525f3ebca7f6798124b8c4894a21a6054c7f9c1d9ba07bb8ed6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 57,
+        "seconds": 2.28
+      },
+      "split": "train",
+      "phone": {
+        "n": 28,
+        "good": 28,
+        "detected": 23,
+        "predict": null,
+        "score": 0.21145202,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 391310,
+      "expected": "3153",
+      "sha256": "41a046c9c12f5e6a15ec6e6ce8d8c99ecd957b9aba3e74ea9f95cec2de8a646f",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 75,
+        "seconds": 3.0
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 20,
+        "predict": "3153",
+        "score": 0.57331437,
+        "retry": null
+      }
+    },
+    {
+      "key": 379289,
+      "expected": "5984",
+      "sha256": "e7a1bcd51b5bd6eecb6878139a2b838f9cdf2b4dadc45aff780db9069807ed6f",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 69,
+        "seconds": 2.76
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 12,
+        "predict": null,
+        "score": 0.19601578,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 472907,
+      "expected": "5651",
+      "sha256": "840eb98deff9e58df7f87e3bf86f7caf31dfa0ab33130acc828676f06900d1b5",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 66,
+        "seconds": 2.64
+      },
+      "split": "test",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 22,
+        "predict": "5651",
+        "score": 0.47411838,
+        "retry": null
+      }
+    },
+    {
+      "key": 386340,
+      "expected": "1769",
+      "sha256": "3b53b0339bdf8bb89b31fd033603d1e4cf0776cd11f21742bae5f7844ecbfcf8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 56,
+        "seconds": 2.24
+      },
+      "split": "test",
+      "phone": {
+        "n": 27,
+        "good": 27,
+        "detected": 8,
+        "predict": null,
+        "score": 0.105618566,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 352676,
+      "expected": "2659",
+      "sha256": "e047c1fcf07110ec6659db3e2dbe8fb6a37d84ad39c969bd224af216cfed07d6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 62,
+        "seconds": 2.48
+      },
+      "split": "test",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 17,
+        "predict": null,
+        "score": 0.2328245,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 392525,
+      "expected": "0317",
+      "sha256": "ce8d061c0b91efa3b481787667156af2a1376fe6d70c75b9651b45669d0f2d43",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 100,
+        "seconds": 4.0
+      },
+      "split": "test",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 27,
+        "predict": null,
+        "score": 0.17063585,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 383778,
+      "expected": "6363",
+      "sha256": "7fddb5092f05b7b3b1003eff111fa23e941f5d2b665eb36029727f295c4d8bb1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 87,
+        "seconds": 3.48
+      },
+      "split": "test",
+      "phone": {
+        "n": 42,
+        "good": 42,
+        "detected": 30,
+        "predict": null,
+        "score": 0.21528216,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393948,
+      "expected": "4079",
+      "sha256": "b6d9911639d6ec07892b408db23a1f54a821e71931b841c7bb03938ab8290511",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 93,
+        "seconds": 3.72
+      },
+      "split": "test",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 29,
+        "predict": null,
+        "score": 0.3448803,
+        "retry": "尚未确认，可对照下方示范或重试"
+      }
+    },
+    {
+      "key": 370551,
+      "expected": "1962",
+      "sha256": "4154a6593bee0d0aba227b2bc8fcd876712fb01ef76e54835643689ef2232cd4",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 49,
+        "seconds": 1.96
+      },
+      "split": "test",
+      "phone": {
+        "n": 24,
+        "good": 24,
+        "detected": 19,
+        "predict": null,
+        "score": 0.25200057,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393897,
+      "expected": "6450",
+      "sha256": "04a9e577903914ba67d9d0c29af0fb598bd5152b34e28139e6728b749f764453",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 89,
+        "seconds": 3.56
+      },
+      "split": "test",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 16,
+        "predict": null,
+        "score": 0.25891927,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 393889,
+      "expected": "2441",
+      "sha256": "2440d04da2d7fbace1a4e30e0e4d58251aba56723a77e4a168a34d9a014fb40b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 64,
+        "seconds": 2.56
+      },
+      "split": "test",
+      "phone": {
+        "n": 31,
+        "good": 31,
+        "detected": 5,
+        "predict": null,
+        "score": 0.14011945,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358716,
+      "expected": "6149",
+      "sha256": "7693adbe3cc153d15ad951dc29b87c019e42120ac1bd7ab4c0bb462f0413b565",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 91,
+        "seconds": 3.64
+      },
+      "split": "test",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 31,
+        "predict": null,
+        "score": 0.35170096,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 395235,
+      "expected": "2498",
+      "sha256": "45119cafe45881c1a3251b655656b3528ec2aa0662d3739ea0b8627c782d1edd",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 70,
+        "seconds": 2.8
+      },
+      "split": "test",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 14,
+        "predict": null,
+        "score": 0.29705065,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 370482,
+      "expected": "3188",
+      "sha256": "e618982e132528b2d7d73cf8d0e1cc35fbd770f3ef80052c7867fae9b2fb27d9",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 85,
+        "seconds": 2.83333
+      },
+      "split": "test",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 25,
+        "predict": null,
+        "score": 0.16388306,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 368394,
+      "expected": "5291",
+      "sha256": "e3eb68d1c59cbe89b59f59e91c2f59cc41c0c3af61749d447d9e35cf1dd364bc",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 76,
+        "seconds": 3.04
+      },
+      "split": "test",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 16,
+        "predict": null,
+        "score": 0.33642897,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364276,
+      "expected": "0396",
+      "sha256": "bbc64a0580e5644d5185ec4d00f648302362218e7aae49498bffe21653c5c1c6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 65,
+        "seconds": 2.6
+      },
+      "split": "test",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 24,
+        "predict": null,
+        "score": 0.18646908,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 360074,
+      "expected": "0253",
+      "sha256": "b8c187275bcb99cec42b49fff2f71ff810bb8d46f78cb1e714da3979e3292a16",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 73,
+        "seconds": 2.92
+      },
+      "split": "test",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 24,
+        "predict": null,
+        "score": 0.21844192,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 383454,
+      "expected": "3887",
+      "sha256": "e5274bf29fba28fe205bb53c2f09734db44e14aad3eac77362117ca7970dfdf7",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 99,
+        "seconds": 3.96
+      },
+      "split": "test",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 37,
+        "predict": null,
+        "score": 0.27056053,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 370101,
+      "expected": null,
+      "sha256": "000319ab8a6e19d36c470678ac88460af320758f5c15840adbbfa14c4d9450d8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 127,
+        "seconds": 4.23757
+      },
+      "split": "test",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 39,
+        "predict": null,
+        "score": 0.25127792,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367815,
+      "expected": null,
+      "sha256": "002178c4ac2148d19539760ad2a66b4ee7db610e7dcab6ff4e2884d9ac903b26",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 2.63333
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 21,
+        "predict": null,
+        "score": 0.13522679,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 473422,
+      "expected": null,
+      "sha256": "002d73dca1ee4868e8acc5514eba17eb059e8e769f46516878a01f7db67fb915",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 54,
+        "seconds": 2.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 26,
+        "good": 26,
+        "detected": 20,
+        "predict": null,
+        "score": 0.30288088,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367414,
+      "expected": null,
+      "sha256": "0031c2bf068d03dc3dac65ee1decf79625cb042b175f58558c2c7b50fca745bd",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 78,
+        "seconds": 3.12
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 28,
+        "predict": null,
+        "score": 0.16329245,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 667553,
+      "expected": null,
+      "sha256": "003af5253ec75d815e4603b05ae66d65093947a110da6134549ea41585db2603",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 199,
+        "seconds": 6.63997
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 40,
+        "predict": null,
+        "score": 0.095290065,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 472192,
+      "expected": null,
+      "sha256": "004428217030e2769ba5e8424e115078a8388871ce46c63dd2158dafaf5da093",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 73,
+        "seconds": 2.43333
+      },
+      "split": "train",
+      "phone": {
+        "n": 30,
+        "good": 30,
+        "detected": 22,
+        "predict": null,
+        "score": 0.15742211,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 379864,
+      "expected": null,
+      "sha256": "0050dd3c110a3bdedbb2dc99e39b95d5797288b53076de8c5a0f4e2856c65420",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 123,
+        "seconds": 4.92
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 26,
+        "predict": null,
+        "score": 0.094478406,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 353457,
+      "expected": null,
+      "sha256": "00566a09b90e27c4c882120a1aa2e83fa97cd22f3953cb6f6c38a77705eafe73",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 2.63333
+      },
+      "split": "train",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 28,
+        "predict": null,
+        "score": 0.33785483,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364210,
+      "expected": null,
+      "sha256": "005cd7f2f0efc1f75b7de88b502a686bc50e1f5b27c952ba9e43e60bff2635bf",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 113,
+        "seconds": 4.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 33,
+        "predict": null,
+        "score": 0.16676943,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 369526,
+      "expected": null,
+      "sha256": "0066ee9d4bba0736efae8f9b9b48af2d6d54723cdcf8bb23bf948221af716817",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 78,
+        "seconds": 2.6
+      },
+      "split": "test",
+      "phone": {
+        "n": 32,
+        "good": 32,
+        "detected": 20,
+        "predict": null,
+        "score": 0.32970577,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 472934,
+      "expected": null,
+      "sha256": "0068a4b576fdec17b2b29d7763a6ffab4425b2ed4da89bda357552419d07b5f9",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 95,
+        "seconds": 3.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 29,
+        "predict": null,
+        "score": 0.104308285,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 365058,
+      "expected": null,
+      "sha256": "006dbfa60c4f86e28a006868ca4fc7979067ee2b22ca8fcdc06cd3155feacb3f",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 71,
+        "seconds": 2.84
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 24,
+        "predict": null,
+        "score": 0.1803415,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367227,
+      "expected": null,
+      "sha256": "006e7b3705629280e28053ea59fb2a7e3bc481637353c7c1a755586b6ad71d15",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 67,
+        "seconds": 2.68
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 28,
+        "predict": null,
+        "score": 0.15040363,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 471362,
+      "expected": null,
+      "sha256": "0077719cbd1f6237de15ff2c250538a84d8ef2725a19f62277ef6f833470c621",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 70,
+        "seconds": 2.8
+      },
+      "split": "test",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 26,
+        "predict": null,
+        "score": 0.17620498,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 369407,
+      "expected": null,
+      "sha256": "007e1652e739e059672b52eb0c5d9356b0ac8c657235a2ae5f7911fe30a2cfec",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 62,
+        "seconds": 2.06667
+      },
+      "split": "train",
+      "phone": {
+        "n": 25,
+        "good": 25,
+        "detected": 17,
+        "predict": null,
+        "score": 0.27604687,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 471743,
+      "expected": null,
+      "sha256": "007e6ea64f2283ef4dda2beeb4ef4c546a35facec0ab7f54d11bf3b00e06b0d2",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 66,
+        "seconds": 2.2
+      },
+      "split": "train",
+      "phone": {
+        "n": 27,
+        "good": 27,
+        "detected": 3,
+        "predict": "3185",
+        "score": 0.397836,
+        "retry": null
+      }
+    },
+    {
+      "key": 473104,
+      "expected": null,
+      "sha256": "0085985fdd521565f8322e5b43a2e91a09c5197a45c9cdc648d8c7e6a65f60d7",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 89,
+        "seconds": 3.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 31,
+        "predict": null,
+        "score": 0.1578484,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 363993,
+      "expected": null,
+      "sha256": "008925a8ef25d9f82cdd36341d72f9c80ed188b8e45796a116ab40afc98b885b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 87,
+        "seconds": 3.48
+      },
+      "split": "train",
+      "phone": {
+        "n": 42,
+        "good": 42,
+        "detected": 37,
+        "predict": null,
+        "score": 0.14380755,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 352476,
+      "expected": null,
+      "sha256": "008b5ffcd770921ea3b483568983453d2f9dd4550534562763cdb8894d8b0d82",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 77,
+        "seconds": 3.08
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 26,
+        "predict": null,
+        "score": 0.20383851,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 369483,
+      "expected": null,
+      "sha256": "008d5467a45986e530c90fed64f4892f13186f1ef849e7e2ac84a0c8b466c901",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.26667
+      },
+      "split": "train",
+      "phone": {
+        "n": 28,
+        "good": 28,
+        "detected": 23,
+        "predict": null,
+        "score": 0.2969087,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 352533,
+      "expected": null,
+      "sha256": "0090feb4423c197e7e9db3869f3ef0389f1293e7f7449d0a9204f24ae768021a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.72
+      },
+      "split": "test",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 22,
+        "predict": null,
+        "score": 0.15708709,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 353311,
+      "expected": null,
+      "sha256": "009568bf4fa67bf83bbacc87c2b10356979dda0628b3d06612e9a5927aadb9fd",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 85,
+        "seconds": 2.83333
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 27,
+        "predict": null,
+        "score": 0.18786734,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 352551,
+      "expected": null,
+      "sha256": "009775df6e7db9b1cd55163a8a4efb1d5d6f8d2196b8460ea1cd9c2b9fe8ac30",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 79,
+        "seconds": 3.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 38,
+        "good": 38,
+        "detected": 25,
+        "predict": null,
+        "score": 0.13986555,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 367929,
+      "expected": null,
+      "sha256": "009d4425f017563df01b8a2f0f55dfcb0599b069b5d5ddbec52bca901a475ea6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 91,
+        "seconds": 3.03333
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 28,
+        "predict": null,
+        "score": 0.19279838,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 355718,
+      "expected": null,
+      "sha256": "00a5eeb2f31e4ccd8fc63638c21641a21e9ce93931a80508830fa42a888a84d8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 101,
+        "seconds": 4.04
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 36,
+        "predict": null,
+        "score": 0.12917325,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358525,
+      "expected": null,
+      "sha256": "00ae5cd6d77104572e7b7a35d8c6c7a731089a7d674cfa7676c1185365ee58d8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 157,
+        "seconds": 6.28
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 44,
+        "predict": null,
+        "score": 0.12161322,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 385222,
+      "expected": null,
+      "sha256": "00b5090cc909a56be7dc30804f50c411976af27cb10be657fdf2f86f0593fd8b",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 151,
+        "seconds": 5.03837
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 43,
+        "predict": null,
+        "score": 0.19954492,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 471999,
+      "expected": null,
+      "sha256": "00bf2f4163661c21ca6212cb8880a630613907c0f957d581c5da2b56fbe8a523",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 83,
+        "seconds": 2.76667
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 23,
+        "predict": null,
+        "score": 0.12535556,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 377194,
+      "expected": null,
+      "sha256": "00c9a78d90473f4eeb2347150d63b7051f02c86267c0d402fd0679e82bcc1053",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 86,
+        "seconds": 3.44
+      },
+      "split": "train",
+      "phone": {
+        "n": 42,
+        "good": 42,
+        "detected": 28,
+        "predict": null,
+        "score": 0.1381674,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358463,
+      "expected": null,
+      "sha256": "00ca04fc6bcaddc57882305edd0f735ea123396b47b182b6c7b0026961c9ca6e",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 77,
+        "seconds": 3.08
+      },
+      "split": "train",
+      "phone": {
+        "n": 37,
+        "good": 37,
+        "detected": 23,
+        "predict": null,
+        "score": 0.14150359,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364193,
+      "expected": null,
+      "sha256": "00d471b908b2d5ff04431990bb3d9aa6141f79cb5ee51a05c45a736b0a1860f1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 114,
+        "seconds": 4.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 34,
+        "predict": null,
+        "score": 0.15988792,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 409385,
+      "expected": null,
+      "sha256": "00f69c913fe978576507a7c1ab0b5d779d9f56835b5172db9a1d8ad55845328d",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 72,
+        "seconds": 2.88
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 28,
+        "predict": null,
+        "score": 0.13560396,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 473171,
+      "expected": null,
+      "sha256": "010127514498e467150859fecf33fcf91405c050fbe3ab00c0d71fd10d907d64",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 72,
+        "seconds": 2.88
+      },
+      "split": "train",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 23,
+        "predict": null,
+        "score": 0.1450757,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 352625,
+      "expected": null,
+      "sha256": "0108dedd949337fa91f4486b5e7c180f6e011cee4c07a81da62c974a1dde87f8",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 73,
+        "seconds": 2.92
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 22,
+        "predict": null,
+        "score": 0.10823884,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 409883,
+      "expected": null,
+      "sha256": "01107e5818254edc2a379fba5a6258c6833a0fadfc59f2f00b6810d079601916",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 59,
+        "seconds": 1.96667
+      },
+      "split": "train",
+      "phone": {
+        "n": 24,
+        "good": 24,
+        "detected": 19,
+        "predict": null,
+        "score": 0.20530066,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 472121,
+      "expected": null,
+      "sha256": "0110b32891e87081d311fcaf45440679a18f26674b4049b64297a3a685c5ae18",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 99,
+        "seconds": 3.3
+      },
+      "split": "train",
+      "phone": {
+        "n": 40,
+        "good": 40,
+        "detected": 13,
+        "predict": null,
+        "score": 0.22610147,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364144,
+      "expected": null,
+      "sha256": "01219ab94d9c92b25e800cd58af2a1019fad29be6c61416204a9005f405fa139",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 53,
+        "seconds": 2.12
+      },
+      "split": "test",
+      "phone": {
+        "n": 26,
+        "good": 26,
+        "detected": 15,
+        "predict": null,
+        "score": 0.17288944,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358706,
+      "expected": null,
+      "sha256": "012ff510822145d01d169adec9a957de610952f7c2b177d39b323283cd73dc94",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 86,
+        "seconds": 3.44
+      },
+      "split": "train",
+      "phone": {
+        "n": 42,
+        "good": 42,
+        "detected": 30,
+        "predict": null,
+        "score": 0.09621001,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 385994,
+      "expected": null,
+      "sha256": "0137e3ff45d7284d9236aae5e1adf2f223c90e0a300f8a063a43885603363012",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 84,
+        "seconds": 2.8028
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 21,
+        "predict": null,
+        "score": 0.18746194,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 392347,
+      "expected": null,
+      "sha256": "014bb49491b03cb3a78150ea91e07956ab93c025913657d6f7300619a45229d3",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 94,
+        "seconds": 3.76
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 28,
+        "predict": null,
+        "score": 0.16132082,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 473080,
+      "expected": null,
+      "sha256": "015cc40fbbaafa5ff497463bc8af24a7eabefc0f3cb632e775ec4d8c5448dde1",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 75,
+        "seconds": 3.0
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 25,
+        "predict": null,
+        "score": 0.13132656,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 381154,
+      "expected": null,
+      "sha256": "01692c2711f0c37159e318d13ab1122b3b6771402874f71766ad621510643fc2",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 89,
+        "seconds": 3.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 29,
+        "predict": null,
+        "score": 0.16494727,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 360166,
+      "expected": null,
+      "sha256": "0173103f433f6c32e12700a72cfc478a241b4bf781105196e37a03ed786ec0a6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 108,
+        "seconds": 4.32
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 38,
+        "predict": null,
+        "score": 0.15817979,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 379959,
+      "expected": null,
+      "sha256": "0173c07eb06cf4c05a86b6d8f1e55b4b8fab7bea19ad2b837a482a0d02fe4b95",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 68,
+        "seconds": 2.72
+      },
+      "split": "train",
+      "phone": {
+        "n": 33,
+        "good": 33,
+        "detected": 26,
+        "predict": null,
+        "score": 0.18153644,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 384989,
+      "expected": null,
+      "sha256": "017834851b833674cede2600e805d77771c670114c892e15b387cecb8210e1f9",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 89,
+        "seconds": 3.56
+      },
+      "split": "train",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 32,
+        "predict": null,
+        "score": 0.09387466,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 386181,
+      "expected": null,
+      "sha256": "017a25df0a3d5064f49b38c5a5a6f7c906f89b042d9cbbd40577b5eece44132d",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 115,
+        "seconds": 4.6
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 25,
+        "predict": null,
+        "score": 0.13806951,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358016,
+      "expected": null,
+      "sha256": "017d3c7dea6d51a75fc52f92606394e4a477076728a7204ea4c2e3fd9b407ba6",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 100,
+        "seconds": 4.0
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 35,
+        "predict": null,
+        "score": 0.102241814,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 369217,
+      "expected": null,
+      "sha256": "0184eb17c2466b4515a26cfd6cbe9558cab9329c2cb081f18eb174e87b97a5ab",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 85,
+        "seconds": 2.83617
+      },
+      "split": "test",
+      "phone": {
+        "n": 35,
+        "good": 35,
+        "detected": 16,
+        "predict": null,
+        "score": 0.11331349,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 392516,
+      "expected": null,
+      "sha256": "018e44a9f3d5e8f7a9866fbd2a520775ec77aee7a5c55b99a126246b9179f3df",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 98,
+        "seconds": 3.92
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 30,
+        "predict": null,
+        "score": 0.2536006,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364069,
+      "expected": null,
+      "sha256": "018ebb9d9a23b244d61f957976a0c08bf7a8f9e32e5077b51e97b47557e597f5",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 106,
+        "seconds": 4.24
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 33,
+        "predict": null,
+        "score": 0.13876691,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 358107,
+      "expected": null,
+      "sha256": "0194e5a28d52573070252d6f3351840fe9c4d9065632508e043e311ec209a95a",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 73,
+        "seconds": 2.92
+      },
+      "split": "train",
+      "phone": {
+        "n": 36,
+        "good": 36,
+        "detected": 24,
+        "predict": null,
+        "score": 0.13920216,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364392,
+      "expected": null,
+      "sha256": "019c9f240aa8bdcef806df8ba36acd44271681ee8c98abcb695c0063d32a5c2e",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 81,
+        "seconds": 3.24
+      },
+      "split": "train",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 27,
+        "predict": null,
+        "score": 0.0776796,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 472970,
+      "expected": null,
+      "sha256": "01a8a449b7b6f1f2153ef76ee85c55f49d5d4a4347d54fb203a28a3f80f6da73",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 84,
+        "seconds": 3.36
+      },
+      "split": "train",
+      "phone": {
+        "n": 41,
+        "good": 41,
+        "detected": 25,
+        "predict": null,
+        "score": 0.10458314,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 381198,
+      "expected": null,
+      "sha256": "01b6a7edbca50e9dcbc4e2cc25ab73a2932855a5ae8b34cae8c1d5b89b875616",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 118,
+        "seconds": 4.72
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 39,
+        "predict": null,
+        "score": 0.0798114,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 383386,
+      "expected": null,
+      "sha256": "01b94def5a2011237dbd1f091730e4ba44aeade417ddbcec7c4c37192b5cf564",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 88,
+        "seconds": 3.52
+      },
+      "split": "train",
+      "phone": {
+        "n": 43,
+        "good": 43,
+        "detected": 31,
+        "predict": null,
+        "score": 0.13427933,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 564354,
+      "expected": null,
+      "sha256": "01bbef57a359e00ea37e09cf1068c73aa9f98c0661306c8f8a7f63a52de5cdf3",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 84,
+        "seconds": 2.8
+      },
+      "split": "train",
+      "phone": {
+        "n": 34,
+        "good": 34,
+        "detected": 22,
+        "predict": null,
+        "score": 0.1318337,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 379938,
+      "expected": null,
+      "sha256": "01be1932c80ef732ef1fe61c836638e92592ce364f30c4fc9d1b073759f77ad7",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 125,
+        "seconds": 5.0
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 25,
+        "predict": null,
+        "score": 0.094073094,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 394893,
+      "expected": null,
+      "sha256": "01c782b65accbd37acfca4e65f020f1cccb106afd9adcdcebfed2a18537c4edd",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 104,
+        "seconds": 4.16
+      },
+      "split": "train",
+      "phone": {
+        "n": 44,
+        "good": 44,
+        "detected": 18,
+        "predict": null,
+        "score": 0.16636615,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 472409,
+      "expected": null,
+      "sha256": "01cdb3c8bc7af9bcd1a58ee183fecce4d7165e230f1797d7eef2cc6fe1667e7e",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 52,
+        "seconds": 1.73333
+      },
+      "split": "train",
+      "phone": {
+        "n": 21,
+        "good": 21,
+        "detected": 14,
+        "predict": null,
+        "score": 0.34051526,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    },
+    {
+      "key": 364124,
+      "expected": null,
+      "sha256": "01ea3dae861bd65ec21e0b02d85cada9e035164d6b8234db77507d8f5fe65b66",
+      "source": {
+        "width": 320,
+        "height": 240,
+        "frames": 80,
+        "seconds": 3.2
+      },
+      "split": "test",
+      "phone": {
+        "n": 39,
+        "good": 39,
+        "detected": 25,
+        "predict": null,
+        "score": 0.27807385,
+        "retry": "动作未确定，请完整做一次并放下双手"
+      }
+    }
+  ],
+  "summary": {
+    "known": 161,
+    "correct": 22,
+    "wrong": 4,
+    "retry": 135,
+    "controls": 60,
+    "false_accept": 1
+  }
+}

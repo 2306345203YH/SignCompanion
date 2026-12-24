@@ -1,0 +1,974 @@
+{
+  "groups": {
+    "word": {
+      "n": 1888,
+      "base": {
+        "accepted": 1239,
+        "correct": 1237,
+        "top1": 1685,
+        "compared": 167,
+        "contains_target": 165
+      },
+      "greeting": {
+        "accepted": 1239,
+        "correct": 1237,
+        "top1": 1685,
+        "compared": 167,
+        "contains_target": 165
+      }
+    },
+    "hello": {
+      "n": 8,
+      "base": {
+        "accepted": 8,
+        "correct": 8
+      },
+      "greeting": {
+        "accepted": 8,
+        "correct": 8
+      }
+    },
+    "negative": {
+      "n": 128,
+      "base": {
+        "accepted": 0
+      },
+      "greeting": {
+        "accepted": 0
+      }
+    },
+    "outside": {
+      "n": 1600,
+      "base": {
+        "accepted": 37
+      },
+      "greeting": {
+        "accepted": 37
+      }
+    },
+    "joined": {
+      "n": 80,
+      "base": {
+        "accepted": 66,
+        "correct": 66
+      },
+      "greeting": {
+        "accepted": 66,
+        "correct": 66
+      }
+    },
+    "time": {
+      "n": 24,
+      "base": {
+        "accepted": 18
+      },
+      "greeting": {
+        "accepted": 18
+      }
+    },
+    "other": {
+      "n": 152,
+      "base": {
+        "accepted": 8
+      },
+      "greeting": {
+        "accepted": 0
+      }
+    },
+    "10_50_word": {
+      "n": 240,
+      "base": {
+        "accepted": 153,
+        "correct": 153
+      },
+      "greeting": {
+        "accepted": 153,
+        "correct": 153
+      }
+    },
+    "10_90_word": {
+      "n": 240,
+      "base": {
+        "accepted": 131,
+        "correct": 130
+      },
+      "greeting": {
+        "accepted": 131,
+        "correct": 130
+      }
+    },
+    "8_50_word": {
+      "n": 240,
+      "base": {
+        "accepted": 153,
+        "correct": 152
+      },
+      "greeting": {
+        "accepted": 153,
+        "correct": 152
+      }
+    },
+    "8_90_word": {
+      "n": 240,
+      "base": {
+        "accepted": 154,
+        "correct": 154
+      },
+      "greeting": {
+        "accepted": 154,
+        "correct": 154
+      }
+    },
+    "12_50_word": {
+      "n": 240,
+      "base": {
+        "accepted": 157,
+        "correct": 156
+      },
+      "greeting": {
+        "accepted": 157,
+        "correct": 156
+      }
+    },
+    "12_90_word": {
+      "n": 240,
+      "base": {
+        "accepted": 132,
+        "correct": 132
+      },
+      "greeting": {
+        "accepted": 132,
+        "correct": 132
+      }
+    },
+    "320_word": {
+      "n": 240,
+      "base": {
+        "accepted": 161,
+        "correct": 161
+      },
+      "greeting": {
+        "accepted": 161,
+        "correct": 161
+      }
+    },
+    "480_word": {
+      "n": 240,
+      "base": {
+        "accepted": 162,
+        "correct": 162
+      },
+      "greeting": {
+        "accepted": 162,
+        "correct": 162
+      }
+    },
+    "720_word": {
+      "n": 240,
+      "base": {
+        "accepted": 158,
+        "correct": 157
+      },
+      "greeting": {
+        "accepted": 158,
+        "correct": 157
+      }
+    },
+    "960_word": {
+      "n": 240,
+      "base": {
+        "accepted": 146,
+        "correct": 145
+      },
+      "greeting": {
+        "accepted": 146,
+        "correct": 145
+      }
+    },
+    "normal_word": {
+      "n": 240,
+      "base": {
+        "accepted": 162,
+        "correct": 162
+      },
+      "greeting": {
+        "accepted": 162,
+        "correct": 162
+      }
+    },
+    "mirror_word": {
+      "n": 240,
+      "base": {
+        "accepted": 40,
+        "correct": 35
+      },
+      "greeting": {
+        "accepted": 40,
+        "correct": 35
+      }
+    },
+    "right_word": {
+      "n": 240,
+      "base": {
+        "accepted": 159,
+        "correct": 159
+      },
+      "greeting": {
+        "accepted": 159,
+        "correct": 159
+      }
+    },
+    "left_word": {
+      "n": 240,
+      "base": {
+        "accepted": 156,
+        "correct": 156
+      },
+      "greeting": {
+        "accepted": 156,
+        "correct": 156
+      }
+    },
+    "10_50_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 0
+      },
+      "greeting": {
+        "accepted": 0
+      }
+    },
+    "10_90_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 0
+      },
+      "greeting": {
+        "accepted": 0
+      }
+    },
+    "8_50_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 1
+      },
+      "greeting": {
+        "accepted": 1
+      }
+    },
+    "8_90_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 2
+      },
+      "greeting": {
+        "accepted": 2
+      }
+    },
+    "12_50_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 0
+      },
+      "greeting": {
+        "accepted": 0
+      }
+    },
+    "12_90_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 2
+      },
+      "greeting": {
+        "accepted": 2
+      }
+    },
+    "320_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 1
+      },
+      "greeting": {
+        "accepted": 1
+      }
+    },
+    "480_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 1
+      },
+      "greeting": {
+        "accepted": 1
+      }
+    },
+    "720_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 1
+      },
+      "greeting": {
+        "accepted": 1
+      }
+    },
+    "960_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 0
+      },
+      "greeting": {
+        "accepted": 0
+      }
+    },
+    "normal_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 1
+      },
+      "greeting": {
+        "accepted": 1
+      }
+    },
+    "mirror_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 0
+      },
+      "greeting": {
+        "accepted": 0
+      }
+    },
+    "right_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 2
+      },
+      "greeting": {
+        "accepted": 2
+      }
+    },
+    "left_outside": {
+      "n": 112,
+      "base": {
+        "accepted": 2
+      },
+      "greeting": {
+        "accepted": 2
+      }
+    }
+  },
+  "correct_by_person": [
+    [
+      167,
+      167
+    ],
+    [
+      157,
+      157
+    ],
+    [
+      140,
+      140
+    ],
+    [
+      153,
+      153
+    ],
+    [
+      163,
+      163
+    ],
+    [
+      153,
+      153
+    ],
+    [
+      160,
+      160
+    ],
+    [
+      144,
+      144
+    ]
+  ],
+  "changes": [
+    [
+      1,
+      "other",
+      "午餐",
+      "9001",
+      null
+    ],
+    [
+      2,
+      "other",
+      "听课",
+      "9001",
+      null
+    ],
+    [
+      2,
+      "other",
+      "早餐",
+      "9001",
+      null
+    ],
+    [
+      2,
+      "other",
+      "午餐",
+      "9001",
+      null
+    ],
+    [
+      7,
+      "other",
+      "听课",
+      "9001",
+      null
+    ],
+    [
+      8,
+      "other",
+      "早餐",
+      "9001",
+      null
+    ],
+    [
+      8,
+      "other",
+      "午餐",
+      "9001",
+      null
+    ],
+    [
+      8,
+      "other",
+      "晚餐",
+      "9001",
+      null
+    ],
+    [
+      1,
+      "portrait_other",
+      "午餐",
+      "9001",
+      null
+    ],
+    [
+      2,
+      "portrait_other",
+      "早餐",
+      "9001",
+      null
+    ],
+    [
+      2,
+      "portrait_other",
+      "午餐",
+      "9001",
+      null
+    ],
+    [
+      3,
+      "portrait_other",
+      "晚餐",
+      "9001",
+      null
+    ],
+    [
+      7,
+      "portrait_other",
+      "听课",
+      "9001",
+      null
+    ],
+    [
+      8,
+      "portrait_other",
+      "早餐",
+      "9001",
+      null
+    ],
+    [
+      8,
+      "portrait_other",
+      "午餐",
+      "9001",
+      null
+    ]
+  ],
+  "classifier": {
+    "base": "e63064b8c548e7bcc5c9f991aab53b62f1a936ce76ebebe1d4d1e2e270b47b69",
+    "greeting": "f76c0aa4c718c7e231449cd7cc6c5b98245f6840e3e0f234111d90c7da60f359"
+  },
+  "model": "1835cfeb6d8d94a1f39b81d50f3bf996154be2c497b566573b07c78b7c182a75",
+  "folds": [
+    "91fb2e01b0f8b2fd1bc7067c6a0624c7ca7f455b03a8d3da112b3ae8443c2e08",
+    "4985e9d624c801f94f907be98f85adbf48b577863b316c4924e22319f66d99b9",
+    "6667c1300fbbd31bcd56826cc00145f6879012ca9c78e4226478767110a8e0ee",
+    "30de6937b20f1cda77ba4956224215a7373757efacb1281ca894dc122b2258cb",
+    "0d70ab279850b44f6c54074b7401f8e6bc42834f451fe788c5cf8d73c7be2a2b",
+    "d23a03a7a94de78d01ba9f7b715c611cc5b20fdad07b7e30ea962bd76d1bf8b3",
+    "1efe1a205591b898c886073183841851ae28e505b71d629a2edd2f532712f7fb",
+    "23483a594991cbe46c5030e7f952dc3cea372e4571c4a27b128d994f18839679"
+  ],
+  "greetings": {
+    "hello": {
+      "n": 8,
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "greeting": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "joined": {
+      "n": 80,
+      "base": [
+        10,
+        10,
+        2,
+        10,
+        10,
+        4,
+        10,
+        10
+      ],
+      "greeting": [
+        10,
+        10,
+        2,
+        10,
+        10,
+        4,
+        10,
+        10
+      ]
+    },
+    "time": {
+      "n": 24,
+      "base": [
+        2,
+        3,
+        1,
+        2,
+        3,
+        2,
+        3,
+        2
+      ],
+      "greeting": [
+        2,
+        3,
+        1,
+        2,
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    "other": {
+      "n": 152,
+      "base": [
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3
+      ],
+      "greeting": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "more_joins": {
+      "n": 80,
+      "base": [
+        9,
+        10,
+        0,
+        10,
+        10,
+        2,
+        7,
+        10
+      ],
+      "greeting": [
+        9,
+        10,
+        0,
+        10,
+        10,
+        2,
+        7,
+        10
+      ]
+    },
+    "reverse_or_repeat": {
+      "n": 24,
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "greeting": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "month": {
+      "n": 8,
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "greeting": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "portrait_hello": {
+      "n": 8,
+      "base": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "greeting": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "portrait_joined": {
+      "n": 80,
+      "base": [
+        10,
+        10,
+        2,
+        10,
+        10,
+        3,
+        10,
+        10
+      ],
+      "greeting": [
+        10,
+        10,
+        2,
+        10,
+        10,
+        3,
+        10,
+        10
+      ]
+    },
+    "portrait_time": {
+      "n": 24,
+      "base": [
+        1,
+        3,
+        2,
+        1,
+        3,
+        2,
+        3,
+        2
+      ],
+      "greeting": [
+        1,
+        3,
+        2,
+        1,
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    "portrait_other": {
+      "n": 152,
+      "base": [
+        1,
+        3,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "greeting": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "thresholds": {
+    "columns": [
+      "hello",
+      "joined",
+      "time",
+      "other"
+    ],
+    "range_by_group": {
+      "hello": [
+        0.2775,
+        0.4628
+      ],
+      "joined": [
+        0.2775,
+        0.4628
+      ],
+      "time": [
+        0.2775,
+        0.4628
+      ],
+      "other": [
+        0.0603,
+        0.2233
+      ]
+    },
+    "retained": {
+      "last_1_2": {
+        "0.2": [
+          8,
+          66,
+          18,
+          2
+        ],
+        "0.225": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.24": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.25": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.26": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.275": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.3": [
+          7,
+          63,
+          17,
+          0
+        ]
+      },
+      "last_1_3": {
+        "0.2": [
+          8,
+          66,
+          18,
+          2
+        ],
+        "0.225": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.24": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.25": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.26": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.275": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.3": [
+          6,
+          60,
+          16,
+          0
+        ]
+      },
+      "last_1_4": {
+        "0.2": [
+          8,
+          66,
+          18,
+          2
+        ],
+        "0.225": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.24": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.25": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.26": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.275": [
+          8,
+          66,
+          18,
+          0
+        ],
+        "0.3": [
+          6,
+          60,
+          15,
+          0
+        ]
+      },
+      "last_1_5": {
+        "0.2": [
+          8,
+          66,
+          18,
+          2
+        ],
+        "0.225": [
+          8,
+          65,
+          18,
+          0
+        ],
+        "0.24": [
+          8,
+          65,
+          18,
+          0
+        ],
+        "0.25": [
+          8,
+          65,
+          18,
+          0
+        ],
+        "0.26": [
+          8,
+          65,
+          18,
+          0
+        ],
+        "0.275": [
+          8,
+          65,
+          18,
+          0
+        ],
+        "0.3": [
+          6,
+          58,
+          15,
+          0
+        ]
+      }
+    }
+  }
+}

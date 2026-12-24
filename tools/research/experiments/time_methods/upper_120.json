@@ -1,0 +1,206 @@
+[
+  {
+    "name": "runner0.5_l20.05",
+    "cut": 0.294,
+    "correct": 1178,
+    "wrong": 5,
+    "unknown": 155,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.6_e-0.05",
+    "cut": 0.255,
+    "correct": 1178,
+    "wrong": 6,
+    "unknown": 156,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_e0.1",
+    "cut": 0.386,
+    "correct": 1177,
+    "wrong": 6,
+    "unknown": 156,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_r-0.025",
+    "cut": 0.335,
+    "correct": 1176,
+    "wrong": 6,
+    "unknown": 153,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_r0.025",
+    "cut": 0.29,
+    "correct": 1176,
+    "wrong": 6,
+    "unknown": 154,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_r0.05",
+    "cut": 0.269,
+    "correct": 1176,
+    "wrong": 6,
+    "unknown": 154,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_e-0.025",
+    "cut": 0.294,
+    "correct": 1176,
+    "wrong": 6,
+    "unknown": 156,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_e0.025",
+    "cut": 0.331,
+    "correct": 1176,
+    "wrong": 6,
+    "unknown": 156,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_e0.05",
+    "cut": 0.35,
+    "correct": 1176,
+    "wrong": 6,
+    "unknown": 155,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_l2-0.05",
+    "cut": 0.331,
+    "correct": 1176,
+    "wrong": 6,
+    "unknown": 156,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_l20.025",
+    "cut": 0.303,
+    "correct": 1176,
+    "wrong": 5,
+    "unknown": 155,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      1,
+      4,
+      4,
+      1,
+      8
+    ]
+  },
+  {
+    "name": "runner0.5_l20.1",
+    "cut": 0.276,
+    "correct": 1176,
+    "wrong": 5,
+    "unknown": 155,
+    "negative": 0,
+    "greeting": 8,
+    "words": [
+      2,
+      0,
+      4,
+      4,
+      1,
+      8
+    ]
+  }
+]

@@ -1,0 +1,371 @@
+[
+  {
+    "name": "body0 hand0",
+    "top1": 1565,
+    "top3": 1727,
+    "correct": 592,
+    "wrong": 1,
+    "negative": 0,
+    "greeting": 7
+  },
+  {
+    "name": "mix body0 hand0",
+    "top1": 1578,
+    "top3": 1733,
+    "correct": 854,
+    "wrong": 2,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body0 hand1",
+    "top1": 1572,
+    "top3": 1730,
+    "correct": 749,
+    "wrong": 2,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "mix body0 hand1",
+    "top1": 1575,
+    "top3": 1736,
+    "correct": 920,
+    "wrong": 2,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body0 hand2",
+    "top1": 1553,
+    "top3": 1722,
+    "correct": 755,
+    "wrong": 2,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "mix body0 hand2",
+    "top1": 1580,
+    "top3": 1733,
+    "correct": 920,
+    "wrong": 2,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body0 hand3",
+    "top1": 1491,
+    "top3": 1696,
+    "correct": 677,
+    "wrong": 2,
+    "negative": 0,
+    "greeting": 8
+  },
+  {
+    "name": "mix body0 hand3",
+    "top1": 1565,
+    "top3": 1731,
+    "correct": 889,
+    "wrong": 3,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body1 hand0",
+    "top1": 1581,
+    "top3": 1729,
+    "correct": 920,
+    "wrong": 3,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "mix body1 hand0",
+    "top1": 1593,
+    "top3": 1735,
+    "correct": 996,
+    "wrong": 7,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body1 hand1",
+    "top1": 1594,
+    "top3": 1737,
+    "correct": 1071,
+    "wrong": 10,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "mix body1 hand1",
+    "top1": 1594,
+    "top3": 1737,
+    "correct": 1071,
+    "wrong": 10,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body1 hand2",
+    "top1": 1588,
+    "top3": 1733,
+    "correct": 1091,
+    "wrong": 16,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "mix body1 hand2",
+    "top1": 1590,
+    "top3": 1735,
+    "correct": 1085,
+    "wrong": 11,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body1 hand3",
+    "top1": 1531,
+    "top3": 1710,
+    "correct": 1018,
+    "wrong": 17,
+    "negative": 5,
+    "greeting": 8
+  },
+  {
+    "name": "mix body1 hand3",
+    "top1": 1584,
+    "top3": 1728,
+    "correct": 1074,
+    "wrong": 11,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body2 hand0",
+    "top1": 1575,
+    "top3": 1730,
+    "correct": 977,
+    "wrong": 6,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "mix body2 hand0",
+    "top1": 1586,
+    "top3": 1730,
+    "correct": 1036,
+    "wrong": 7,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body2 hand1",
+    "top1": 1583,
+    "top3": 1731,
+    "correct": 1144,
+    "wrong": 16,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "mix body2 hand1",
+    "top1": 1591,
+    "top3": 1731,
+    "correct": 1110,
+    "wrong": 14,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body2 hand2",
+    "top1": 1574,
+    "top3": 1729,
+    "correct": 1183,
+    "wrong": 23,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "mix body2 hand2",
+    "top1": 1590,
+    "top3": 1735,
+    "correct": 1130,
+    "wrong": 14,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "body2 hand3",
+    "top1": 1546,
+    "top3": 1718,
+    "correct": 1138,
+    "wrong": 27,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "mix body2 hand3",
+    "top1": 1581,
+    "top3": 1734,
+    "correct": 1116,
+    "wrong": 15,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "body3 hand0",
+    "top1": 1520,
+    "top3": 1688,
+    "correct": 895,
+    "wrong": 5,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "mix body3 hand0",
+    "top1": 1577,
+    "top3": 1728,
+    "correct": 1030,
+    "wrong": 6,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body3 hand1",
+    "top1": 1532,
+    "top3": 1698,
+    "correct": 1085,
+    "wrong": 17,
+    "negative": 3,
+    "greeting": 8
+  },
+  {
+    "name": "mix body3 hand1",
+    "top1": 1585,
+    "top3": 1732,
+    "correct": 1101,
+    "wrong": 14,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "body3 hand2",
+    "top1": 1530,
+    "top3": 1709,
+    "correct": 1150,
+    "wrong": 31,
+    "negative": 5,
+    "greeting": 8
+  },
+  {
+    "name": "mix body3 hand2",
+    "top1": 1585,
+    "top3": 1731,
+    "correct": 1121,
+    "wrong": 15,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "body3 hand3",
+    "top1": 1516,
+    "top3": 1702,
+    "correct": 1106,
+    "wrong": 33,
+    "negative": 4,
+    "greeting": 8
+  },
+  {
+    "name": "mix body3 hand3",
+    "top1": 1581,
+    "top3": 1733,
+    "correct": 1119,
+    "wrong": 14,
+    "negative": 2,
+    "greeting": 8
+  },
+  {
+    "name": "power 0.25 w70",
+    "top1": 1506,
+    "top3": 1713,
+    "correct": 3,
+    "wrong": 0,
+    "negative": 0,
+    "greeting": 0
+  },
+  {
+    "name": "power 0.25 w210",
+    "top1": 1542,
+    "top3": 1725,
+    "correct": 262,
+    "wrong": 0,
+    "negative": 0,
+    "greeting": 4
+  },
+  {
+    "name": "power 0.25 w560",
+    "top1": 1548,
+    "top3": 1726,
+    "correct": 390,
+    "wrong": 0,
+    "negative": 0,
+    "greeting": 6
+  },
+  {
+    "name": "power 0.5 w70",
+    "top1": 1544,
+    "top3": 1720,
+    "correct": 396,
+    "wrong": 0,
+    "negative": 0,
+    "greeting": 2
+  },
+  {
+    "name": "power 0.5 w210",
+    "top1": 1573,
+    "top3": 1731,
+    "correct": 734,
+    "wrong": 2,
+    "negative": 0,
+    "greeting": 8
+  },
+  {
+    "name": "power 0.5 w560",
+    "top1": 1579,
+    "top3": 1732,
+    "correct": 788,
+    "wrong": 2,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "power 0.75 w70",
+    "top1": 1564,
+    "top3": 1728,
+    "correct": 803,
+    "wrong": 3,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "power 0.75 w210",
+    "top1": 1594,
+    "top3": 1738,
+    "correct": 964,
+    "wrong": 4,
+    "negative": 1,
+    "greeting": 8
+  },
+  {
+    "name": "power 0.75 w560",
+    "top1": 1587,
+    "top3": 1736,
+    "correct": 945,
+    "wrong": 3,
+    "negative": 1,
+    "greeting": 8
+  }
+]

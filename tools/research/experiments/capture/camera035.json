@@ -1,0 +1,188 @@
+{
+  "people": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "words": [
+    "1925",
+    "2092",
+    "1325",
+    "4046",
+    "5094",
+    "5742",
+    "1928",
+    "0911",
+    "2133",
+    "4923",
+    "3147",
+    "0999",
+    "6514",
+    "4187",
+    "1779",
+    "4668",
+    "2462",
+    "2455",
+    "4758",
+    "3670",
+    "2502",
+    "3903",
+    "6105",
+    "4910",
+    "2310",
+    "1188",
+    "1270",
+    "1167",
+    "5726",
+    "4904"
+  ],
+  "outside": [
+    "3525",
+    "5203",
+    "3537",
+    "1684",
+    "3533",
+    "3565",
+    "5194",
+    "5192",
+    "1665",
+    "3530",
+    "1689",
+    "3555",
+    "5187",
+    "3529"
+  ],
+  "frames_sha256": "c131a319655b09d4303a47a5b458bdad73e00c3a589d747e267e6e13c8e6e7a2",
+  "hashes": {
+    "SignRecognizer.cs": "dba322f58f135daecd67f22066f997886c941e2919e37341fe7f8d5eb1ebd676",
+    "Replay.cs": "0a9414a6b52454e4352b5b21beac7427632205f4c25c5cb1bc503464adda8502",
+    "feature_scales.npy": "38290d239558d186749b86fa7d206f306058bf1bac1e00d282bff87b70b76130",
+    "train_recognizer.py": "e011b03eca744d3bb7e86d52056341ece9d607e5ce9caede12de9a36c18efbe9",
+    "labels.txt": "3c415089a3cc18b0fcda48e598879ba0d39065967f6ef78ddefa59392feb8d73",
+    "train.txt": "6f7b51cc115bc3e7856348cd313474965b3bc463a119da5b553ff8ed9af4b4d7",
+    "background_033.txt": "a09bffeef7d73507939b7be912d38eb0a1fa92db1e0988711b59cc1dce00f4b5",
+    "frames.py": "d34ee736635871c569fe007c2d088465501a68b0bba6eddc49dd52bba5150e61",
+    "score.py": "40bcd13fed34cb68e6831c21a219287c3be27ef8286836f81851fcc58dce9c29",
+    "SignCamera.cs": "ba109792eb2f04598fdfad05b8806d6f34a064d2933de665d9f6cbec1920833e",
+    "cadence.py": "e11630775e554ec93a7d1ac5155f111478bee291351dd91b0b594c6fee0ff998",
+    "compare.py": "e9b5c9013370505fd359e836d20acb4602699bbf2d91d3fd09d56e431b424ea5",
+    "extract_hands.py": "1b1cf4d4e6f63e13c8acf3501a96d8c4baa8e258649b07a177ea490efae6cf67",
+    "hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "pose_landmarker_lite.task": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+  },
+  "folds": [
+    "054016ae10e8d529bfb1ef3a098dac10245426d684ad9edeba17fa4252826f46",
+    "5505ba9b5fe0800e1f7b2688a0b514ab76ccbc9750967846a56443ba8679dc9e",
+    "05fdf2d585390f49f3f9afe4c9c48f327134779e88dd48169152c6c0f89077dd",
+    "2eefaf82fb87c7a9b97f9c778e033c2939171170c98458d4b248d557b1c49fac",
+    "b471ddcfe694aeb84191438284ac8560e92e92d23fcb39f8f9d7df7752c63707",
+    "91694e5a72957fafd3984b89d6a668c14f07bc45d35489ca580ccf307547639f",
+    "8b8ba1074893cdb5e330fd47ead4fecf3cbab1118e3ad0cda4d480ebd356104e",
+    "9202b2aa55ac019f0efe96e56d032da7e73e7ad44ef28f4ac8007ac647295b3e"
+  ],
+  "outputs_sha256": "2baacda22693e4fc2647b0e28ec6a4caaba8822288cee2a842f3853b16b47037",
+  "conditions": {
+    "24_50": {
+      "total": 240,
+      "correct": 146,
+      "wrong": 1,
+      "retry": 93,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "4/1779>5051"
+      ],
+      "frames": 15347,
+      "frames_with_hands": 3719,
+      "frames_with_shoulders": 15347,
+      "submitted_per_clip": [
+        43,
+        44
+      ],
+      "max_tick_gap_ms": 100.0,
+      "outside_errors": []
+    },
+    "30_50": {
+      "total": 240,
+      "correct": 142,
+      "wrong": 2,
+      "retry": 96,
+      "outside": 112,
+      "false_accepts": 1,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "2/1925>5742",
+        "4/1779>5051"
+      ],
+      "frames": 19008,
+      "frames_with_hands": 4712,
+      "frames_with_shoulders": 19008,
+      "submitted_per_clip": [
+        54
+      ],
+      "max_tick_gap_ms": 66.67,
+      "outside_errors": [
+        "2/3565>6664"
+      ],
+      "gained": 12,
+      "lost": 16
+    },
+    "24_90": {
+      "total": 240,
+      "correct": 125,
+      "wrong": 1,
+      "retry": 114,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "8/1167>1879"
+      ],
+      "frames": 11616,
+      "frames_with_hands": 2754,
+      "frames_with_shoulders": 11616,
+      "submitted_per_clip": [
+        33
+      ],
+      "max_tick_gap_ms": 133.33,
+      "outside_errors": []
+    },
+    "30_90": {
+      "total": 240,
+      "correct": 154,
+      "wrong": 2,
+      "retry": 84,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "4/1779>5051",
+        "6/2133>6304"
+      ],
+      "frames": 12672,
+      "frames_with_hands": 3090,
+      "frames_with_shoulders": 12672,
+      "submitted_per_clip": [
+        36
+      ],
+      "max_tick_gap_ms": 100.0,
+      "outside_errors": [],
+      "gained": 37,
+      "lost": 8
+    }
+  }
+}

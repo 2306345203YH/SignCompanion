@@ -1,0 +1,247 @@
+{
+  "model_sha256": "90e688f5d2798b90adf95f1c1bd962e9fab0267bece176e796d1ddfe5d156d0f",
+  "frame_step": 1,
+  "classifier_sha256": "b1b87ec009f3786e34da569cbefda428a47996599db9fcc368d2180fa4156869",
+  "labels": 237,
+  "holdout": [
+    9,
+    10
+  ],
+  "isolated": {
+    "total": 472,
+    "no_features": 11,
+    "top1": 425,
+    "top3": 453,
+    "accepted": 307,
+    "rejected": 165,
+    "rejection_rate": 0.3496,
+    "correct_accepted": 306,
+    "wrong_accepted": 1,
+    "precision": 0.9967,
+    "correct_output_rate": 0.6483
+  },
+  "per_signer": {
+    "9": {
+      "total": 236,
+      "no_features": 9,
+      "top1": 208,
+      "top3": 222,
+      "accepted": 151,
+      "rejected": 85,
+      "rejection_rate": 0.3602,
+      "correct_accepted": 150,
+      "wrong_accepted": 1,
+      "precision": 0.9934,
+      "correct_output_rate": 0.6356
+    },
+    "10": {
+      "total": 236,
+      "no_features": 2,
+      "top1": 217,
+      "top3": 231,
+      "accepted": 156,
+      "rejected": 80,
+      "rejection_rate": 0.339,
+      "correct_accepted": 156,
+      "wrong_accepted": 0,
+      "precision": 1.0,
+      "correct_output_rate": 0.661
+    }
+  },
+  "simulation": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 2,
+    "top3": 2,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 1,
+    "wrong_accepted": 0,
+    "precision": 1.0,
+    "correct_output_rate": 0.5
+  },
+  "outside": {
+    "total": 100,
+    "accepted": 2,
+    "labels": [
+      "0013",
+      "0055",
+      "0179",
+      "0312",
+      "0324",
+      "0373",
+      "0441",
+      "0444",
+      "0593",
+      "0737",
+      "0740",
+      "0782",
+      "0859",
+      "0909",
+      "1067",
+      "1140",
+      "1200",
+      "1353",
+      "1389",
+      "2085",
+      "2256",
+      "2266",
+      "2275",
+      "2482",
+      "2599",
+      "2687",
+      "2831",
+      "2847",
+      "2876",
+      "2906",
+      "2930",
+      "3223",
+      "3235",
+      "3480",
+      "3679",
+      "3727",
+      "3829",
+      "4008",
+      "4074",
+      "4576",
+      "4785",
+      "4796",
+      "4892",
+      "5102",
+      "5699",
+      "5997",
+      "6250",
+      "6562",
+      "6564",
+      "6605"
+    ]
+  },
+  "synthetic_controls": {
+    "blank": {
+      "total": 12,
+      "accepted": 0
+    },
+    "no_hands": {
+      "total": 12,
+      "accepted": 0
+    },
+    "static": {
+      "total": 12,
+      "accepted": 0
+    },
+    "rest": {
+      "total": 12,
+      "accepted": 0
+    },
+    "one_frame": {
+      "total": 12,
+      "accepted": 0
+    }
+  },
+  "previous_catalog": {
+    "total": 466,
+    "no_features": 11,
+    "top1": 419,
+    "top3": 447,
+    "accepted": 303,
+    "rejected": 163,
+    "rejection_rate": 0.3498,
+    "correct_accepted": 302,
+    "wrong_accepted": 1,
+    "precision": 0.9967,
+    "correct_output_rate": 0.6481
+  },
+  "new_words": {
+    "total": 6,
+    "no_features": 0,
+    "top1": 6,
+    "top3": 6,
+    "accepted": 4,
+    "rejected": 2,
+    "rejection_rate": 0.3333,
+    "correct_accepted": 4,
+    "wrong_accepted": 0,
+    "precision": 1.0,
+    "correct_output_rate": 0.6667
+  },
+  "comparison": {
+    "offered": 49,
+    "includes_target": 49,
+    "outside": 3
+  },
+  "1925": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 0,
+    "top3": 1,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 0,
+    "wrong_accepted": 1,
+    "precision": 0.0,
+    "correct_output_rate": 0.0
+  },
+  "2092": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 2,
+    "top3": 2,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 1,
+    "wrong_accepted": 0,
+    "precision": 1.0,
+    "correct_output_rate": 0.5
+  },
+  "1325": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 2,
+    "top3": 2,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 1,
+    "wrong_accepted": 0,
+    "precision": 1.0,
+    "correct_output_rate": 0.5
+  },
+  "4046": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 2,
+    "top3": 2,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 1,
+    "wrong_accepted": 0,
+    "precision": 1.0,
+    "correct_output_rate": 0.5
+  },
+  "known_negatives": {
+    "total": 32,
+    "accepted": 0,
+    "labels": [
+      "0021",
+      "0921",
+      "1307",
+      "1395",
+      "2732",
+      "2961",
+      "3213",
+      "3429",
+      "3441",
+      "3735",
+      "4270",
+      "4691",
+      "5574",
+      "5800",
+      "5912",
+      "6127"
+    ]
+  }
+}

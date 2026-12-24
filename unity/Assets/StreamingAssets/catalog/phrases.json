@@ -1,0 +1,337 @@
+{
+  "schema_version": "0.3.0",
+  "source": "Siyuan Jing, NationalCSL-DP v3, https://doi.org/10.6084/m9.figshare.27261843.v3",
+  "sign_language": "国家通用手语",
+  "records": [
+    {
+      "id": "phrase-001",
+      "term": "热水",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "6596"
+      ],
+      "glosses": [
+        "热水"
+      ],
+      "note": "双掌从腹前上移，再用食指轻触下唇",
+      "gloss": "热水",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/6596.mp4",
+      "signer": "04",
+      "recognition_id": "",
+      "frames": 15,
+      "sha256": "b6382f03cef2593bbec63d0350917c9b95524f81f16cb395eaafd82b60d3e19f"
+    },
+    {
+      "id": "phrase-002",
+      "term": "热爱",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "0703"
+      ],
+      "glosses": [
+        "热爱"
+      ],
+      "note": "双掌从腹前上移，再轻抚另一手的拇指",
+      "gloss": "热爱",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/0703.mp4",
+      "signer": "01",
+      "recognition_id": "",
+      "frames": 17,
+      "sha256": "2d904ebbb136ab3e3d0fc1640d18d75c3dda9017066a745bec8fead00160522c"
+    },
+    {
+      "id": "phrase-003",
+      "term": "疼爱",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "0956"
+      ],
+      "glosses": [
+        "疼爱"
+      ],
+      "note": "先在手背做提捏动作，再轻抚拇指",
+      "gloss": "疼爱",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/0956.mp4",
+      "signer": "01",
+      "recognition_id": "",
+      "frames": 22,
+      "sha256": "7e64928c2e0e3bf21e45f21da7b035f5bd105c875152c243f6355bade0e97718"
+    },
+    {
+      "id": "phrase-004",
+      "term": "是不是",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "2384"
+      ],
+      "glosses": [
+        "是否"
+      ],
+      "note": "食指和中指相叠左右晃，配合疑问表情",
+      "gloss": "是否",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/2384.mp4",
+      "signer": "06",
+      "recognition_id": "",
+      "frames": 15,
+      "sha256": "32f3c620b8d709314dfbc9b1fb67369f9259eb2749f52733dd80d71ca534733e"
+    },
+    {
+      "id": "phrase-005",
+      "term": "水笔",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "5482"
+      ],
+      "glosses": [
+        "水笔"
+      ],
+      "note": "先用食指轻触下唇，再做握笔书写的动作",
+      "gloss": "水笔",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/5482.mp4",
+      "signer": "07",
+      "recognition_id": "",
+      "frames": 15,
+      "sha256": "64a0c8936d5ee97ad14be84d55cacdbbde54ff254e9134d09d3dcc922841bcec"
+    },
+    {
+      "id": "phrase-006",
+      "term": "药水",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "6323"
+      ],
+      "glosses": [
+        "药水"
+      ],
+      "note": "先做药的手势，再用食指轻触下唇",
+      "gloss": "药水",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/6323.mp4",
+      "signer": "04",
+      "recognition_id": "",
+      "frames": 12,
+      "sha256": "29623e15a5d092c48c32186f68a39ade5df8706bd6b18df1ed89f7bd20704cd9"
+    },
+    {
+      "id": "phrase-007",
+      "term": "二手市场",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "2802"
+      ],
+      "glosses": [
+        "跳蚤市场"
+      ],
+      "note": "先比二，再拍手背，双手指尖朝下向前移",
+      "gloss": "跳蚤市场",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/2802.mp4",
+      "signer": "01",
+      "recognition_id": "",
+      "frames": 27,
+      "sha256": "9e335e8ca38c948b15c487f196478b7fccfaab2616c629c2b770bdc695a1d93a"
+    },
+    {
+      "id": "phrase-008",
+      "term": "想念",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "3330"
+      ],
+      "glosses": [
+        "想念"
+      ],
+      "note": "食指在太阳穴旁绕圈，再用手掌拍一下前额",
+      "gloss": "想念",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/3330.mp4",
+      "signer": "07",
+      "recognition_id": "",
+      "frames": 15,
+      "sha256": "01550ee5496f27be5e69bd38fd6587854f7c3819fb7cd3d4bfebbbed2422cfd1"
+    },
+    {
+      "id": "phrase-009",
+      "term": "回到家",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "2940"
+      ],
+      "glosses": [
+        "回家1-2"
+      ],
+      "note": "伸拇指和小指向内收，再搭屋顶，表示已到家",
+      "gloss": "回家",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/2940.mp4",
+      "signer": "07",
+      "recognition_id": "",
+      "frames": 15,
+      "sha256": "18b49821eef97eec4069fc09ff63306c7ace83fe4e440a100ced8e2379d1be41"
+    },
+    {
+      "id": "phrase-010",
+      "term": "没有关联",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "3423"
+      ],
+      "glosses": [
+        "没关系2-1"
+      ],
+      "note": "双手套环后拉开一次，表示人或事没有关联",
+      "gloss": "没关系",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/3423.mp4",
+      "signer": "01",
+      "recognition_id": "",
+      "frames": 17,
+      "sha256": "99098c01bfe09cd55035061ffc5c175ed744aee454ffc89fb2aadc36b2907d0a"
+    },
+    {
+      "id": "phrase-011",
+      "term": "哪些",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "0858"
+      ],
+      "glosses": [
+        "哪些1-1"
+      ],
+      "note": "先用食指向下分处点指，再竖起食指左右晃动",
+      "gloss": "哪些",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/0858.mp4",
+      "signer": "07",
+      "recognition_id": "",
+      "frames": 15,
+      "sha256": "90388387b3997d2ae2ca31e219ad6e56ebe202a505d48c3a789d98b7d9fae003"
+    },
+    {
+      "id": "phrase-012",
+      "term": "哪几个",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "1919"
+      ],
+      "glosses": [
+        "哪些1-2"
+      ],
+      "note": "先竖起食指左右晃动，再掌心向内张开五指交替点动",
+      "gloss": "哪些",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/1919.mp4",
+      "signer": "05",
+      "recognition_id": "",
+      "frames": 15,
+      "sha256": "fcae2bfeac06eade337b9adf3f2703fb20660e949e550250cd019c988a8bfa0b"
+    },
+    {
+      "id": "phrase-013",
+      "term": "谁",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "5637"
+      ],
+      "glosses": [
+        "谁"
+      ],
+      "note": "用食指绕脸一圈，再竖起食指左右轻晃",
+      "gloss": "谁",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/5637.mp4",
+      "signer": "01",
+      "recognition_id": "",
+      "frames": 22,
+      "sha256": "6019381528b36fd1f8ac423cc8df284178a996bd0a769480a2501af429cb2866"
+    },
+    {
+      "id": "phrase-014",
+      "term": "为什么",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "3492"
+      ],
+      "glosses": [
+        "为什么"
+      ],
+      "note": "伸出拇指和食指，食指朝前，左右转动手腕",
+      "gloss": "为什么",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/3492.mp4",
+      "signer": "07",
+      "recognition_id": "",
+      "frames": 12,
+      "sha256": "bcf50802d80f7812f439cc6b9092b1a9b29fc29254dca2ca59b0ca030e254a0b"
+    },
+    {
+      "id": "phrase-015",
+      "term": "怎样",
+      "category": "补充短语",
+      "kind": "exact",
+      "clips": [
+        "4525"
+      ],
+      "glosses": [
+        "怎样"
+      ],
+      "note": "双手拇指与食指成直角，在脸颊两侧交替上下动，再掌心向上向两侧分开",
+      "gloss": "怎样",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/Phrases/4525.mp4",
+      "signer": "07",
+      "recognition_id": "",
+      "frames": 20,
+      "sha256": "8ad9e83cef8a11da489cd3e5b3728e24a0d454a5f9cfff3a83ebcb0ef1cf7d60"
+    }
+  ]
+}

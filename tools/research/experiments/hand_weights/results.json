@@ -1,0 +1,387 @@
+{
+  "recognizer": "01d08173dccb1f76df42bb347550fb469d26e24b627096bdab1a978cc022f49f",
+  "models": {
+    "scales_034.npy": {
+      "sha256": "8f9c0cb0000ba37999328af66507f911ea9856b6bab65ec83fa57055120c9ca3",
+      "totals": {
+        "top1": 1659,
+        "correct": 1194,
+        "wrong": 4,
+        "background": 45,
+        "negative": 0,
+        "original": 8,
+        "joined": 65,
+        "join_wrong": 0,
+        "false_greeting": 0,
+        "pseudo_unknown": 155
+      },
+      "folds": [
+        {
+          "person": 1,
+          "top1": 219,
+          "correct": 163,
+          "wrong": 0,
+          "background": 3,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 2,
+          "top1": 206,
+          "correct": 150,
+          "wrong": 0,
+          "background": 3,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 3,
+          "top1": 204,
+          "correct": 134,
+          "wrong": 0,
+          "background": 7,
+          "negative": 0,
+          "original": 1,
+          "joined": 0,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 4,
+          "top1": 204,
+          "correct": 145,
+          "wrong": 2,
+          "background": 5,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {
+            "1779": "5051",
+            "6418": "2386"
+          }
+        },
+        {
+          "person": 5,
+          "top1": 211,
+          "correct": 157,
+          "wrong": 1,
+          "background": 5,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {
+            "5373": "2498"
+          }
+        },
+        {
+          "person": 6,
+          "top1": 202,
+          "correct": 151,
+          "wrong": 0,
+          "background": 6,
+          "negative": 0,
+          "original": 1,
+          "joined": 5,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 7,
+          "top1": 220,
+          "correct": 157,
+          "wrong": 0,
+          "background": 8,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 8,
+          "top1": 193,
+          "correct": 137,
+          "wrong": 1,
+          "background": 8,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {
+            "5051": "1779"
+          }
+        }
+      ]
+    },
+    "scales_54.npy": {
+      "sha256": "93d3cf3fec3a4430be3bcf7a0aff36b9ae26c372664000257bf851e934735fe8",
+      "totals": {
+        "top1": 1665,
+        "correct": 1203,
+        "wrong": 4,
+        "background": 41,
+        "negative": 0,
+        "original": 8,
+        "joined": 66,
+        "join_wrong": 0,
+        "false_greeting": 0,
+        "pseudo_unknown": 156
+      },
+      "folds": [
+        {
+          "person": 1,
+          "top1": 220,
+          "correct": 163,
+          "wrong": 1,
+          "background": 2,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {
+            "6149": "2659"
+          }
+        },
+        {
+          "person": 2,
+          "top1": 208,
+          "correct": 154,
+          "wrong": 0,
+          "background": 2,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 3,
+          "top1": 206,
+          "correct": 135,
+          "wrong": 0,
+          "background": 7,
+          "negative": 0,
+          "original": 1,
+          "joined": 1,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 4,
+          "top1": 206,
+          "correct": 148,
+          "wrong": 2,
+          "background": 6,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {
+            "1779": "5051",
+            "6418": "2386"
+          }
+        },
+        {
+          "person": 5,
+          "top1": 212,
+          "correct": 155,
+          "wrong": 0,
+          "background": 4,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 6,
+          "top1": 201,
+          "correct": 153,
+          "wrong": 0,
+          "background": 5,
+          "negative": 0,
+          "original": 1,
+          "joined": 5,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 7,
+          "top1": 219,
+          "correct": 158,
+          "wrong": 0,
+          "background": 8,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 8,
+          "top1": 193,
+          "correct": 137,
+          "wrong": 1,
+          "background": 7,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {
+            "5051": "1779"
+          }
+        }
+      ]
+    },
+    "scales_74.npy": {
+      "sha256": "38290d239558d186749b86fa7d206f306058bf1bac1e00d282bff87b70b76130",
+      "totals": {
+        "top1": 1664,
+        "correct": 1198,
+        "wrong": 3,
+        "background": 42,
+        "negative": 0,
+        "original": 8,
+        "joined": 66,
+        "join_wrong": 0,
+        "false_greeting": 0,
+        "pseudo_unknown": 149
+      },
+      "folds": [
+        {
+          "person": 1,
+          "top1": 219,
+          "correct": 163,
+          "wrong": 0,
+          "background": 3,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 2,
+          "top1": 209,
+          "correct": 152,
+          "wrong": 0,
+          "background": 2,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 3,
+          "top1": 206,
+          "correct": 136,
+          "wrong": 0,
+          "background": 7,
+          "negative": 0,
+          "original": 1,
+          "joined": 1,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 4,
+          "top1": 204,
+          "correct": 148,
+          "wrong": 2,
+          "background": 5,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {
+            "1779": "5051",
+            "6418": "2386"
+          }
+        },
+        {
+          "person": 5,
+          "top1": 211,
+          "correct": 154,
+          "wrong": 0,
+          "background": 4,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 6,
+          "top1": 203,
+          "correct": 152,
+          "wrong": 0,
+          "background": 5,
+          "negative": 0,
+          "original": 1,
+          "joined": 5,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 7,
+          "top1": 219,
+          "correct": 156,
+          "wrong": 0,
+          "background": 8,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {}
+        },
+        {
+          "person": 8,
+          "top1": 193,
+          "correct": 137,
+          "wrong": 1,
+          "background": 8,
+          "negative": 0,
+          "original": 1,
+          "joined": 10,
+          "join_wrong": 0,
+          "false_greeting": 0,
+          "errors": {
+            "5051": "1779"
+          }
+        }
+      ]
+    }
+  }
+}

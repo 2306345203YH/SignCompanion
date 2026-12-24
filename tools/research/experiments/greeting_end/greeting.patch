@@ -1,0 +1,55 @@
+--- a/unity/Assets/Scripts/SignRecognizer.cs
++++ b/unity/Assets/Scripts/SignRecognizer.cs
+@@ -155,7 +155,7 @@
+         }
+     }
+ 
+-    internal float[] Features() => Features(out _);
++    internal float[] Features() => Features(out _, out _);
+ 
+     // Estimate one camera roll for the whole gesture. Do not straighten individual
+     // frames: that would erase shoulder motion. Work on copies so replay is idempotent.
+@@ -194,8 +194,9 @@
+         return aligned;
+     }
+ 
+-    float[] Features(out int handFrames)
+-    {
++    float[] Features(out int handFrames, out bool raisedThumb)
++    {
++        raisedThumb = false;
+         handFrames = 0;
+         int n = frames.Count;
+         if (n < 4) return null;
+@@ -230,6 +231,12 @@
+         for (int i = first; i <= last; i++)
+         {
+             MatchHands(aligned[i], i, center[1], scale, tracks);
++            // Check the final handshape on observed frames before interpolation.
++            // Tip 4 is relative to the wrist. Up is negative in image coordinates.
++            if (2 * (i - first) >= last - first)
++                for (int side = 0; side < 2; side++)
++                    if (tracks[side][i] != null && tracks[side][i][4*3+1] <= -.25f)
++                        raisedThumb = true;
+             if (tracks[0][i] != null || tracks[1][i] != null) handFrames++;
+         }
+         if (handFrames == 0) return null;
+@@ -307,7 +314,7 @@
+         Comparison=Array.Empty<string>();
+         score = gap = nearest = 0;
+         top = Array.Empty<string>();
+-        float[] feature = Features(out int handFrames);
++        float[] feature = Features(out int handFrames, out bool raisedThumb);
+         if (feature == null) return null;
+         nearest = float.MaxValue;
+         var logits = new double[labels.Length];
+@@ -332,7 +339,8 @@
+         score = Math.Max(0, Math.Min(1, (float)logits[k]));
+         gap = (float)(logits[k]-logits[k-1]);
+         if (handFrames < 2 || nearest > maxDistance || score < minScore) return null;
+-        if (gap >= minGap && logits[k] - .5 * logits[k-1] >= .32) return top[0];
++        if (gap >= minGap && logits[k] - .5 * logits[k-1] >= .32)
++            return top[0] == "9001" && !raisedThumb ? null : top[0];
+         // A close third choice weakens the evidence for showing just the first two.
+         if (logits[k-1] >= .15 && logits[k]+logits[k-1]-logits[k-2] >= .41)
+             Comparison=new[] { top[0],top[1] };

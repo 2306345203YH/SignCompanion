@@ -1,0 +1,104 @@
+{
+  "people": [
+    9,
+    10
+  ],
+  "known": 472,
+  "outside": 200,
+  "frames_per_mode": 12477,
+  "sha256": "5b8ac734fb2ef224f27573f04041fe78a464a7d0dd1b1ffe9b137f2c60ea08dc",
+  "044": {
+    "classifier": "a2df4aaf0522ddc7126acbda9fa263d63720b464203dda5da10f92a7c7997a01",
+    "model": "90e688f5d2798b90adf95f1c1bd962e9fab0267bece176e796d1ddfe5d156d0f",
+    "normal": {
+      "correct": 312,
+      "wrong": 2,
+      "retry": 158,
+      "outside": 8,
+      "errors": [
+        "9/0831>5504",
+        "9/1925>5742"
+      ]
+    },
+    "mirror": {
+      "correct": 68,
+      "wrong": 7,
+      "retry": 397,
+      "outside": 1,
+      "errors": [
+        "9/0396>6264",
+        "9/3993>6254",
+        "10/3299>3645",
+        "10/4466>2187",
+        "10/5610>0317",
+        "10/6254>3993",
+        "10/2133>6264"
+      ]
+    },
+    "tilt_right": {
+      "correct": 319,
+      "wrong": 1,
+      "retry": 152,
+      "outside": 6,
+      "errors": [
+        "9/1925>5742"
+      ]
+    },
+    "tilt_left": {
+      "correct": 306,
+      "wrong": 2,
+      "retry": 164,
+      "outside": 6,
+      "errors": [
+        "9/1925>5742",
+        "9/5610>0317"
+      ]
+    }
+  },
+  "045": {
+    "classifier": "93e15bd15ac8d986ce9e98403eab69fd3f136f29b91b4405a7f914e7d0c89a93",
+    "model": "5a13c8fba369684e388bf40d84da80d93da15d2d36c322d7a164411a8b79e0f4",
+    "normal": {
+      "correct": 314,
+      "wrong": 2,
+      "retry": 156,
+      "outside": 8,
+      "errors": [
+        "9/0831>5504",
+        "9/1925>5742"
+      ]
+    },
+    "mirror": {
+      "correct": 68,
+      "wrong": 5,
+      "retry": 399,
+      "outside": 1,
+      "errors": [
+        "9/0396>6264",
+        "10/4466>2187",
+        "10/5610>0317",
+        "10/6254>3993",
+        "10/2133>6264"
+      ]
+    },
+    "tilt_right": {
+      "correct": 317,
+      "wrong": 1,
+      "retry": 154,
+      "outside": 6,
+      "errors": [
+        "9/1925>5742"
+      ]
+    },
+    "tilt_left": {
+      "correct": 306,
+      "wrong": 2,
+      "retry": 164,
+      "outside": 6,
+      "errors": [
+        "9/1925>5742",
+        "9/5610>0317"
+      ]
+    }
+  }
+}

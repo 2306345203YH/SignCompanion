@@ -1,0 +1,86 @@
+{
+  "source": "65ae533a27eb6b65307e0ca59787b577da247b6c5cc3d5755653b963bca60341",
+  "model": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+  "people": [
+    9,
+    10
+  ],
+  "folds": [
+    "3adddb2d50ad9dd7335d11e3e24ce5333188e832c5cda69b87cb00fc044ce035",
+    "75f8df47283e1759747e3791dcb34b3b2fbf5b1b9a57dc5afc752152b8374077",
+    "2fa11d477badb8b6a5374261672bdd14fa5f058afc644315c3ba15b622fdb58a",
+    "d0d5d016262fc09d895198b28788278c434b21ac4b8dcc555e8f8fd055b00c4b",
+    "1ab23aaa935d4be598bdc450cfcffe800a6eb625e20d2411c68a3456001aff17",
+    "2b9513a262c3b09cd4474e005f2fa42d8fb29a93131f0914e37a01622f9c0327",
+    "0c84b5d1c6690ffe651492bcd16e56691fd31309833763bf97f7fefae90edf1e",
+    "6533a007a8e1de645b4ed4a417719d078e0ceed861d7a9765c25abee8ee4a065"
+  ],
+  "groups": {
+    "blind_033": {
+      "total": 400,
+      "direct": 12,
+      "direct_hit": 0,
+      "pair": 11,
+      "pair_hit": 0,
+      "single": 1,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 376
+    },
+    "contrast": {
+      "total": 32,
+      "direct": 0,
+      "direct_hit": 0,
+      "pair": 1,
+      "pair_hit": 0,
+      "single": 1,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 30
+    },
+    "greeting": {
+      "total": 2,
+      "direct": 1,
+      "direct_hit": 1,
+      "pair": 0,
+      "pair_hit": 0,
+      "single": 0,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 1
+    },
+    "isolated": {
+      "total": 472,
+      "direct": 312,
+      "direct_hit": 311,
+      "pair": 44,
+      "pair_hit": 44,
+      "single": 5,
+      "single_hit": 5,
+      "partial": 0,
+      "retry": 111
+    },
+    "novel_031": {
+      "total": 100,
+      "direct": 3,
+      "direct_hit": 0,
+      "pair": 3,
+      "pair_hit": 0,
+      "single": 0,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 94
+    },
+    "unseen": {
+      "total": 100,
+      "direct": 2,
+      "direct_hit": 0,
+      "pair": 3,
+      "pair_hit": 0,
+      "single": 0,
+      "single_hit": 0,
+      "partial": 0,
+      "retry": 95
+    }
+  }
+}

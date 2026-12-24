@@ -1,0 +1,793 @@
+[
+  {
+    "correct": 1159,
+    "wrong": 5,
+    "unknown": 141,
+    "negative": 0,
+    "greeting": 8,
+    "key": "baseline",
+    "runner": 0.5,
+    "alpha": 0,
+    "cutoff": 0.32,
+    "by_signer": {
+      "1": {
+        "correct": 158,
+        "wrong": 1,
+        "unknown": 21,
+        "negative": 0,
+        "greeting": 1
+      },
+      "2": {
+        "correct": 148,
+        "wrong": 0,
+        "unknown": 16,
+        "negative": 0,
+        "greeting": 1
+      },
+      "3": {
+        "correct": 128,
+        "wrong": 0,
+        "unknown": 12,
+        "negative": 0,
+        "greeting": 1
+      },
+      "4": {
+        "correct": 139,
+        "wrong": 2,
+        "unknown": 23,
+        "negative": 0,
+        "greeting": 1
+      },
+      "5": {
+        "correct": 153,
+        "wrong": 1,
+        "unknown": 23,
+        "negative": 0,
+        "greeting": 1
+      },
+      "6": {
+        "correct": 149,
+        "wrong": 0,
+        "unknown": 18,
+        "negative": 0,
+        "greeting": 1
+      },
+      "7": {
+        "correct": 153,
+        "wrong": 0,
+        "unknown": 13,
+        "negative": 0,
+        "greeting": 1
+      },
+      "8": {
+        "correct": 131,
+        "wrong": 1,
+        "unknown": 15,
+        "negative": 0,
+        "greeting": 1
+      }
+    },
+    "by_word": {
+      "1925": {
+        "correct": 2,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "2092": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 6,
+        "negative": 0,
+        "greeting": 0
+      },
+      "1325": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 7,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5742": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "4046": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 0,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5094": {
+        "correct": 8,
+        "wrong": 0,
+        "unknown": 7,
+        "negative": 0,
+        "greeting": 0
+      }
+    }
+  },
+  {
+    "correct": 1197,
+    "wrong": 5,
+    "unknown": 140,
+    "negative": 0,
+    "greeting": 8,
+    "key": "rawinnorm3",
+    "runner": 0.75,
+    "alpha": 0.2,
+    "cutoff": 0.017,
+    "by_signer": {
+      "1": {
+        "correct": 160,
+        "wrong": 0,
+        "unknown": 24,
+        "negative": 0,
+        "greeting": 1
+      },
+      "2": {
+        "correct": 158,
+        "wrong": 0,
+        "unknown": 16,
+        "negative": 0,
+        "greeting": 1
+      },
+      "3": {
+        "correct": 135,
+        "wrong": 1,
+        "unknown": 12,
+        "negative": 0,
+        "greeting": 1
+      },
+      "4": {
+        "correct": 146,
+        "wrong": 3,
+        "unknown": 24,
+        "negative": 0,
+        "greeting": 1
+      },
+      "5": {
+        "correct": 155,
+        "wrong": 0,
+        "unknown": 20,
+        "negative": 0,
+        "greeting": 1
+      },
+      "6": {
+        "correct": 153,
+        "wrong": 0,
+        "unknown": 17,
+        "negative": 0,
+        "greeting": 1
+      },
+      "7": {
+        "correct": 155,
+        "wrong": 0,
+        "unknown": 13,
+        "negative": 0,
+        "greeting": 1
+      },
+      "8": {
+        "correct": 135,
+        "wrong": 1,
+        "unknown": 14,
+        "negative": 0,
+        "greeting": 1
+      }
+    },
+    "by_word": {
+      "1925": {
+        "correct": 2,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "2092": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 5,
+        "negative": 0,
+        "greeting": 0
+      },
+      "1325": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 7,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5742": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "4046": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 0,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5094": {
+        "correct": 8,
+        "wrong": 0,
+        "unknown": 5,
+        "negative": 0,
+        "greeting": 0
+      }
+    }
+  },
+  {
+    "correct": 1217,
+    "wrong": 5,
+    "unknown": 140,
+    "negative": 0,
+    "greeting": 8,
+    "key": "raw3_relativeMin",
+    "runner": 0.5,
+    "alpha": 0.25,
+    "cutoff": 0,
+    "by_signer": {
+      "1": {
+        "correct": 167,
+        "wrong": 0,
+        "unknown": 25,
+        "negative": 0,
+        "greeting": 1
+      },
+      "2": {
+        "correct": 161,
+        "wrong": 0,
+        "unknown": 18,
+        "negative": 0,
+        "greeting": 1
+      },
+      "3": {
+        "correct": 136,
+        "wrong": 0,
+        "unknown": 11,
+        "negative": 0,
+        "greeting": 1
+      },
+      "4": {
+        "correct": 146,
+        "wrong": 4,
+        "unknown": 21,
+        "negative": 0,
+        "greeting": 1
+      },
+      "5": {
+        "correct": 157,
+        "wrong": 0,
+        "unknown": 17,
+        "negative": 0,
+        "greeting": 1
+      },
+      "6": {
+        "correct": 158,
+        "wrong": 0,
+        "unknown": 21,
+        "negative": 0,
+        "greeting": 1
+      },
+      "7": {
+        "correct": 162,
+        "wrong": 0,
+        "unknown": 13,
+        "negative": 0,
+        "greeting": 1
+      },
+      "8": {
+        "correct": 130,
+        "wrong": 1,
+        "unknown": 14,
+        "negative": 0,
+        "greeting": 1
+      }
+    },
+    "by_word": {
+      "1925": {
+        "correct": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "2092": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 4,
+        "negative": 0,
+        "greeting": 0
+      },
+      "1325": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 7,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5742": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "4046": {
+        "correct": 2,
+        "wrong": 0,
+        "unknown": 0,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5094": {
+        "correct": 8,
+        "wrong": 0,
+        "unknown": 5,
+        "negative": 0,
+        "greeting": 0
+      }
+    }
+  },
+  {
+    "correct": 1202,
+    "wrong": 4,
+    "unknown": 132,
+    "negative": 0,
+    "greeting": 8,
+    "key": "raw3_relativeMin",
+    "runner": 0.5,
+    "alpha": 0.25,
+    "cutoff": 0.005,
+    "by_signer": {
+      "1": {
+        "correct": 164,
+        "wrong": 0,
+        "unknown": 24,
+        "negative": 0,
+        "greeting": 1
+      },
+      "2": {
+        "correct": 157,
+        "wrong": 0,
+        "unknown": 17,
+        "negative": 0,
+        "greeting": 1
+      },
+      "3": {
+        "correct": 134,
+        "wrong": 0,
+        "unknown": 10,
+        "negative": 0,
+        "greeting": 1
+      },
+      "4": {
+        "correct": 144,
+        "wrong": 3,
+        "unknown": 21,
+        "negative": 0,
+        "greeting": 1
+      },
+      "5": {
+        "correct": 156,
+        "wrong": 0,
+        "unknown": 16,
+        "negative": 0,
+        "greeting": 1
+      },
+      "6": {
+        "correct": 156,
+        "wrong": 0,
+        "unknown": 19,
+        "negative": 0,
+        "greeting": 1
+      },
+      "7": {
+        "correct": 161,
+        "wrong": 0,
+        "unknown": 12,
+        "negative": 0,
+        "greeting": 1
+      },
+      "8": {
+        "correct": 130,
+        "wrong": 1,
+        "unknown": 13,
+        "negative": 0,
+        "greeting": 1
+      }
+    },
+    "by_word": {
+      "1925": {
+        "correct": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "2092": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 4,
+        "negative": 0,
+        "greeting": 0
+      },
+      "1325": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 7,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5742": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "4046": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 0,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5094": {
+        "correct": 8,
+        "wrong": 0,
+        "unknown": 5,
+        "negative": 0,
+        "greeting": 0
+      }
+    }
+  },
+  {
+    "correct": 1190,
+    "wrong": 4,
+    "unknown": 124,
+    "negative": 0,
+    "greeting": 8,
+    "key": "raw3_relativeMin",
+    "runner": 0.5,
+    "alpha": 0.25,
+    "cutoff": 0.01,
+    "by_signer": {
+      "1": {
+        "correct": 160,
+        "wrong": 0,
+        "unknown": 21,
+        "negative": 0,
+        "greeting": 1
+      },
+      "2": {
+        "correct": 155,
+        "wrong": 0,
+        "unknown": 17,
+        "negative": 0,
+        "greeting": 1
+      },
+      "3": {
+        "correct": 133,
+        "wrong": 0,
+        "unknown": 9,
+        "negative": 0,
+        "greeting": 1
+      },
+      "4": {
+        "correct": 144,
+        "wrong": 3,
+        "unknown": 19,
+        "negative": 0,
+        "greeting": 1
+      },
+      "5": {
+        "correct": 155,
+        "wrong": 0,
+        "unknown": 16,
+        "negative": 0,
+        "greeting": 1
+      },
+      "6": {
+        "correct": 154,
+        "wrong": 0,
+        "unknown": 18,
+        "negative": 0,
+        "greeting": 1
+      },
+      "7": {
+        "correct": 160,
+        "wrong": 0,
+        "unknown": 12,
+        "negative": 0,
+        "greeting": 1
+      },
+      "8": {
+        "correct": 129,
+        "wrong": 1,
+        "unknown": 12,
+        "negative": 0,
+        "greeting": 1
+      }
+    },
+    "by_word": {
+      "1925": {
+        "correct": 3,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "2092": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 4,
+        "negative": 0,
+        "greeting": 0
+      },
+      "1325": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 7,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5742": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "4046": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 0,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5094": {
+        "correct": 8,
+        "wrong": 0,
+        "unknown": 5,
+        "negative": 0,
+        "greeting": 0
+      }
+    }
+  },
+  {
+    "correct": 1211,
+    "wrong": 5,
+    "unknown": 133,
+    "negative": 0,
+    "greeting": 8,
+    "key": "raw5_relativeMin",
+    "runner": 0.75,
+    "alpha": 0.3,
+    "cutoff": -0.125,
+    "by_signer": {
+      "1": {
+        "correct": 161,
+        "wrong": 0,
+        "unknown": 22,
+        "negative": 0,
+        "greeting": 1
+      },
+      "2": {
+        "correct": 159,
+        "wrong": 0,
+        "unknown": 16,
+        "negative": 0,
+        "greeting": 1
+      },
+      "3": {
+        "correct": 139,
+        "wrong": 0,
+        "unknown": 12,
+        "negative": 0,
+        "greeting": 1
+      },
+      "4": {
+        "correct": 146,
+        "wrong": 3,
+        "unknown": 21,
+        "negative": 0,
+        "greeting": 1
+      },
+      "5": {
+        "correct": 154,
+        "wrong": 0,
+        "unknown": 17,
+        "negative": 0,
+        "greeting": 1
+      },
+      "6": {
+        "correct": 157,
+        "wrong": 0,
+        "unknown": 18,
+        "negative": 0,
+        "greeting": 1
+      },
+      "7": {
+        "correct": 160,
+        "wrong": 1,
+        "unknown": 13,
+        "negative": 0,
+        "greeting": 1
+      },
+      "8": {
+        "correct": 135,
+        "wrong": 1,
+        "unknown": 14,
+        "negative": 0,
+        "greeting": 1
+      }
+    },
+    "by_word": {
+      "1925": {
+        "correct": 2,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "2092": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 4,
+        "negative": 0,
+        "greeting": 0
+      },
+      "1325": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 7,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5742": {
+        "correct": 5,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "4046": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 0,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5094": {
+        "correct": 8,
+        "wrong": 0,
+        "unknown": 5,
+        "negative": 0,
+        "greeting": 0
+      }
+    }
+  },
+  {
+    "correct": 1200,
+    "wrong": 4,
+    "unknown": 133,
+    "negative": 0,
+    "greeting": 8,
+    "key": "weighted5_pair",
+    "runner": 1.0,
+    "alpha": 0.3,
+    "cutoff": -0.1,
+    "by_signer": {
+      "1": {
+        "correct": 161,
+        "wrong": 0,
+        "unknown": 19,
+        "negative": 0,
+        "greeting": 1
+      },
+      "2": {
+        "correct": 158,
+        "wrong": 0,
+        "unknown": 15,
+        "negative": 0,
+        "greeting": 1
+      },
+      "3": {
+        "correct": 136,
+        "wrong": 1,
+        "unknown": 9,
+        "negative": 0,
+        "greeting": 1
+      },
+      "4": {
+        "correct": 145,
+        "wrong": 2,
+        "unknown": 22,
+        "negative": 0,
+        "greeting": 1
+      },
+      "5": {
+        "correct": 152,
+        "wrong": 1,
+        "unknown": 21,
+        "negative": 0,
+        "greeting": 1
+      },
+      "6": {
+        "correct": 154,
+        "wrong": 0,
+        "unknown": 17,
+        "negative": 0,
+        "greeting": 1
+      },
+      "7": {
+        "correct": 161,
+        "wrong": 0,
+        "unknown": 15,
+        "negative": 0,
+        "greeting": 1
+      },
+      "8": {
+        "correct": 133,
+        "wrong": 0,
+        "unknown": 15,
+        "negative": 0,
+        "greeting": 1
+      }
+    },
+    "by_word": {
+      "1925": {
+        "correct": 2,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "2092": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 4,
+        "negative": 0,
+        "greeting": 0
+      },
+      "1325": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 7,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5742": {
+        "correct": 4,
+        "wrong": 0,
+        "unknown": 1,
+        "negative": 0,
+        "greeting": 0
+      },
+      "4046": {
+        "correct": 1,
+        "wrong": 0,
+        "unknown": 0,
+        "negative": 0,
+        "greeting": 0
+      },
+      "5094": {
+        "correct": 8,
+        "wrong": 0,
+        "unknown": 5,
+        "negative": 0,
+        "greeting": 0
+      }
+    }
+  }
+]

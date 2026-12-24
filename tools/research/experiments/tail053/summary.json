@@ -1,0 +1,127 @@
+{
+  "before": "603a56bcd7ac0c645e76d3b2416c3b86d83bd7dc3cad3d504e66bae7fcd0ac3d",
+  "after": "727cc3e7c7a670746ad277db629b27c7d6165ef696b103099328210d61a9e631",
+  "model": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+  "catalog": "473e7cc367717e3135adfa1c711658cb6f86faf8aa2761d5283b953b8b1296dc",
+  "tail": {
+    "control": {
+      "n": 40,
+      "local_0109": 1,
+      "direct_4910": 1
+    },
+    "什么": {
+      "n": 19,
+      "local_0109": 12
+    },
+    "哪里": {
+      "n": 4
+    },
+    "是": {
+      "n": 7,
+      "local_0198": 2,
+      "suggestion_3439": 1
+    },
+    "能": {
+      "n": 3,
+      "local_2498": 1
+    },
+    "可以": {
+      "n": 7,
+      "local_2498": 4
+    }
+  },
+  "word": {
+    "matched": 20,
+    "wrong": 0,
+    "direct": 0
+  },
+  "sentence": {
+    "matched": 19,
+    "wrong": 0,
+    "direct": 0
+  },
+  "frames": {
+    "motion": {
+      "n": 38877,
+      "different_primary": 0,
+      "local": {
+        "2498": 14,
+        "0109": 22
+      },
+      "inputs": "d3514995627d7a4acb885fdead0dc7c89f55e5b0d4d6553166d2d6d52261f3c1"
+    },
+    "development": {
+      "n": 7598,
+      "different_primary": 0,
+      "local": {
+        "0109": 2
+      },
+      "inputs": "0d7dd670bca1af78b521e778f3d4342cc9b0c2799ad93b8f7e8dfaac855ee6ed"
+    },
+    "held": {
+      "n": 1106,
+      "different_primary": 0,
+      "local": {},
+      "inputs": "22845767bea86a0895b275febe637f5661c6b0be8d5126cacba6b74dd2963ade"
+    }
+  },
+  "greetings": {
+    "reference": "911d36beefd332757ce3116e9e42076bdb1734231a632c6896eaacae3453034c",
+    "current": "916bd75d86b0356c9a1e076046b6a2d14c155d71cf2d4e32d6e05d14cea5e380",
+    "count": 450,
+    "changed": [
+      {
+        "number": "dev-00409",
+        "kind": "you",
+        "fps": 24,
+        "source": {
+          "width": 1920,
+          "height": 1080,
+          "frames": 141,
+          "seconds": 4.7
+        },
+        "input_sha256": "8d15af86ba6973ab95d9ee79d9b19debaa450f57098eb9944ab1a8aa4f02580a",
+        "before": {
+          "n": 87,
+          "good": 87,
+          "detected": 46,
+          "predict": null,
+          "score": 0.21555094,
+          "retry": "动作未确定，请完整做一次并放下双手",
+          "Comparison": [],
+          "GreetingTerm": null,
+          "PartialGreeting": false,
+          "Suggestion": null,
+          "top": [
+            "5421",
+            "5094",
+            "4904"
+          ]
+        },
+        "after": {
+          "n": 87,
+          "good": 87,
+          "detected": 46,
+          "predict": null,
+          "score": 0.21555094,
+          "retry": "仅识别到相似片段，请对照示范",
+          "Comparison": [],
+          "GreetingTerm": null,
+          "PartialGreeting": false,
+          "Suggestion": null,
+          "top": [
+            "5421",
+            "5094",
+            "4904"
+          ]
+        }
+      }
+    ]
+  },
+  "checksums": {
+    "windows.jsonl": "c161f4e0fcfb8a1726185e2d053ff11a2028d8baef14e03455f2fc46fcb749da",
+    "partial.csv": "a84a7e943baa882457dc367a93225b273278ed4db55c5ef3f632dd400dbce75c",
+    "scenes.json": "fc6aa8408adf6756ca7f2e580fba618bd2b50c79647f74ab815efc3117f234c0",
+    "pixels.json": "24e87567a2df52c6e435487e72d629e1e13b03f6fdf96c8044f7be0add52c2a2"
+  }
+}

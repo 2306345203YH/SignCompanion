@@ -1,0 +1,56 @@
+--- a/unity/Assets/Scripts/SignRecognizer.cs
++++ b/unity/Assets/Scripts/SignRecognizer.cs
+@@ -211,12 +211,16 @@
+         scale /= n;
+         if (!(scale > .05f)) return null;
+         for (int i = 0; i < 3; i++) center[i] /= n;
++        float Height(int i)
++        {
++            float[] p = aligned[i].Pose;
++            return (Math.Min(p[46], p[49]) - center[1])/scale;
++        }
+         int first = n, last = -1;
+         float low = float.MaxValue, high = float.MinValue;
+         for (int i = 0; i < n; i++)
+         {
+-            float[] p = aligned[i].Pose;
+-            float y = (Math.Min(p[46], p[49]) - center[1])/scale;
++            float y = Height(i);
+             if (y < .82f) { first = Math.Min(first, i); last = i; }
+             low = Math.Min(low, y);
+             high = Math.Max(high, y);
+@@ -229,6 +233,14 @@
+             if (tracks[0][i] != null || tracks[1][i] != null) handFrames++;
+         }
+         if (handFrames == 0) return null;
++        // Align elbow/wrist positions to the estimated threshold crossings.
++        // Speeds and hand shapes still use the original span of observed frames.
++        float start = first, end = last;
++        if (first > 0)
++            start -= (.82f - Height(first)) / (Height(first - 1) - Height(first));
++        if (last + 1 < n)
++            end += (.82f - Height(last)) / (Height(last + 1) - Height(last));
++
+         var result = new float[Dimension];
+         var pose = new float[23*3];
+         var prev = new float[4];
+@@ -238,10 +250,17 @@
+             float time = first + (last-first)*j/(Samples-1f);
+             float[] a = aligned[(int)time].Pose, b = aligned[(int)Math.Ceiling(time)].Pose;
+             float w = time - (int)time;
+-            for (int i = 39; i < pose.Length; i++)
++            for (int i = 45; i < pose.Length; i++)
+                 pose[i] = ((1-w)*a[i] + w*b[i] - center[i%3])/scale;
++            float armTime = Math.Min(end, start + (end-start)*j/(Samples-1f));
++            var before = aligned[(int)armTime].Pose;
++            var after = aligned[(int)Math.Ceiling(armTime)].Pose;
++            float fraction = armTime - (int)armTime;
+             for (int i = 39; i < 51; i++)
+-                result[pos++] = pose[i] * (i%3 == 2 ? .175f : i < 45 ? .7f : 1);
++            {
++                float value = ((1-fraction)*before[i] + fraction*after[i] - center[i%3])/scale;
++                result[pos++] = value * (i%3 == 2 ? .175f : i < 45 ? .7f : 1);
++            }
+             for (int i = 0; i < 4; i++)
+             {
+                 float v = pose[45 + i/2*3 + i%2];

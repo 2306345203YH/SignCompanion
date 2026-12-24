@@ -1,0 +1,78 @@
+{
+  "before": "643d2d8e4d265d9e915ee122c6c6e2f866e109d28679fc5021d28e28b6df2fe6",
+  "after": "603a56bcd7ac0c645e76d3b2416c3b86d83bd7dc3cad3d504e66bae7fcd0ac3d",
+  "model": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+  "inputs": "5b8ac734fb2ef224f27573f04041fe78a464a7d0dd1b1ffe9b137f2c60ea08dc",
+  "frames": 12477,
+  "modes": {
+    "normal": {
+      "insufficient": 0,
+      "051": {
+        "correct": 319,
+        "wrong": 2,
+        "uncertain": 151,
+        "outside": 8,
+        "partial": 0
+      },
+      "052": {
+        "correct": 319,
+        "wrong": 2,
+        "uncertain": 151,
+        "outside": 8,
+        "partial": 0
+      }
+    },
+    "mirror": {
+      "insufficient": 0,
+      "051": {
+        "correct": 130,
+        "wrong": 3,
+        "uncertain": 339,
+        "outside": 1,
+        "partial": 0
+      },
+      "052": {
+        "correct": 130,
+        "wrong": 3,
+        "uncertain": 339,
+        "outside": 1,
+        "partial": 0
+      }
+    },
+    "tilt_right": {
+      "insufficient": 0,
+      "051": {
+        "correct": 317,
+        "wrong": 0,
+        "uncertain": 155,
+        "outside": 5,
+        "partial": 0
+      },
+      "052": {
+        "correct": 318,
+        "wrong": 0,
+        "uncertain": 154,
+        "outside": 5,
+        "partial": 0
+      }
+    },
+    "tilt_left": {
+      "insufficient": 0,
+      "051": {
+        "correct": 318,
+        "wrong": 1,
+        "uncertain": 153,
+        "outside": 5,
+        "partial": 0
+      },
+      "052": {
+        "correct": 319,
+        "wrong": 1,
+        "uncertain": 152,
+        "outside": 5,
+        "partial": 0
+      }
+    }
+  },
+  "changes": "660b4266c6f66c9a35a83d9a47ff498601e6db75f9a3d27e87fcb0616f04214e"
+}

@@ -1,0 +1,3841 @@
+{
+  "source": "NationalCSL-DP gloss.csv",
+  "records": [
+    {
+      "id": "cn-001",
+      "term": "你好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1925",
+        "2092"
+      ],
+      "glosses": [
+        "你",
+        "好"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-002",
+      "term": "您好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1925",
+        "2092"
+      ],
+      "glosses": [
+        "你",
+        "好"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-003",
+      "term": "早上好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1224",
+        "2092"
+      ],
+      "glosses": [
+        "早上1-1",
+        "好"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-004",
+      "term": "下午好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3645",
+        "2092"
+      ],
+      "glosses": [
+        "下午1-1",
+        "好"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-005",
+      "term": "晚上好",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "1406",
+        "2092"
+      ],
+      "glosses": [
+        "晚上",
+        "好"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-006",
+      "term": "晚安",
+      "category": "问候礼貌",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少晚安整词示范"
+    },
+    {
+      "id": "cn-007",
+      "term": "谢谢",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "1325"
+      ],
+      "glosses": [
+        "感谢"
+      ],
+      "note": "感谢，也指致谢"
+    },
+    {
+      "id": "cn-008",
+      "term": "不客气",
+      "category": "问候礼貌",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少回应感谢的整词示范"
+    },
+    {
+      "id": "cn-009",
+      "term": "对不起",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "1902"
+      ],
+      "glosses": [
+        "抱歉"
+      ],
+      "note": "抱歉，表达歉意"
+    },
+    {
+      "id": "cn-010",
+      "term": "没关系",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "2009"
+      ],
+      "glosses": [
+        "没关系2-2"
+      ],
+      "note": "表示不要紧"
+    },
+    {
+      "id": "cn-011",
+      "term": "请",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "3903"
+      ],
+      "glosses": [
+        "请"
+      ],
+      "note": "请"
+    },
+    {
+      "id": "cn-012",
+      "term": "请问",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "5800"
+      ],
+      "glosses": [
+        "请",
+        "问"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-013",
+      "term": "再见",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "4046"
+      ],
+      "glosses": [
+        "再见"
+      ],
+      "note": "再见"
+    },
+    {
+      "id": "cn-014",
+      "term": "回头见",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "4046"
+      ],
+      "glosses": [
+        "再见"
+      ],
+      "note": "再见，用于告别"
+    },
+    {
+      "id": "cn-015",
+      "term": "欢迎",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "5816"
+      ],
+      "glosses": [
+        "欢迎1-2"
+      ],
+      "note": "欢迎来宾"
+    },
+    {
+      "id": "cn-016",
+      "term": "恭喜",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "5128"
+      ],
+      "glosses": [
+        "庆祝"
+      ],
+      "note": "庆祝，取庆贺之意"
+    },
+    {
+      "id": "cn-017",
+      "term": "祝福",
+      "category": "问候礼貌",
+      "kind": "alias",
+      "clips": [
+        "1062"
+      ],
+      "glosses": [
+        "祝愿"
+      ],
+      "note": "祝愿，向他人表达祝愿"
+    },
+    {
+      "id": "cn-018",
+      "term": "辛苦了",
+      "category": "问候礼貌",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少慰劳式问候示范"
+    },
+    {
+      "id": "cn-019",
+      "term": "麻烦你",
+      "category": "问候礼貌",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少礼貌请求示范"
+    },
+    {
+      "id": "cn-020",
+      "term": "帮助",
+      "category": "问候礼貌",
+      "kind": "exact",
+      "clips": [
+        "5094"
+      ],
+      "glosses": [
+        "帮助"
+      ],
+      "note": "帮助"
+    },
+    {
+      "id": "cn-021",
+      "term": "请坐",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "2732"
+      ],
+      "glosses": [
+        "请",
+        "坐"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-022",
+      "term": "请进",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "1307"
+      ],
+      "glosses": [
+        "请",
+        "进"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-023",
+      "term": "请慢走",
+      "category": "问候礼貌",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少道别时的示范"
+    },
+    {
+      "id": "cn-024",
+      "term": "打扰了",
+      "category": "问候礼貌",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少礼貌招呼示范"
+    },
+    {
+      "id": "cn-025",
+      "term": "加油",
+      "category": "问候礼貌",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少鼓劲的示范"
+    },
+    {
+      "id": "cn-026",
+      "term": "生日快乐",
+      "category": "问候礼貌",
+      "kind": "sequence",
+      "clips": [
+        "3441",
+        "5716"
+      ],
+      "glosses": [
+        "生日1-1",
+        "高兴"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-027",
+      "term": "我",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "1928"
+      ],
+      "glosses": [
+        "我"
+      ],
+      "note": "我"
+    },
+    {
+      "id": "cn-028",
+      "term": "你",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "1925"
+      ],
+      "glosses": [
+        "你"
+      ],
+      "note": "你"
+    },
+    {
+      "id": "cn-029",
+      "term": "他",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "6450"
+      ],
+      "glosses": [
+        "他"
+      ],
+      "note": "他"
+    },
+    {
+      "id": "cn-030",
+      "term": "她",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "6450"
+      ],
+      "glosses": [
+        "他"
+      ],
+      "note": "他，指侧方第三人，性别依语境"
+    },
+    {
+      "id": "cn-031",
+      "term": "我们",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "0488"
+      ],
+      "glosses": [
+        "我们"
+      ],
+      "note": "我们"
+    },
+    {
+      "id": "cn-032",
+      "term": "你们",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "6571"
+      ],
+      "glosses": [
+        "你们"
+      ],
+      "note": "你们"
+    },
+    {
+      "id": "cn-033",
+      "term": "他们",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "2441"
+      ],
+      "glosses": [
+        "他们"
+      ],
+      "note": "他们"
+    },
+    {
+      "id": "cn-034",
+      "term": "自己",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "0225"
+      ],
+      "glosses": [
+        "自己"
+      ],
+      "note": "自己"
+    },
+    {
+      "id": "cn-035",
+      "term": "家人",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "4441"
+      ],
+      "glosses": [
+        "家属"
+      ],
+      "note": "家属，指家庭成员"
+    },
+    {
+      "id": "cn-036",
+      "term": "爸爸",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "0396"
+      ],
+      "glosses": [
+        "父亲"
+      ],
+      "note": "父亲"
+    },
+    {
+      "id": "cn-037",
+      "term": "妈妈",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "2832"
+      ],
+      "glosses": [
+        "母亲"
+      ],
+      "note": "母亲"
+    },
+    {
+      "id": "cn-038",
+      "term": "爷爷",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "6264"
+      ],
+      "glosses": [
+        "爷爷"
+      ],
+      "note": "爷爷"
+    },
+    {
+      "id": "cn-039",
+      "term": "奶奶",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "3113"
+      ],
+      "glosses": [
+        "奶奶"
+      ],
+      "note": "奶奶"
+    },
+    {
+      "id": "cn-040",
+      "term": "哥哥",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "4002"
+      ],
+      "glosses": [
+        "哥哥"
+      ],
+      "note": "哥哥"
+    },
+    {
+      "id": "cn-041",
+      "term": "姐姐",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "3149"
+      ],
+      "glosses": [
+        "姐姐"
+      ],
+      "note": "姐姐"
+    },
+    {
+      "id": "cn-042",
+      "term": "弟弟",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "4979"
+      ],
+      "glosses": [
+        "弟弟"
+      ],
+      "note": "弟弟"
+    },
+    {
+      "id": "cn-043",
+      "term": "妹妹",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "2598"
+      ],
+      "glosses": [
+        "妹妹"
+      ],
+      "note": "妹妹"
+    },
+    {
+      "id": "cn-044",
+      "term": "儿子",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "2748"
+      ],
+      "glosses": [
+        "儿子1-1"
+      ],
+      "note": "亲属称谓"
+    },
+    {
+      "id": "cn-045",
+      "term": "女儿",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "3784"
+      ],
+      "glosses": [
+        "女儿1-1"
+      ],
+      "note": "亲属称谓"
+    },
+    {
+      "id": "cn-046",
+      "term": "丈夫",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "4861"
+      ],
+      "glosses": [
+        "爱人"
+      ],
+      "note": "爱人，所指配偶依语境而定"
+    },
+    {
+      "id": "cn-047",
+      "term": "妻子",
+      "category": "人物关系",
+      "kind": "alias",
+      "clips": [
+        "4861"
+      ],
+      "glosses": [
+        "爱人"
+      ],
+      "note": "爱人，所指配偶依语境而定"
+    },
+    {
+      "id": "cn-048",
+      "term": "朋友",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "5008"
+      ],
+      "glosses": [
+        "朋友"
+      ],
+      "note": "朋友"
+    },
+    {
+      "id": "cn-049",
+      "term": "同学",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "1104"
+      ],
+      "glosses": [
+        "同学1-1"
+      ],
+      "note": "学校同学"
+    },
+    {
+      "id": "cn-050",
+      "term": "老师",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "1597"
+      ],
+      "glosses": [
+        "老师"
+      ],
+      "note": "老师"
+    },
+    {
+      "id": "cn-051",
+      "term": "学生",
+      "category": "人物关系",
+      "kind": "exact",
+      "clips": [
+        "0526"
+      ],
+      "glosses": [
+        "学生"
+      ],
+      "note": "学生"
+    },
+    {
+      "id": "cn-052",
+      "term": "家",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "5726"
+      ],
+      "glosses": [
+        "家"
+      ],
+      "note": "家"
+    },
+    {
+      "id": "cn-053",
+      "term": "房间",
+      "category": "日常生活",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少房间的准确示范"
+    },
+    {
+      "id": "cn-054",
+      "term": "客厅",
+      "category": "日常生活",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "词表标为客户，待核对"
+    },
+    {
+      "id": "cn-055",
+      "term": "卧室",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "0886"
+      ],
+      "glosses": [
+        "卧室"
+      ],
+      "note": "卧室"
+    },
+    {
+      "id": "cn-056",
+      "term": "厨房",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "3278"
+      ],
+      "glosses": [
+        "厨房"
+      ],
+      "note": "厨房"
+    },
+    {
+      "id": "cn-057",
+      "term": "卫生间",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "6149"
+      ],
+      "glosses": [
+        "厕所"
+      ],
+      "note": "厕所"
+    },
+    {
+      "id": "cn-058",
+      "term": "门",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "2066"
+      ],
+      "glosses": [
+        "门"
+      ],
+      "note": "门"
+    },
+    {
+      "id": "cn-059",
+      "term": "窗",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "4668"
+      ],
+      "glosses": [
+        "窗"
+      ],
+      "note": "窗"
+    },
+    {
+      "id": "cn-060",
+      "term": "桌子",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "2346"
+      ],
+      "glosses": [
+        "桌子"
+      ],
+      "note": "桌子"
+    },
+    {
+      "id": "cn-061",
+      "term": "椅子",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "5753"
+      ],
+      "glosses": [
+        "椅子"
+      ],
+      "note": "椅子"
+    },
+    {
+      "id": "cn-062",
+      "term": "床",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "1719"
+      ],
+      "glosses": [
+        "床"
+      ],
+      "note": "床"
+    },
+    {
+      "id": "cn-063",
+      "term": "衣服",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "2835"
+      ],
+      "glosses": [
+        "衣服"
+      ],
+      "note": "衣服"
+    },
+    {
+      "id": "cn-064",
+      "term": "鞋子",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "1836"
+      ],
+      "glosses": [
+        "鞋"
+      ],
+      "note": "鞋"
+    },
+    {
+      "id": "cn-065",
+      "term": "帽子",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "1769"
+      ],
+      "glosses": [
+        "帽子"
+      ],
+      "note": "帽子"
+    },
+    {
+      "id": "cn-066",
+      "term": "手机",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "4187"
+      ],
+      "glosses": [
+        "手机"
+      ],
+      "note": "手机"
+    },
+    {
+      "id": "cn-067",
+      "term": "电脑",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "1376"
+      ],
+      "glosses": [
+        "计算机"
+      ],
+      "note": "计算机"
+    },
+    {
+      "id": "cn-068",
+      "term": "电视",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "6682"
+      ],
+      "glosses": [
+        "电视机"
+      ],
+      "note": "电视机"
+    },
+    {
+      "id": "cn-069",
+      "term": "钥匙",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "6513"
+      ],
+      "glosses": [
+        "钥匙"
+      ],
+      "note": "钥匙"
+    },
+    {
+      "id": "cn-070",
+      "term": "书",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "2065"
+      ],
+      "glosses": [
+        "书"
+      ],
+      "note": "书"
+    },
+    {
+      "id": "cn-071",
+      "term": "笔",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "5373"
+      ],
+      "glosses": [
+        "笔"
+      ],
+      "note": "笔"
+    },
+    {
+      "id": "cn-072",
+      "term": "纸",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "3374"
+      ],
+      "glosses": [
+        "纸"
+      ],
+      "note": "纸"
+    },
+    {
+      "id": "cn-073",
+      "term": "水",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "1879"
+      ],
+      "glosses": [
+        "水1-1"
+      ],
+      "note": "少量水"
+    },
+    {
+      "id": "cn-074",
+      "term": "电",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "5130"
+      ],
+      "glosses": [
+        "闪电"
+      ],
+      "note": "闪电，词典同形义项含电"
+    },
+    {
+      "id": "cn-075",
+      "term": "灯",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "3299"
+      ],
+      "glosses": [
+        "电灯"
+      ],
+      "note": "电灯"
+    },
+    {
+      "id": "cn-076",
+      "term": "洗澡",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "6418"
+      ],
+      "glosses": [
+        "洗澡"
+      ],
+      "note": "洗澡"
+    },
+    {
+      "id": "cn-077",
+      "term": "睡觉",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "3185"
+      ],
+      "glosses": [
+        "睡觉"
+      ],
+      "note": "睡觉"
+    },
+    {
+      "id": "cn-078",
+      "term": "起床",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "3386"
+      ],
+      "glosses": [
+        "起床"
+      ],
+      "note": "起床"
+    },
+    {
+      "id": "cn-079",
+      "term": "吃饭",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "3388"
+      ],
+      "glosses": [
+        "饭"
+      ],
+      "note": "饭，指进餐"
+    },
+    {
+      "id": "cn-080",
+      "term": "喝水",
+      "category": "日常生活",
+      "kind": "alias",
+      "clips": [
+        "3504"
+      ],
+      "glosses": [
+        "喝"
+      ],
+      "note": "喝，模仿持杯喝水"
+    },
+    {
+      "id": "cn-081",
+      "term": "休息",
+      "category": "日常生活",
+      "kind": "exact",
+      "clips": [
+        "6105"
+      ],
+      "glosses": [
+        "休息"
+      ],
+      "note": "休息"
+    },
+    {
+      "id": "cn-082",
+      "term": "今天",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "1770"
+      ],
+      "glosses": [
+        "今天"
+      ],
+      "note": "今天"
+    },
+    {
+      "id": "cn-083",
+      "term": "昨天",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "4466"
+      ],
+      "glosses": [
+        "昨天"
+      ],
+      "note": "昨天"
+    },
+    {
+      "id": "cn-084",
+      "term": "明天",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "4542"
+      ],
+      "glosses": [
+        "明天"
+      ],
+      "note": "明天"
+    },
+    {
+      "id": "cn-085",
+      "term": "现在",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "6618"
+      ],
+      "glosses": [
+        "现在"
+      ],
+      "note": "现在"
+    },
+    {
+      "id": "cn-086",
+      "term": "刚才",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "2187"
+      ],
+      "glosses": [
+        "刚才"
+      ],
+      "note": "刚才"
+    },
+    {
+      "id": "cn-087",
+      "term": "等会儿",
+      "category": "时间日期",
+      "kind": "sequence",
+      "clips": [
+        "3735",
+        "6127"
+      ],
+      "glosses": [
+        "等",
+        "一会儿"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-088",
+      "term": "马上",
+      "category": "时间日期",
+      "kind": "alias",
+      "clips": [
+        "0477"
+      ],
+      "glosses": [
+        "快"
+      ],
+      "note": "快，取立刻之意"
+    },
+    {
+      "id": "cn-089",
+      "term": "早上",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "1224"
+      ],
+      "glosses": [
+        "早上1-1"
+      ],
+      "note": "清晨"
+    },
+    {
+      "id": "cn-090",
+      "term": "中午",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "3382"
+      ],
+      "glosses": [
+        "中午1-1"
+      ],
+      "note": "正午"
+    },
+    {
+      "id": "cn-091",
+      "term": "下午",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "3645"
+      ],
+      "glosses": [
+        "下午1-1"
+      ],
+      "note": "午后"
+    },
+    {
+      "id": "cn-092",
+      "term": "晚上",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "1406"
+      ],
+      "glosses": [
+        "晚上"
+      ],
+      "note": "晚上"
+    },
+    {
+      "id": "cn-093",
+      "term": "半夜",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "4893"
+      ],
+      "glosses": [
+        "半夜"
+      ],
+      "note": "半夜"
+    },
+    {
+      "id": "cn-094",
+      "term": "星期一",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "0687"
+      ],
+      "glosses": [
+        "星期一1-1"
+      ],
+      "note": "周一"
+    },
+    {
+      "id": "cn-095",
+      "term": "星期二",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-096",
+      "term": "星期三",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-097",
+      "term": "星期四",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-098",
+      "term": "星期五",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-099",
+      "term": "星期六",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-100",
+      "term": "星期日",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-101",
+      "term": "一月",
+      "category": "时间日期",
+      "kind": "exact",
+      "clips": [
+        "3556"
+      ],
+      "glosses": [
+        "一月"
+      ],
+      "note": "一月"
+    },
+    {
+      "id": "cn-102",
+      "term": "二月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-103",
+      "term": "三月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-104",
+      "term": "四月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-105",
+      "term": "五月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-106",
+      "term": "六月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-107",
+      "term": "七月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-108",
+      "term": "八月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-109",
+      "term": "九月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-110",
+      "term": "十月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-111",
+      "term": "十一月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-112",
+      "term": "十二月",
+      "category": "时间日期",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少该日期对应的手势示范"
+    },
+    {
+      "id": "cn-113",
+      "term": "零",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "4079"
+      ],
+      "glosses": [
+        "0"
+      ],
+      "note": "数字0"
+    },
+    {
+      "id": "cn-114",
+      "term": "一",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5504"
+      ],
+      "glosses": [
+        "1"
+      ],
+      "note": "数字1"
+    },
+    {
+      "id": "cn-115",
+      "term": "二",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2694"
+      ],
+      "glosses": [
+        "2"
+      ],
+      "note": "数字2"
+    },
+    {
+      "id": "cn-116",
+      "term": "三",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2659"
+      ],
+      "glosses": [
+        "3"
+      ],
+      "note": "数字3"
+    },
+    {
+      "id": "cn-117",
+      "term": "四",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2853"
+      ],
+      "glosses": [
+        "4"
+      ],
+      "note": "数字4"
+    },
+    {
+      "id": "cn-118",
+      "term": "五",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5513"
+      ],
+      "glosses": [
+        "5"
+      ],
+      "note": "数字5"
+    },
+    {
+      "id": "cn-119",
+      "term": "六",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "1230"
+      ],
+      "glosses": [
+        "6"
+      ],
+      "note": "数字6"
+    },
+    {
+      "id": "cn-120",
+      "term": "七",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2676"
+      ],
+      "glosses": [
+        "7"
+      ],
+      "note": "数字7"
+    },
+    {
+      "id": "cn-121",
+      "term": "八",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5575"
+      ],
+      "glosses": [
+        "8"
+      ],
+      "note": "数字8"
+    },
+    {
+      "id": "cn-122",
+      "term": "九",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "0145"
+      ],
+      "glosses": [
+        "9"
+      ],
+      "note": "数字9"
+    },
+    {
+      "id": "cn-123",
+      "term": "十",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "1658"
+      ],
+      "glosses": [
+        "10"
+      ],
+      "note": "数字10"
+    },
+    {
+      "id": "cn-124",
+      "term": "百",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "0831"
+      ],
+      "glosses": [
+        "100"
+      ],
+      "note": "数字100，即一百"
+    },
+    {
+      "id": "cn-125",
+      "term": "千",
+      "category": "数字颜色",
+      "kind": "exact",
+      "clips": [
+        "1996"
+      ],
+      "glosses": [
+        "千"
+      ],
+      "note": "千"
+    },
+    {
+      "id": "cn-126",
+      "term": "第一",
+      "category": "数字颜色",
+      "kind": "exact",
+      "clips": [
+        "4758"
+      ],
+      "glosses": [
+        "第一1-1"
+      ],
+      "note": "序数"
+    },
+    {
+      "id": "cn-127",
+      "term": "第二",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "1226"
+      ],
+      "glosses": [
+        "其次"
+      ],
+      "note": "其次，表示次序"
+    },
+    {
+      "id": "cn-128",
+      "term": "多少",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "6304"
+      ],
+      "glosses": [
+        "数"
+      ],
+      "note": "数，询问数量"
+    },
+    {
+      "id": "cn-129",
+      "term": "几个",
+      "category": "数字颜色",
+      "kind": "sequence",
+      "clips": [
+        "6304",
+        "3213"
+      ],
+      "glosses": [
+        "数",
+        "个"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-130",
+      "term": "全部",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "3587"
+      ],
+      "glosses": [
+        "都"
+      ],
+      "note": "都，指所有"
+    },
+    {
+      "id": "cn-131",
+      "term": "一半",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2692"
+      ],
+      "glosses": [
+        "半"
+      ],
+      "note": "半"
+    },
+    {
+      "id": "cn-132",
+      "term": "红色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5855"
+      ],
+      "glosses": [
+        "红"
+      ],
+      "note": "红"
+    },
+    {
+      "id": "cn-133",
+      "term": "黄色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "6343"
+      ],
+      "glosses": [
+        "黄1-1"
+      ],
+      "note": "黄，选用第一种打法"
+    },
+    {
+      "id": "cn-134",
+      "term": "蓝色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "6645"
+      ],
+      "glosses": [
+        "蓝1-2"
+      ],
+      "note": "蓝，选用第二种打法"
+    },
+    {
+      "id": "cn-135",
+      "term": "绿色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "2533"
+      ],
+      "glosses": [
+        "茶"
+      ],
+      "note": "茶，词典同形义项含绿"
+    },
+    {
+      "id": "cn-136",
+      "term": "黑色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "4027"
+      ],
+      "glosses": [
+        "黑"
+      ],
+      "note": "黑"
+    },
+    {
+      "id": "cn-137",
+      "term": "白色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "4485"
+      ],
+      "glosses": [
+        "白"
+      ],
+      "note": "白"
+    },
+    {
+      "id": "cn-138",
+      "term": "灰色",
+      "category": "数字颜色",
+      "kind": "exact",
+      "clips": [
+        "3910"
+      ],
+      "glosses": [
+        "灰色"
+      ],
+      "note": "灰色"
+    },
+    {
+      "id": "cn-139",
+      "term": "橙色",
+      "category": "数字颜色",
+      "kind": "exact",
+      "clips": [
+        "6369"
+      ],
+      "glosses": [
+        "橙色"
+      ],
+      "note": "橙色"
+    },
+    {
+      "id": "cn-140",
+      "term": "紫色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5736"
+      ],
+      "glosses": [
+        "紫"
+      ],
+      "note": "紫"
+    },
+    {
+      "id": "cn-141",
+      "term": "粉色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "4851"
+      ],
+      "glosses": [
+        "粉红色"
+      ],
+      "note": "粉红色"
+    },
+    {
+      "id": "cn-142",
+      "term": "棕色",
+      "category": "数字颜色",
+      "kind": "alias",
+      "clips": [
+        "5239"
+      ],
+      "glosses": [
+        "咖啡色"
+      ],
+      "note": "咖啡色"
+    },
+    {
+      "id": "cn-143",
+      "term": "这里",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "4652"
+      ],
+      "glosses": [
+        "这里"
+      ],
+      "note": "这里"
+    },
+    {
+      "id": "cn-144",
+      "term": "那里",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5742"
+      ],
+      "glosses": [
+        "那里"
+      ],
+      "note": "那里"
+    },
+    {
+      "id": "cn-145",
+      "term": "哪里",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "0109"
+      ],
+      "glosses": [
+        "什么"
+      ],
+      "note": "什么，配合疑问表情询问地点"
+    },
+    {
+      "id": "cn-146",
+      "term": "家里",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "5726"
+      ],
+      "glosses": [
+        "家"
+      ],
+      "note": "家，指住所"
+    },
+    {
+      "id": "cn-147",
+      "term": "学校",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "1251"
+      ],
+      "glosses": [
+        "学校"
+      ],
+      "note": "学校"
+    },
+    {
+      "id": "cn-148",
+      "term": "医院",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "1284"
+      ],
+      "glosses": [
+        "医院"
+      ],
+      "note": "医院"
+    },
+    {
+      "id": "cn-149",
+      "term": "商店",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "4303"
+      ],
+      "glosses": [
+        "商店"
+      ],
+      "note": "商店"
+    },
+    {
+      "id": "cn-150",
+      "term": "超市",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "1823"
+      ],
+      "glosses": [
+        "超市"
+      ],
+      "note": "超市"
+    },
+    {
+      "id": "cn-151",
+      "term": "市场",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "4897"
+      ],
+      "glosses": [
+        "市场"
+      ],
+      "note": "市场"
+    },
+    {
+      "id": "cn-152",
+      "term": "银行",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "3789"
+      ],
+      "glosses": [
+        "银行"
+      ],
+      "note": "银行"
+    },
+    {
+      "id": "cn-153",
+      "term": "车站",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5894"
+      ],
+      "glosses": [
+        "车站"
+      ],
+      "note": "车站"
+    },
+    {
+      "id": "cn-154",
+      "term": "机场",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "4066"
+      ],
+      "glosses": [
+        "机场"
+      ],
+      "note": "机场"
+    },
+    {
+      "id": "cn-155",
+      "term": "公园",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "2838"
+      ],
+      "glosses": [
+        "公园"
+      ],
+      "note": "公园"
+    },
+    {
+      "id": "cn-156",
+      "term": "厕所",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "6149"
+      ],
+      "glosses": [
+        "厕所"
+      ],
+      "note": "厕所"
+    },
+    {
+      "id": "cn-157",
+      "term": "办公室",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "0226"
+      ],
+      "glosses": [
+        "办公室"
+      ],
+      "note": "办公室"
+    },
+    {
+      "id": "cn-158",
+      "term": "教室",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "6488"
+      ],
+      "glosses": [
+        "教室"
+      ],
+      "note": "教室"
+    },
+    {
+      "id": "cn-159",
+      "term": "图书馆",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5466"
+      ],
+      "glosses": [
+        "图书馆"
+      ],
+      "note": "图书馆"
+    },
+    {
+      "id": "cn-160",
+      "term": "餐厅",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "2492"
+      ],
+      "glosses": [
+        "食堂"
+      ],
+      "note": "食堂，指用餐场所"
+    },
+    {
+      "id": "cn-161",
+      "term": "饭店",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "2492"
+      ],
+      "glosses": [
+        "食堂"
+      ],
+      "note": "食堂，指用餐场所"
+    },
+    {
+      "id": "cn-162",
+      "term": "城市",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "5650"
+      ],
+      "glosses": [
+        "市1-1"
+      ],
+      "note": "市，选用直辖市的打法"
+    },
+    {
+      "id": "cn-163",
+      "term": "乡村",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "1664"
+      ],
+      "glosses": [
+        "农村"
+      ],
+      "note": "农村"
+    },
+    {
+      "id": "cn-164",
+      "term": "北京",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "6593"
+      ],
+      "glosses": [
+        "北京"
+      ],
+      "note": "北京"
+    },
+    {
+      "id": "cn-165",
+      "term": "上海",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5678"
+      ],
+      "glosses": [
+        "上海"
+      ],
+      "note": "上海"
+    },
+    {
+      "id": "cn-166",
+      "term": "地铁",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "2979"
+      ],
+      "glosses": [
+        "地铁"
+      ],
+      "note": "地铁"
+    },
+    {
+      "id": "cn-167",
+      "term": "公交车",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "5314"
+      ],
+      "glosses": [
+        "公交车"
+      ],
+      "note": "公交车"
+    },
+    {
+      "id": "cn-168",
+      "term": "汽车",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "2776"
+      ],
+      "glosses": [
+        "汽车1-1"
+      ],
+      "note": "汽车或驾驶"
+    },
+    {
+      "id": "cn-169",
+      "term": "出租车",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "1383"
+      ],
+      "glosses": [
+        "出租车"
+      ],
+      "note": "出租车"
+    },
+    {
+      "id": "cn-170",
+      "term": "自行车",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "3887"
+      ],
+      "glosses": [
+        "自行车1-1"
+      ],
+      "note": "骑自行车"
+    },
+    {
+      "id": "cn-171",
+      "term": "走路",
+      "category": "地点出行",
+      "kind": "alias",
+      "clips": [
+        "1887"
+      ],
+      "glosses": [
+        "走"
+      ],
+      "note": "走，表示步行"
+    },
+    {
+      "id": "cn-172",
+      "term": "回家",
+      "category": "地点出行",
+      "kind": "exact",
+      "clips": [
+        "0869"
+      ],
+      "glosses": [
+        "回家1-1"
+      ],
+      "note": "表示即将回家"
+    },
+    {
+      "id": "cn-173",
+      "term": "学习",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "4462"
+      ],
+      "glosses": [
+        "学习1-1"
+      ],
+      "note": "学习知识"
+    },
+    {
+      "id": "cn-174",
+      "term": "工作",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "2130"
+      ],
+      "glosses": [
+        "工作1-1"
+      ],
+      "note": "日常工作"
+    },
+    {
+      "id": "cn-175",
+      "term": "上班",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "3670"
+      ],
+      "glosses": [
+        "上班1-2"
+      ],
+      "note": "上班"
+    },
+    {
+      "id": "cn-176",
+      "term": "下班",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0158"
+      ],
+      "glosses": [
+        "下班1-1"
+      ],
+      "note": "下班"
+    },
+    {
+      "id": "cn-177",
+      "term": "开会",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5060"
+      ],
+      "glosses": [
+        "开会"
+      ],
+      "note": "开会"
+    },
+    {
+      "id": "cn-178",
+      "term": "作业",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5651"
+      ],
+      "glosses": [
+        "作业"
+      ],
+      "note": "作业"
+    },
+    {
+      "id": "cn-179",
+      "term": "考试",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "1962"
+      ],
+      "glosses": [
+        "考试1-2"
+      ],
+      "note": "测验"
+    },
+    {
+      "id": "cn-180",
+      "term": "答案",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0090"
+      ],
+      "glosses": [
+        "答案"
+      ],
+      "note": "答案"
+    },
+    {
+      "id": "cn-181",
+      "term": "问题",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "4825"
+      ],
+      "glosses": [
+        "问号"
+      ],
+      "note": "问号，表示疑问"
+    },
+    {
+      "id": "cn-182",
+      "term": "练习",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0253"
+      ],
+      "glosses": [
+        "练习"
+      ],
+      "note": "练习"
+    },
+    {
+      "id": "cn-183",
+      "term": "读书",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5142"
+      ],
+      "glosses": [
+        "读书"
+      ],
+      "note": "读书"
+    },
+    {
+      "id": "cn-184",
+      "term": "写字",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "1270"
+      ],
+      "glosses": [
+        "写字"
+      ],
+      "note": "写字"
+    },
+    {
+      "id": "cn-185",
+      "term": "看书",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "5142"
+      ],
+      "glosses": [
+        "读书"
+      ],
+      "note": "读书，表示阅读"
+    },
+    {
+      "id": "cn-186",
+      "term": "听课",
+      "category": "学习工作",
+      "kind": "sequence",
+      "clips": [
+        "4691",
+        "1395"
+      ],
+      "glosses": [
+        "听",
+        "课"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-187",
+      "term": "同事",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "1830"
+      ],
+      "glosses": [
+        "同事"
+      ],
+      "note": "同事"
+    },
+    {
+      "id": "cn-188",
+      "term": "老板",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "4946"
+      ],
+      "glosses": [
+        "老板"
+      ],
+      "note": "老板"
+    },
+    {
+      "id": "cn-189",
+      "term": "公司",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "4904"
+      ],
+      "glosses": [
+        "公司"
+      ],
+      "note": "公司"
+    },
+    {
+      "id": "cn-190",
+      "term": "时间表",
+      "category": "学习工作",
+      "kind": "sequence",
+      "clips": [
+        "3429",
+        "0921"
+      ],
+      "glosses": [
+        "时间",
+        "表格"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-191",
+      "term": "计划",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5634"
+      ],
+      "glosses": [
+        "计划"
+      ],
+      "note": "计划"
+    },
+    {
+      "id": "cn-192",
+      "term": "完成",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5291"
+      ],
+      "glosses": [
+        "完成"
+      ],
+      "note": "完成"
+    },
+    {
+      "id": "cn-193",
+      "term": "开始",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "3308"
+      ],
+      "glosses": [
+        "开始"
+      ],
+      "note": "开始"
+    },
+    {
+      "id": "cn-194",
+      "term": "结束",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "5291"
+      ],
+      "glosses": [
+        "完成"
+      ],
+      "note": "完成，表示事情已完"
+    },
+    {
+      "id": "cn-195",
+      "term": "重要",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "1779"
+      ],
+      "glosses": [
+        "重2-2"
+      ],
+      "note": "重，指程度重或关键"
+    },
+    {
+      "id": "cn-196",
+      "term": "容易",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0963"
+      ],
+      "glosses": [
+        "容易"
+      ],
+      "note": "容易"
+    },
+    {
+      "id": "cn-197",
+      "term": "困难",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "0701"
+      ],
+      "glosses": [
+        "困难1-1"
+      ],
+      "note": "艰难"
+    },
+    {
+      "id": "cn-198",
+      "term": "需要",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5610"
+      ],
+      "glosses": [
+        "需要1-1"
+      ],
+      "note": "需要"
+    },
+    {
+      "id": "cn-199",
+      "term": "办法",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "4729"
+      ],
+      "glosses": [
+        "办法"
+      ],
+      "note": "办法"
+    },
+    {
+      "id": "cn-200",
+      "term": "机会",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "2173"
+      ],
+      "glosses": [
+        "机会"
+      ],
+      "note": "机会"
+    },
+    {
+      "id": "cn-201",
+      "term": "休假",
+      "category": "学习工作",
+      "kind": "alias",
+      "clips": [
+        "6105"
+      ],
+      "glosses": [
+        "休息"
+      ],
+      "note": "休息"
+    },
+    {
+      "id": "cn-202",
+      "term": "培训",
+      "category": "学习工作",
+      "kind": "exact",
+      "clips": [
+        "5218"
+      ],
+      "glosses": [
+        "培训"
+      ],
+      "note": "培训"
+    },
+    {
+      "id": "cn-203",
+      "term": "米饭",
+      "category": "食物购物",
+      "kind": "alias",
+      "clips": [
+        "5954"
+      ],
+      "glosses": [
+        "米2-1"
+      ],
+      "note": "米，指米饭或粮食"
+    },
+    {
+      "id": "cn-204",
+      "term": "面条",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2828"
+      ],
+      "glosses": [
+        "面条1-1"
+      ],
+      "note": "面条"
+    },
+    {
+      "id": "cn-205",
+      "term": "馒头",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2806"
+      ],
+      "glosses": [
+        "馒头1-1"
+      ],
+      "note": "馒头"
+    },
+    {
+      "id": "cn-206",
+      "term": "包子",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "6664"
+      ],
+      "glosses": [
+        "包子"
+      ],
+      "note": "包子"
+    },
+    {
+      "id": "cn-207",
+      "term": "饺子",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2908"
+      ],
+      "glosses": [
+        "饺子"
+      ],
+      "note": "饺子"
+    },
+    {
+      "id": "cn-208",
+      "term": "面包",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2985"
+      ],
+      "glosses": [
+        "面包"
+      ],
+      "note": "面包"
+    },
+    {
+      "id": "cn-209",
+      "term": "鸡蛋",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "1747"
+      ],
+      "glosses": [
+        "鸡蛋"
+      ],
+      "note": "鸡蛋"
+    },
+    {
+      "id": "cn-210",
+      "term": "鸡肉",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "0021",
+        "4270"
+      ],
+      "glosses": [
+        "鸡",
+        "肉"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-211",
+      "term": "牛肉",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "5912",
+        "4270"
+      ],
+      "glosses": [
+        "牛",
+        "肉"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-212",
+      "term": "鱼",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0300"
+      ],
+      "glosses": [
+        "鱼"
+      ],
+      "note": "鱼"
+    },
+    {
+      "id": "cn-213",
+      "term": "蔬菜",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "0356",
+        "0356"
+      ],
+      "glosses": [
+        "菜",
+        "菜"
+      ],
+      "note": "词汇组合演示，菜的手势重复一次"
+    },
+    {
+      "id": "cn-214",
+      "term": "水果",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0165"
+      ],
+      "glosses": [
+        "水果"
+      ],
+      "note": "水果"
+    },
+    {
+      "id": "cn-215",
+      "term": "苹果",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0514"
+      ],
+      "glosses": [
+        "苹果"
+      ],
+      "note": "苹果"
+    },
+    {
+      "id": "cn-216",
+      "term": "香蕉",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "6195"
+      ],
+      "glosses": [
+        "香蕉"
+      ],
+      "note": "香蕉"
+    },
+    {
+      "id": "cn-217",
+      "term": "橙子",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3368"
+      ],
+      "glosses": [
+        "橙子"
+      ],
+      "note": "橙子"
+    },
+    {
+      "id": "cn-218",
+      "term": "牛奶",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0968"
+      ],
+      "glosses": [
+        "牛奶"
+      ],
+      "note": "牛奶"
+    },
+    {
+      "id": "cn-219",
+      "term": "咖啡",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "5353"
+      ],
+      "glosses": [
+        "咖啡"
+      ],
+      "note": "咖啡"
+    },
+    {
+      "id": "cn-220",
+      "term": "茶",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "2533"
+      ],
+      "glosses": [
+        "茶"
+      ],
+      "note": "茶"
+    },
+    {
+      "id": "cn-221",
+      "term": "饭",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3388"
+      ],
+      "glosses": [
+        "饭"
+      ],
+      "note": "饭"
+    },
+    {
+      "id": "cn-222",
+      "term": "菜",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "0356"
+      ],
+      "glosses": [
+        "菜"
+      ],
+      "note": "菜"
+    },
+    {
+      "id": "cn-223",
+      "term": "早餐",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "1224",
+        "3388"
+      ],
+      "glosses": [
+        "早上1-1",
+        "饭"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-224",
+      "term": "午餐",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "3382",
+        "3388"
+      ],
+      "glosses": [
+        "中午1-1",
+        "饭"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-225",
+      "term": "晚餐",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "1406",
+        "3388"
+      ],
+      "glosses": [
+        "晚上",
+        "饭"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-226",
+      "term": "买",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3993"
+      ],
+      "glosses": [
+        "买"
+      ],
+      "note": "买"
+    },
+    {
+      "id": "cn-227",
+      "term": "卖",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "6254"
+      ],
+      "glosses": [
+        "卖"
+      ],
+      "note": "卖"
+    },
+    {
+      "id": "cn-228",
+      "term": "价格",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "5421"
+      ],
+      "glosses": [
+        "价格"
+      ],
+      "note": "价格"
+    },
+    {
+      "id": "cn-229",
+      "term": "便宜",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3553"
+      ],
+      "glosses": [
+        "便宜"
+      ],
+      "note": "便宜"
+    },
+    {
+      "id": "cn-230",
+      "term": "贵",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "5051"
+      ],
+      "glosses": [
+        "贵"
+      ],
+      "note": "贵"
+    },
+    {
+      "id": "cn-231",
+      "term": "钱",
+      "category": "食物购物",
+      "kind": "exact",
+      "clips": [
+        "3505"
+      ],
+      "glosses": [
+        "钱"
+      ],
+      "note": "钱"
+    },
+    {
+      "id": "cn-232",
+      "term": "付款",
+      "category": "食物购物",
+      "kind": "sequence",
+      "clips": [
+        "3505",
+        "2961"
+      ],
+      "glosses": [
+        "钱",
+        "给"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-233",
+      "term": "健康",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2229"
+      ],
+      "glosses": [
+        "健康"
+      ],
+      "note": "健康"
+    },
+    {
+      "id": "cn-234",
+      "term": "生病",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "3153"
+      ],
+      "glosses": [
+        "病"
+      ],
+      "note": "病"
+    },
+    {
+      "id": "cn-235",
+      "term": "感冒",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "1404"
+      ],
+      "glosses": [
+        "感冒"
+      ],
+      "note": "感冒"
+    },
+    {
+      "id": "cn-236",
+      "term": "发烧",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "0461"
+      ],
+      "glosses": [
+        "发烧"
+      ],
+      "note": "发烧"
+    },
+    {
+      "id": "cn-237",
+      "term": "咳嗽",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "4240"
+      ],
+      "glosses": [
+        "咳嗽"
+      ],
+      "note": "咳嗽"
+    },
+    {
+      "id": "cn-238",
+      "term": "疼",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "1682"
+      ],
+      "glosses": [
+        "疼痛1-1"
+      ],
+      "note": "疼痛，选用第一种打法"
+    },
+    {
+      "id": "cn-239",
+      "term": "头",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "1931"
+      ],
+      "glosses": [
+        "头"
+      ],
+      "note": "头"
+    },
+    {
+      "id": "cn-240",
+      "term": "眼睛",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "4235"
+      ],
+      "glosses": [
+        "眼"
+      ],
+      "note": "眼"
+    },
+    {
+      "id": "cn-241",
+      "term": "耳朵",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "1314"
+      ],
+      "glosses": [
+        "耳"
+      ],
+      "note": "耳"
+    },
+    {
+      "id": "cn-242",
+      "term": "鼻子",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "2488"
+      ],
+      "glosses": [
+        "鼻"
+      ],
+      "note": "鼻"
+    },
+    {
+      "id": "cn-243",
+      "term": "嘴",
+      "category": "健康安全",
+      "kind": "alias",
+      "clips": [
+        "1167"
+      ],
+      "glosses": [
+        "口"
+      ],
+      "note": "口"
+    },
+    {
+      "id": "cn-244",
+      "term": "手",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2502"
+      ],
+      "glosses": [
+        "手"
+      ],
+      "note": "手"
+    },
+    {
+      "id": "cn-245",
+      "term": "脚",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "4073"
+      ],
+      "glosses": [
+        "脚1-1"
+      ],
+      "note": "脚"
+    },
+    {
+      "id": "cn-246",
+      "term": "身体",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2386"
+      ],
+      "glosses": [
+        "身体"
+      ],
+      "note": "身体"
+    },
+    {
+      "id": "cn-247",
+      "term": "医生",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2102"
+      ],
+      "glosses": [
+        "医生"
+      ],
+      "note": "医生"
+    },
+    {
+      "id": "cn-248",
+      "term": "护士",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "5166"
+      ],
+      "glosses": [
+        "护士"
+      ],
+      "note": "护士"
+    },
+    {
+      "id": "cn-249",
+      "term": "药",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "5984"
+      ],
+      "glosses": [
+        "药"
+      ],
+      "note": "药"
+    },
+    {
+      "id": "cn-250",
+      "term": "小心",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2420"
+      ],
+      "glosses": [
+        "小心"
+      ],
+      "note": "小心"
+    },
+    {
+      "id": "cn-251",
+      "term": "危险",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2310"
+      ],
+      "glosses": [
+        "危险1-1"
+      ],
+      "note": "危险情况"
+    },
+    {
+      "id": "cn-252",
+      "term": "安全",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "3188"
+      ],
+      "glosses": [
+        "安全"
+      ],
+      "note": "安全"
+    },
+    {
+      "id": "cn-253",
+      "term": "报警",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "2308"
+      ],
+      "glosses": [
+        "报警"
+      ],
+      "note": "报警"
+    },
+    {
+      "id": "cn-254",
+      "term": "救命",
+      "category": "健康安全",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少准确的求救示范"
+    },
+    {
+      "id": "cn-255",
+      "term": "口罩",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "3946"
+      ],
+      "glosses": [
+        "口罩"
+      ],
+      "note": "口罩"
+    },
+    {
+      "id": "cn-256",
+      "term": "急救",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "0439"
+      ],
+      "glosses": [
+        "急救"
+      ],
+      "note": "急救"
+    },
+    {
+      "id": "cn-257",
+      "term": "伤口",
+      "category": "健康安全",
+      "kind": "exact",
+      "clips": [
+        "6084"
+      ],
+      "glosses": [
+        "伤口"
+      ],
+      "note": "伤口"
+    },
+    {
+      "id": "cn-258",
+      "term": "高兴",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "5716"
+      ],
+      "glosses": [
+        "高兴"
+      ],
+      "note": "高兴"
+    },
+    {
+      "id": "cn-259",
+      "term": "开心",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "5716"
+      ],
+      "glosses": [
+        "高兴"
+      ],
+      "note": "高兴"
+    },
+    {
+      "id": "cn-260",
+      "term": "难过",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "0881"
+      ],
+      "glosses": [
+        "难受"
+      ],
+      "note": "难受，指伤心"
+    },
+    {
+      "id": "cn-261",
+      "term": "生气",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "4444"
+      ],
+      "glosses": [
+        "愤怒"
+      ],
+      "note": "愤怒"
+    },
+    {
+      "id": "cn-262",
+      "term": "害怕",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "1188"
+      ],
+      "glosses": [
+        "危险1-2"
+      ],
+      "note": "危险的第二种打法，指害怕"
+    },
+    {
+      "id": "cn-263",
+      "term": "紧张",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "6363"
+      ],
+      "glosses": [
+        "紧张"
+      ],
+      "note": "紧张"
+    },
+    {
+      "id": "cn-264",
+      "term": "累",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2455"
+      ],
+      "glosses": [
+        "累"
+      ],
+      "note": "累"
+    },
+    {
+      "id": "cn-265",
+      "term": "困",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "6514"
+      ],
+      "glosses": [
+        "瞌睡"
+      ],
+      "note": "瞌睡"
+    },
+    {
+      "id": "cn-266",
+      "term": "饿",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "4249"
+      ],
+      "glosses": [
+        "饿"
+      ],
+      "note": "饿"
+    },
+    {
+      "id": "cn-267",
+      "term": "渴",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "5807"
+      ],
+      "glosses": [
+        "渴"
+      ],
+      "note": "渴"
+    },
+    {
+      "id": "cn-268",
+      "term": "冷",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "6579"
+      ],
+      "glosses": [
+        "冬1-2"
+      ],
+      "note": "冬的第二种打法，表示寒冷"
+    },
+    {
+      "id": "cn-269",
+      "term": "热",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2899"
+      ],
+      "glosses": [
+        "热1-2"
+      ],
+      "note": "感到炎热"
+    },
+    {
+      "id": "cn-270",
+      "term": "舒服",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2648"
+      ],
+      "glosses": [
+        "舒服"
+      ],
+      "note": "舒服"
+    },
+    {
+      "id": "cn-271",
+      "term": "不舒服",
+      "category": "情绪描述",
+      "kind": "sequence",
+      "clips": [
+        "0927",
+        "2648"
+      ],
+      "glosses": [
+        "不",
+        "舒服"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-272",
+      "term": "喜欢",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2462"
+      ],
+      "glosses": [
+        "喜欢"
+      ],
+      "note": "喜欢"
+    },
+    {
+      "id": "cn-273",
+      "term": "不喜欢",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "1201"
+      ],
+      "glosses": [
+        "不喜欢"
+      ],
+      "note": "不喜欢"
+    },
+    {
+      "id": "cn-274",
+      "term": "爱",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "3672"
+      ],
+      "glosses": [
+        "爱"
+      ],
+      "note": "爱"
+    },
+    {
+      "id": "cn-275",
+      "term": "我爱你",
+      "category": "情绪描述",
+      "kind": "sequence",
+      "clips": [
+        "1928",
+        "3672",
+        "1925"
+      ],
+      "glosses": [
+        "我",
+        "爱",
+        "你"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-276",
+      "term": "想",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "4489"
+      ],
+      "glosses": [
+        "思想"
+      ],
+      "note": "思想，表示思考"
+    },
+    {
+      "id": "cn-277",
+      "term": "知道",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "6654"
+      ],
+      "glosses": [
+        "知道"
+      ],
+      "note": "知道"
+    },
+    {
+      "id": "cn-278",
+      "term": "不知道",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "3147"
+      ],
+      "glosses": [
+        "不知道1-2"
+      ],
+      "note": "不知道"
+    },
+    {
+      "id": "cn-279",
+      "term": "明白",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "6654"
+      ],
+      "glosses": [
+        "知道"
+      ],
+      "note": "知道，也表示懂"
+    },
+    {
+      "id": "cn-280",
+      "term": "不明白",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "4639"
+      ],
+      "glosses": [
+        "不知道1-1"
+      ],
+      "note": "不知道，表示不懂"
+    },
+    {
+      "id": "cn-281",
+      "term": "漂亮",
+      "category": "情绪描述",
+      "kind": "alias",
+      "clips": [
+        "4871"
+      ],
+      "glosses": [
+        "美"
+      ],
+      "note": "美"
+    },
+    {
+      "id": "cn-282",
+      "term": "好",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "2092"
+      ],
+      "glosses": [
+        "好"
+      ],
+      "note": "好"
+    },
+    {
+      "id": "cn-283",
+      "term": "坏",
+      "category": "情绪描述",
+      "kind": "exact",
+      "clips": [
+        "1688"
+      ],
+      "glosses": [
+        "坏"
+      ],
+      "note": "坏"
+    },
+    {
+      "id": "cn-284",
+      "term": "是",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "0198"
+      ],
+      "glosses": [
+        "是"
+      ],
+      "note": "是"
+    },
+    {
+      "id": "cn-285",
+      "term": "不是",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "3439"
+      ],
+      "glosses": [
+        "不是"
+      ],
+      "note": "不是"
+    },
+    {
+      "id": "cn-286",
+      "term": "有",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "4910"
+      ],
+      "glosses": [
+        "有"
+      ],
+      "note": "有"
+    },
+    {
+      "id": "cn-287",
+      "term": "没有",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "0999"
+      ],
+      "glosses": [
+        "没有1-2"
+      ],
+      "note": "无"
+    },
+    {
+      "id": "cn-288",
+      "term": "可以",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "2498"
+      ],
+      "glosses": [
+        "可以"
+      ],
+      "note": "可以"
+    },
+    {
+      "id": "cn-289",
+      "term": "不可以",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "2958"
+      ],
+      "glosses": [
+        "不行2-1"
+      ],
+      "note": "不行，指外界条件不允许"
+    },
+    {
+      "id": "cn-290",
+      "term": "会",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "5554"
+      ],
+      "glosses": [
+        "会"
+      ],
+      "note": "会"
+    },
+    {
+      "id": "cn-291",
+      "term": "不会",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "4639"
+      ],
+      "glosses": [
+        "不知道1-1"
+      ],
+      "note": "不知道，指不懂或不会做"
+    },
+    {
+      "id": "cn-292",
+      "term": "要",
+      "category": "交流功能",
+      "kind": "exact",
+      "clips": [
+        "0317"
+      ],
+      "glosses": [
+        "要"
+      ],
+      "note": "要"
+    },
+    {
+      "id": "cn-293",
+      "term": "不要",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "0927"
+      ],
+      "glosses": [
+        "不"
+      ],
+      "note": "不，表示别或勿"
+    },
+    {
+      "id": "cn-294",
+      "term": "想要",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "0317"
+      ],
+      "glosses": [
+        "要"
+      ],
+      "note": "要，取想得到之意"
+    },
+    {
+      "id": "cn-295",
+      "term": "不能",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "5877"
+      ],
+      "glosses": [
+        "不行2-2"
+      ],
+      "note": "不行，指自身条件不允许"
+    },
+    {
+      "id": "cn-296",
+      "term": "能",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "2498"
+      ],
+      "glosses": [
+        "可以"
+      ],
+      "note": "可以，表示能够"
+    },
+    {
+      "id": "cn-297",
+      "term": "请重复",
+      "category": "交流功能",
+      "kind": "sequence",
+      "clips": [
+        "3903",
+        "5574"
+      ],
+      "glosses": [
+        "请",
+        "反复"
+      ],
+      "note": "词汇组合演示"
+    },
+    {
+      "id": "cn-298",
+      "term": "慢一点",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "0369"
+      ],
+      "glosses": [
+        "慢1-1"
+      ],
+      "note": "慢，表达速度缓慢"
+    },
+    {
+      "id": "cn-299",
+      "term": "快一点",
+      "category": "交流功能",
+      "kind": "alias",
+      "clips": [
+        "0477"
+      ],
+      "glosses": [
+        "快"
+      ],
+      "note": "快，表达动作迅速"
+    },
+    {
+      "id": "cn-300",
+      "term": "听不见",
+      "category": "交流功能",
+      "kind": "missing",
+      "clips": [],
+      "glosses": [],
+      "note": "缺少听不见的整词示范"
+    }
+  ]
+}

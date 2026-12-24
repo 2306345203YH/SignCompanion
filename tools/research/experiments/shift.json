@@ -1,0 +1,132 @@
+[
+  {
+    "name": "base",
+    "top1": 1567,
+    "top3": 1719,
+    "accepted": 1410,
+    "correct": 1348,
+    "wrong": 62,
+    "false_accept": 23,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=1, t=25, a=0.35",
+    "top1": 1563,
+    "top3": 1723,
+    "accepted": 1460,
+    "correct": 1385,
+    "wrong": 75,
+    "false_accept": 22,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=1, t=25, a=0.75",
+    "top1": 1554,
+    "top3": 1723,
+    "accepted": 1462,
+    "correct": 1382,
+    "wrong": 80,
+    "false_accept": 23,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=1, t=75, a=0.35",
+    "top1": 1569,
+    "top3": 1728,
+    "accepted": 1463,
+    "correct": 1387,
+    "wrong": 76,
+    "false_accept": 24,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=1, t=75, a=0.75",
+    "top1": 1568,
+    "top3": 1725,
+    "accepted": 1477,
+    "correct": 1395,
+    "wrong": 82,
+    "false_accept": 27,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=1, t=210, a=0.35",
+    "top1": 1566,
+    "top3": 1722,
+    "accepted": 1416,
+    "correct": 1353,
+    "wrong": 63,
+    "false_accept": 22,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=1, t=210, a=0.75",
+    "top1": 1567,
+    "top3": 1722,
+    "accepted": 1431,
+    "correct": 1368,
+    "wrong": 63,
+    "false_accept": 23,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=2, t=25, a=0.35",
+    "top1": 1551,
+    "top3": 1723,
+    "accepted": 1453,
+    "correct": 1373,
+    "wrong": 80,
+    "false_accept": 22,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=2, t=25, a=0.75",
+    "top1": 1549,
+    "top3": 1722,
+    "accepted": 1455,
+    "correct": 1366,
+    "wrong": 89,
+    "false_accept": 24,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=2, t=75, a=0.35",
+    "top1": 1576,
+    "top3": 1727,
+    "accepted": 1459,
+    "correct": 1379,
+    "wrong": 80,
+    "false_accept": 24,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=2, t=75, a=0.75",
+    "top1": 1559,
+    "top3": 1723,
+    "accepted": 1477,
+    "correct": 1389,
+    "wrong": 88,
+    "false_accept": 26,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=2, t=210, a=0.35",
+    "top1": 1564,
+    "top3": 1718,
+    "accepted": 1418,
+    "correct": 1351,
+    "wrong": 67,
+    "false_accept": 22,
+    "synthetic_ok": 8
+  },
+  {
+    "name": "shift=2, t=210, a=0.75",
+    "top1": 1564,
+    "top3": 1720,
+    "accepted": 1429,
+    "correct": 1357,
+    "wrong": 72,
+    "false_accept": 21,
+    "synthetic_ok": 8
+  }
+]

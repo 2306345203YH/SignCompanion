@@ -1,0 +1,106 @@
+{
+  "people": [
+    9,
+    10
+  ],
+  "known": 472,
+  "outside": 200,
+  "frames_per_mode": 12477,
+  "sha256": "5b8ac734fb2ef224f27573f04041fe78a464a7d0dd1b1ffe9b137f2c60ea08dc",
+  "042": {
+    "classifier": "b1b87ec009f3786e34da569cbefda428a47996599db9fcc368d2180fa4156869",
+    "model": "3f7f0cbaded799dc941ddd79b5ac4e2e5d0fcc7cf0b6086c803b8186ca6adafa",
+    "normal": {
+      "correct": 310,
+      "wrong": 2,
+      "retry": 160,
+      "outside": 8,
+      "errors": [
+        "9/0831>5504",
+        "9/1925>5742"
+      ]
+    },
+    "mirror": {
+      "correct": 68,
+      "wrong": 7,
+      "retry": 397,
+      "outside": 1,
+      "errors": [
+        "9/0396>6264",
+        "9/3993>6254",
+        "10/3299>3645",
+        "10/4466>2187",
+        "10/5610>0317",
+        "10/6254>3993",
+        "10/2133>6264"
+      ]
+    },
+    "tilt_right": {
+      "correct": 318,
+      "wrong": 1,
+      "retry": 153,
+      "outside": 6,
+      "errors": [
+        "9/1925>5742"
+      ]
+    },
+    "tilt_left": {
+      "correct": 307,
+      "wrong": 2,
+      "retry": 163,
+      "outside": 6,
+      "errors": [
+        "9/1925>5742",
+        "9/5610>0317"
+      ]
+    }
+  },
+  "043": {
+    "classifier": "b1b87ec009f3786e34da569cbefda428a47996599db9fcc368d2180fa4156869",
+    "model": "90e688f5d2798b90adf95f1c1bd962e9fab0267bece176e796d1ddfe5d156d0f",
+    "normal": {
+      "correct": 312,
+      "wrong": 2,
+      "retry": 158,
+      "outside": 8,
+      "errors": [
+        "9/0831>5504",
+        "9/1925>5742"
+      ]
+    },
+    "mirror": {
+      "correct": 68,
+      "wrong": 7,
+      "retry": 397,
+      "outside": 1,
+      "errors": [
+        "9/0396>6264",
+        "9/3993>6254",
+        "10/3299>3645",
+        "10/4466>2187",
+        "10/5610>0317",
+        "10/6254>3993",
+        "10/2133>6264"
+      ]
+    },
+    "tilt_right": {
+      "correct": 319,
+      "wrong": 1,
+      "retry": 152,
+      "outside": 6,
+      "errors": [
+        "9/1925>5742"
+      ]
+    },
+    "tilt_left": {
+      "correct": 306,
+      "wrong": 2,
+      "retry": 164,
+      "outside": 6,
+      "errors": [
+        "9/1925>5742",
+        "9/5610>0317"
+      ]
+    }
+  }
+}

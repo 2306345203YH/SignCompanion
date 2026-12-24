@@ -1,0 +1,115 @@
+{
+  "model": "5a13c8fba369684e388bf40d84da80d93da15d2d36c322d7a164411a8b79e0f4",
+  "classifier": "93e15bd15ac8d986ce9e98403eab69fd3f136f29b91b4405a7f914e7d0c89a93",
+  "examples": {
+    "你好": {
+      "top": "9001",
+      "accepted": true,
+      "term": "你好"
+    },
+    "早上好": {
+      "top": "9001",
+      "accepted": true,
+      "term": "早上好"
+    },
+    "下午好": {
+      "top": "9001",
+      "accepted": true,
+      "term": "下午好"
+    },
+    "晚上好": {
+      "top": "9001",
+      "accepted": true,
+      "term": "晚上好"
+    },
+    "09": {
+      "top": "9001",
+      "accepted": false,
+      "term": ""
+    },
+    "10": {
+      "top": "9001",
+      "accepted": true,
+      "term": ""
+    }
+  },
+  "phrases": [
+    {
+      "term": "热水",
+      "frames": 15,
+      "accepted": false,
+      "top": [
+        "5239",
+        "4441",
+        "1879"
+      ],
+      "compare": false
+    },
+    {
+      "term": "热爱",
+      "frames": 17,
+      "accepted": false,
+      "top": [
+        "3672",
+        "3368",
+        "2229"
+      ],
+      "compare": false
+    },
+    {
+      "term": "疼爱",
+      "frames": 22,
+      "accepted": false,
+      "top": [
+        "3672",
+        "0253",
+        "5051"
+      ],
+      "compare": false
+    },
+    {
+      "term": "是不是",
+      "frames": 15,
+      "accepted": true,
+      "top": [
+        "3439",
+        "0109",
+        "2694"
+      ],
+      "compare": false
+    },
+    {
+      "term": "水笔",
+      "frames": 15,
+      "accepted": false,
+      "top": [
+        "3149",
+        "0488",
+        "6571"
+      ],
+      "compare": false
+    },
+    {
+      "term": "药水",
+      "frames": 12,
+      "accepted": false,
+      "top": [
+        "1167",
+        "4240",
+        "4851"
+      ],
+      "compare": false
+    },
+    {
+      "term": "二手市场",
+      "frames": 27,
+      "accepted": false,
+      "top": [
+        "4897",
+        "1747",
+        "5291"
+      ],
+      "compare": false
+    }
+  ]
+}

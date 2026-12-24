@@ -1,0 +1,22 @@
+{
+  "before": {
+    "SignRecognizer.cs": "f25ddbc43cfbcd4372b8067be7a9c4ccd0fdf473197a337643c10836140a1219",
+    "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+    "sign_catalog_300.json": "7191e52bdf12072c3fd95b7a3c7a027d09ddb36f0bf362fab96ea36ed81a1aae"
+  },
+  "after": {
+    "SignRecognizer.cs": "603a56bcd7ac0c645e76d3b2416c3b86d83bd7dc3cad3d504e66bae7fcd0ac3d",
+    "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+    "sign_catalog_300.json": "4a98f767ce7e1c6fe5e2e1ac5e89851ff8d4907482adff3bf1ee93ab26740c0c"
+  },
+  "inputs": {
+    "natural": "92f284ca8845f740f51f43575f5a6cfda1deaab4200bf2976a0121e74714dda4",
+    "12": "b354e42fb6c795cc62425aced78686ff29d0a27c12c63bb7c5a16aa20971e715",
+    "24": "2ec4a25733e76d646c652c7a773daddf889d588c5394ca937c29074b20426b91"
+  },
+  "extra": "18e7c7e905aca12af52284876692b2ceea5f6408ca97ac9baffe31fcbb7ca708",
+  "rows": 450,
+  "reference": "911d36beefd332757ce3116e9e42076bdb1734231a632c6896eaacae3453034c",
+  "current": "8a551168a68901ca298caeca9461902e3f5f876783235b79b4c5183d59d4c8c4",
+  "changed_since_051": 0
+}

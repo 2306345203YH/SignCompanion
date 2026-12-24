@@ -1,0 +1,63 @@
+{
+  "builds": {
+    "051": {
+      "SignRecognizer.cs": "643d2d8e4d265d9e915ee122c6c6e2f866e109d28679fc5021d28e28b6df2fe6",
+      "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+      "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d"
+    },
+    "052": {
+      "SignRecognizer.cs": "603a56bcd7ac0c645e76d3b2416c3b86d83bd7dc3cad3d504e66bae7fcd0ac3d",
+      "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+      "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d"
+    }
+  },
+  "counts": {
+    "new": 252,
+    "previous": 636,
+    "pairs": 972
+  },
+  "changes": [
+    {
+      "index": 430,
+      "group": "previous",
+      "source": "ef4e6686f0383692d86e3f172fc7a39b33d20328348162a6d35ae339b8865175",
+      "before": {
+        "n": 32,
+        "good": 32,
+        "detected": 15,
+        "id": null,
+        "top": [
+          "0396",
+          "2102",
+          "1658"
+        ],
+        "score": 0.32277837,
+        "gap": 0.17974888,
+        "nearest": 28.903198,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 32,
+        "good": 32,
+        "detected": 15,
+        "id": "0396",
+        "top": [
+          "0396",
+          "2102",
+          "1658"
+        ],
+        "score": 0.32277837,
+        "gap": 0.17974888,
+        "nearest": 28.903198,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    }
+  ],
+  "detail": "1a8afa94c0671c3237f5c0ddc7d4cd00e3944d7cf9afdb7786380b16cbc25a4e"
+}

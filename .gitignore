@@ -1,0 +1,46 @@
+node_modules/
+dist/
+*.log
+.work/
+unity/.utmp/
+.vite/
+
+# Unity generated files
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Bb]uilds/
+unity/[Ll]ogs/
+unity/[Uu]ser[Ss]ettings/
+unity/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# Local builds, signing material and training caches
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pfx
+*.pem
+.env*
+__pycache__/
+*.pyc
+*.npz
+/unity/unity-build-report.txt
+/unity/Assets/Resources/Fonts/simhei.ttf*
+/unity/Assets/SignVideos/
+/unity/Assets/SignVideos.meta
+
+# Local prototypes, previews and project journals
+/*.png
+/mobile/
+/src/
+/public/
+/design-system/
+/index.html
+/package*.json
+/MODEL_CREDITS.md
+/task_plan.md
+/progress.md
+/findings.md
+/椛暗式-言和ver1.0/

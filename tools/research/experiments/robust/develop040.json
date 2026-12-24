@@ -1,0 +1,884 @@
+{
+  "training_sha256": "e98bb6f05bb91a564fa3c9dca2ec2b093bd542d040db33f5c990753a43729ebc",
+  "frames_sha256": "c16091a70117d5b3d41594bbb08594e7332c2572b01cb4d35407917cd27343f7",
+  "frames": 51319,
+  "versions": {
+    "039": {
+      "classifier": "e63064b8c548e7bcc5c9f991aab53b62f1a936ce76ebebe1d4d1e2e270b47b69",
+      "trainer": "8a37a1e1a90e11d60f8fdcc9df3cbe8c9c53ad6657ea6991485f51f189acfdce",
+      "folds": [
+        "91fb2e01b0f8b2fd1bc7067c6a0624c7ca7f455b03a8d3da112b3ae8443c2e08",
+        "4985e9d624c801f94f907be98f85adbf48b577863b316c4924e22319f66d99b9",
+        "6667c1300fbbd31bcd56826cc00145f6879012ca9c78e4226478767110a8e0ee",
+        "30de6937b20f1cda77ba4956224215a7373757efacb1281ca894dc122b2258cb",
+        "0d70ab279850b44f6c54074b7401f8e6bc42834f451fe788c5cf8d73c7be2a2b",
+        "d23a03a7a94de78d01ba9f7b715c611cc5b20fdad07b7e30ea962bd76d1bf8b3",
+        "1efe1a205591b898c886073183841851ae28e505b71d629a2edd2f532712f7fb",
+        "23483a594991cbe46c5030e7f952dc3cea372e4571c4a27b128d994f18839679"
+      ],
+      "totals": {
+        "word": {
+          "correct": 312,
+          "wrong": 5,
+          "concrete": 0,
+          "greeting": 0,
+          "compare": 60,
+          "retry": 320,
+          "includes_target": 55,
+          "n": 697
+        },
+        "pending": {
+          "correct": 0,
+          "wrong": 0,
+          "concrete": 1,
+          "greeting": 0,
+          "compare": 1,
+          "retry": 5,
+          "n": 7
+        },
+        "outside": {
+          "correct": 0,
+          "wrong": 0,
+          "concrete": 24,
+          "greeting": 0,
+          "compare": 14,
+          "retry": 666,
+          "n": 704
+        }
+      },
+      "review": [
+        [
+          "01",
+          "427",
+          "2187"
+        ],
+        [
+          "01",
+          "049",
+          "3153"
+        ],
+        [
+          "01",
+          "285",
+          "5634"
+        ],
+        [
+          "01",
+          "404",
+          "5648"
+        ],
+        [
+          "01",
+          "818",
+          "3670"
+        ],
+        [
+          "02",
+          "285",
+          "5634"
+        ],
+        [
+          "02",
+          "404",
+          "5648"
+        ],
+        [
+          "02",
+          "700",
+          "1224"
+        ],
+        [
+          "03",
+          "154",
+          null
+        ],
+        [
+          "03",
+          "239",
+          "6450"
+        ],
+        [
+          "03",
+          "404",
+          "5648"
+        ],
+        [
+          "03",
+          "700",
+          "1224"
+        ],
+        [
+          "04",
+          "049",
+          "3153"
+        ],
+        [
+          "04",
+          "336",
+          "0963"
+        ],
+        [
+          "04",
+          "359",
+          "1062"
+        ],
+        [
+          "04",
+          "700",
+          "1224"
+        ],
+        [
+          "05",
+          "498",
+          "6304"
+        ],
+        [
+          "05",
+          "285",
+          "5634"
+        ],
+        [
+          "05",
+          "818",
+          "3670"
+        ],
+        [
+          "06",
+          "239",
+          "6450"
+        ],
+        [
+          "06",
+          "498",
+          "6304"
+        ],
+        [
+          "06",
+          "049",
+          "3153"
+        ],
+        [
+          "06",
+          "285",
+          "5634"
+        ],
+        [
+          "06",
+          "386",
+          "5166"
+        ],
+        [
+          "07",
+          "154",
+          null
+        ],
+        [
+          "07",
+          "285",
+          "5634"
+        ],
+        [
+          "07",
+          "386",
+          "5166"
+        ],
+        [
+          "07",
+          "700",
+          "1224"
+        ],
+        [
+          "07",
+          "754",
+          "5239"
+        ],
+        [
+          "08",
+          "014",
+          null
+        ],
+        [
+          "08",
+          "020",
+          "1325"
+        ],
+        [
+          "08",
+          "157",
+          [
+            "5421",
+            "4441"
+          ]
+        ],
+        [
+          "08",
+          "460",
+          null
+        ],
+        [
+          "08",
+          "586",
+          null
+        ],
+        [
+          "08",
+          "359",
+          "1062"
+        ],
+        [
+          "08",
+          "404",
+          "5648"
+        ]
+      ],
+      "outside_without_404": {
+        "correct": 0,
+        "wrong": 0,
+        "concrete": 20,
+        "greeting": 0,
+        "compare": 14,
+        "retry": 662,
+        "n": 696
+      },
+      "source_404": [
+        "5648",
+        "5648",
+        "5648",
+        null,
+        null,
+        null,
+        null,
+        "5648"
+      ],
+      "by_person": {
+        "01": {
+          "word": {
+            "correct": 53,
+            "wrong": 1,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 3,
+            "retry": 31,
+            "includes_target": 3,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 4,
+            "greeting": 0,
+            "compare": 4,
+            "retry": 80,
+            "n": 88
+          }
+        },
+        "02": {
+          "word": {
+            "correct": 36,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 7,
+            "retry": 45,
+            "includes_target": 6,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 3,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 85,
+            "n": 88
+          }
+        },
+        "03": {
+          "word": {
+            "correct": 22,
+            "wrong": 1,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 8,
+            "retry": 56,
+            "includes_target": 7,
+            "n": 87
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 1,
+            "n": 1
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 2,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 86,
+            "n": 88
+          }
+        },
+        "04": {
+          "word": {
+            "correct": 58,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 6,
+            "retry": 24,
+            "includes_target": 5,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 4,
+            "greeting": 0,
+            "compare": 4,
+            "retry": 80,
+            "n": 88
+          }
+        },
+        "05": {
+          "word": {
+            "correct": 42,
+            "wrong": 1,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 9,
+            "retry": 36,
+            "includes_target": 7,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 2,
+            "greeting": 0,
+            "compare": 1,
+            "retry": 85,
+            "n": 88
+          }
+        },
+        "06": {
+          "word": {
+            "correct": 38,
+            "wrong": 2,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 5,
+            "retry": 43,
+            "includes_target": 5,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 3,
+            "greeting": 0,
+            "compare": 2,
+            "retry": 83,
+            "n": 88
+          }
+        },
+        "07": {
+          "word": {
+            "correct": 39,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 15,
+            "retry": 33,
+            "includes_target": 15,
+            "n": 87
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 1,
+            "n": 1
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 4,
+            "greeting": 0,
+            "compare": 3,
+            "retry": 81,
+            "n": 88
+          }
+        },
+        "08": {
+          "word": {
+            "correct": 24,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 7,
+            "retry": 52,
+            "includes_target": 7,
+            "n": 83
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 1,
+            "greeting": 0,
+            "compare": 1,
+            "retry": 3,
+            "n": 5
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 2,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 86,
+            "n": 88
+          }
+        }
+      },
+      "predictions_sha256": "29118f195a16ef43ef2ced8a032e7070c8bf8dc86aee78cec22fd087c0a07d42"
+    },
+    "040": {
+      "classifier": "f76c0aa4c718c7e231449cd7cc6c5b98245f6840e3e0f234111d90c7da60f359",
+      "trainer": "790097a72ea4e63ac9d3b97774c77c044c5f288f42a836f740725495f449d469",
+      "folds": [
+        "4e412feada96435a73c4833e78000459a5983df6ae93cded4ffc8822917b92a2",
+        "72e9faf00f5a267fe72b3c4a16af7c98be7995f020ad6d8fd0bbae2ce1652570",
+        "e54a4f535632ad0b974369f6f2443e58338fcbfc52458f0f8f7511af4bbde927",
+        "ec4104f2e6ff55213f2279dcd65caeca4011c4b2d20f07910b7d06f6bac15602",
+        "81bd188d8f5bc5401775c0e0e5036e6576312564d78774bfcfa58dfdc7707abd",
+        "89d54c9d68664b362887ea00278b5a0090c456d4f90f9a3589c4940d8540449c",
+        "7c1690f11cebed41766b7990e833d6707e583914efaa8a1b7bdb17f50b5061c4",
+        "7beb97305c161a7ad28ba3e134370494d57bf42516e2da11b6af20659cd6e428"
+      ],
+      "totals": {
+        "word": {
+          "correct": 400,
+          "wrong": 3,
+          "concrete": 0,
+          "greeting": 0,
+          "compare": 39,
+          "retry": 255,
+          "includes_target": 37,
+          "n": 697
+        },
+        "pending": {
+          "correct": 0,
+          "wrong": 0,
+          "concrete": 0,
+          "greeting": 0,
+          "compare": 1,
+          "retry": 6,
+          "n": 7
+        },
+        "outside": {
+          "correct": 0,
+          "wrong": 0,
+          "concrete": 5,
+          "greeting": 0,
+          "compare": 4,
+          "retry": 695,
+          "n": 704
+        }
+      },
+      "review": [
+        [
+          "01",
+          "285",
+          "5634"
+        ],
+        [
+          "01",
+          "404",
+          "5648"
+        ],
+        [
+          "02",
+          "700",
+          "1224"
+        ],
+        [
+          "03",
+          "154",
+          null
+        ],
+        [
+          "04",
+          "700",
+          "1224"
+        ],
+        [
+          "05",
+          "113",
+          "6654"
+        ],
+        [
+          "06",
+          "239",
+          "6450"
+        ],
+        [
+          "06",
+          "498",
+          "6304"
+        ],
+        [
+          "06",
+          "049",
+          "3153"
+        ],
+        [
+          "07",
+          "154",
+          null
+        ],
+        [
+          "08",
+          "014",
+          null
+        ],
+        [
+          "08",
+          "020",
+          [
+            "1325",
+            "2092"
+          ]
+        ],
+        [
+          "08",
+          "157",
+          null
+        ],
+        [
+          "08",
+          "460",
+          null
+        ],
+        [
+          "08",
+          "586",
+          null
+        ]
+      ],
+      "outside_without_404": {
+        "correct": 0,
+        "wrong": 0,
+        "concrete": 4,
+        "greeting": 0,
+        "compare": 4,
+        "retry": 688,
+        "n": 696
+      },
+      "source_404": [
+        "5648",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "by_person": {
+        "01": {
+          "word": {
+            "correct": 65,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 4,
+            "retry": 19,
+            "includes_target": 4,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 2,
+            "greeting": 0,
+            "compare": 2,
+            "retry": 84,
+            "n": 88
+          }
+        },
+        "02": {
+          "word": {
+            "correct": 47,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 6,
+            "retry": 35,
+            "includes_target": 6,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 1,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 87,
+            "n": 88
+          }
+        },
+        "03": {
+          "word": {
+            "correct": 31,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 3,
+            "retry": 53,
+            "includes_target": 3,
+            "n": 87
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 1,
+            "n": 1
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 88,
+            "n": 88
+          }
+        },
+        "04": {
+          "word": {
+            "correct": 66,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 5,
+            "retry": 17,
+            "includes_target": 4,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 1,
+            "greeting": 0,
+            "compare": 1,
+            "retry": 86,
+            "n": 88
+          }
+        },
+        "05": {
+          "word": {
+            "correct": 55,
+            "wrong": 1,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 7,
+            "retry": 25,
+            "includes_target": 6,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 88,
+            "n": 88
+          }
+        },
+        "06": {
+          "word": {
+            "correct": 48,
+            "wrong": 2,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 6,
+            "retry": 32,
+            "includes_target": 6,
+            "n": 88
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 0,
+            "n": 0
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 1,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 87,
+            "n": 88
+          }
+        },
+        "07": {
+          "word": {
+            "correct": 59,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 4,
+            "retry": 24,
+            "includes_target": 4,
+            "n": 87
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 1,
+            "n": 1
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 1,
+            "retry": 87,
+            "n": 88
+          }
+        },
+        "08": {
+          "word": {
+            "correct": 29,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 4,
+            "retry": 50,
+            "includes_target": 4,
+            "n": 83
+          },
+          "pending": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 1,
+            "retry": 4,
+            "n": 5
+          },
+          "outside": {
+            "correct": 0,
+            "wrong": 0,
+            "concrete": 0,
+            "greeting": 0,
+            "compare": 0,
+            "retry": 88,
+            "n": 88
+          }
+        }
+      },
+      "predictions_sha256": "7ef5368d79fee83bfc695a3c6aed8f273990bbdcbd0beaa08ca243a3f1ffc033"
+    }
+  }
+}

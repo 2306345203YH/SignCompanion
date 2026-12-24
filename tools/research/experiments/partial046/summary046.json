@@ -1,0 +1,380 @@
+{
+  "source": "f945c79da35cbf292db048fc9de3dce53f43fae87a0d431e9d2dda9b07b1b00e",
+  "runtime": "0a9414a6b52454e4352b5b21beac7427632205f4c25c5cb1bc503464adda8502",
+  "samples": 38877,
+  "folds": [
+    "072029b93a5a304d94f912c2e3a3c1d50325062878004a7eab6b7b69d1a3fbf3",
+    "f46da2eaf5f2be7d9dc049527435cfa7f08386990c3ecc1da574037d0bd6a8e0",
+    "563df9382bcc9ce48f0772fcd2007962d41dfb10b48cf3d8818dcaa9a5134e07",
+    "ed46345b43b81ce887b78dccde0253d86f9b5f5e2d58bd3d61763faabbf98dd5",
+    "8ffe05ec7fc34fce18f156f58d9525998fd47dca34d443bfd361210193d305a6",
+    "9339a8cb9335ee2228e79635e137f21345a319a62e1647a9feee4ef1bd33b4cc",
+    "6a7e5ead04b282e8fc9447fb652aedeb5547b66dc890900b528b2583cd9bdaa6",
+    "05209a6a85eae409e511506064f45cd4c751a9e3706dc30970f4c7573df31f8e"
+  ],
+  "unique": 38454,
+  "inputs": "d3514995627d7a4acb885fdead0dc7c89f55e5b0d4d6553166d2d6d52261f3c1",
+  "changes": "0818f8fb13cf3993d40d077fb60be7f36e12a8bb310848fb210df5e35b28af85",
+  "stats": {
+    "hello": {
+      "n": 434,
+      "greet": 280,
+      "hello": 167,
+      "retry": 143,
+      "hints": 0,
+      "muted": 0,
+      "compare": 11,
+      "suggestion": 0,
+      "signer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "adjacent": {
+      "n": 616,
+      "greet": 26,
+      "hello": 0,
+      "retry": 532,
+      "hints": 170,
+      "muted": 0,
+      "compare": 58,
+      "suggestion": 0,
+      "signer": [
+        9,
+        37,
+        0,
+        11,
+        63,
+        2,
+        13,
+        35
+      ]
+    },
+    "pending": {
+      "n": 12,
+      "greet": 0,
+      "hello": 0,
+      "retry": 11,
+      "hints": 0,
+      "muted": 0,
+      "compare": 1,
+      "suggestion": 0,
+      "signer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "other": {
+      "n": 21456,
+      "greet": 321,
+      "hello": 1,
+      "retry": 18307,
+      "hints": 0,
+      "muted": 0,
+      "compare": 874,
+      "suggestion": 79,
+      "signer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "triples": {
+      "n": 15936,
+      "greet": 345,
+      "hello": 0,
+      "retry": 15382,
+      "hints": 1,
+      "muted": 10,
+      "compare": 209,
+      "suggestion": 0,
+      "signer": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "adjacent_negative": {
+      "n": 2240,
+      "greet": 73,
+      "hello": 0,
+      "retry": 2095,
+      "hints": 0,
+      "muted": 0,
+      "compare": 72,
+      "suggestion": 0,
+      "signer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "singles": {
+      "n": 5440,
+      "greet": 0,
+      "hello": 0,
+      "retry": 3274,
+      "hints": 0,
+      "muted": 0,
+      "compare": 318,
+      "suggestion": 63,
+      "signer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "you_other": {
+      "n": 5312,
+      "greet": 0,
+      "hello": 0,
+      "retry": 5312,
+      "hints": 1,
+      "muted": 0,
+      "compare": 0,
+      "suggestion": 0,
+      "signer": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "other_good": {
+      "n": 5312,
+      "greet": 33,
+      "hello": 0,
+      "retry": 5155,
+      "hints": 0,
+      "muted": 0,
+      "compare": 124,
+      "suggestion": 0,
+      "signer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "separated": {
+      "n": 5312,
+      "greet": 312,
+      "hello": 0,
+      "retry": 4915,
+      "hints": 0,
+      "muted": 10,
+      "compare": 85,
+      "suggestion": 0,
+      "signer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pre0x1": {
+      "n": 77,
+      "greet": 0,
+      "hello": 0,
+      "retry": 77,
+      "hints": 35,
+      "muted": 0,
+      "compare": 0,
+      "suggestion": 0,
+      "signer": [
+        4,
+        6,
+        0,
+        3,
+        9,
+        1,
+        3,
+        9
+      ]
+    },
+    "pre0x2": {
+      "n": 77,
+      "greet": 0,
+      "hello": 0,
+      "retry": 77,
+      "hints": 12,
+      "muted": 0,
+      "compare": 0,
+      "suggestion": 0,
+      "signer": [
+        0,
+        4,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0
+      ]
+    },
+    "pre4x1": {
+      "n": 77,
+      "greet": 0,
+      "hello": 0,
+      "retry": 77,
+      "hints": 36,
+      "muted": 0,
+      "compare": 0,
+      "suggestion": 0,
+      "signer": [
+        4,
+        6,
+        0,
+        3,
+        10,
+        1,
+        3,
+        9
+      ]
+    },
+    "pre4x2": {
+      "n": 77,
+      "greet": 0,
+      "hello": 0,
+      "retry": 77,
+      "hints": 14,
+      "muted": 0,
+      "compare": 0,
+      "suggestion": 0,
+      "signer": [
+        0,
+        4,
+        0,
+        0,
+        8,
+        0,
+        2,
+        0
+      ]
+    },
+    "post0x1": {
+      "n": 77,
+      "greet": 18,
+      "hello": 0,
+      "retry": 55,
+      "hints": 24,
+      "muted": 0,
+      "compare": 4,
+      "suggestion": 0,
+      "signer": [
+        0,
+        6,
+        0,
+        2,
+        6,
+        0,
+        2,
+        8
+      ]
+    },
+    "post0x2": {
+      "n": 77,
+      "greet": 1,
+      "hello": 0,
+      "retry": 56,
+      "hints": 7,
+      "muted": 0,
+      "compare": 20,
+      "suggestion": 0,
+      "signer": [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    "post4x1": {
+      "n": 77,
+      "greet": 7,
+      "hello": 0,
+      "retry": 62,
+      "hints": 30,
+      "muted": 0,
+      "compare": 8,
+      "suggestion": 0,
+      "signer": [
+        1,
+        7,
+        0,
+        3,
+        8,
+        0,
+        2,
+        9
+      ]
+    },
+    "post4x2": {
+      "n": 77,
+      "greet": 0,
+      "hello": 0,
+      "retry": 51,
+      "hints": 12,
+      "muted": 0,
+      "compare": 26,
+      "suggestion": 0,
+      "signer": [
+        0,
+        4,
+        0,
+        0,
+        7,
+        0,
+        1,
+        0
+      ]
+    }
+  }
+}

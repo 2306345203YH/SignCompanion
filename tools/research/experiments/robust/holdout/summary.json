@@ -1,0 +1,89 @@
+{
+  "builds": {
+    "v039": {
+      "Replay.cs": "0a9414a6b52454e4352b5b21beac7427632205f4c25c5cb1bc503464adda8502",
+      "SignModel.bytes": "1835cfeb6d8d94a1f39b81d50f3bf996154be2c497b566573b07c78b7c182a75",
+      "SignRecognizer.cs": "e63064b8c548e7bcc5c9f991aab53b62f1a936ce76ebebe1d4d1e2e270b47b69"
+    },
+    "v040": {
+      "Replay.cs": "0a9414a6b52454e4352b5b21beac7427632205f4c25c5cb1bc503464adda8502",
+      "SignModel.bytes": "e05b6575b03a5c91d6930ebf990c601443e9ffa412a4c962a2f5b7e6179d8588",
+      "SignRecognizer.cs": "f76c0aa4c718c7e231449cd7cc6c5b98245f6840e3e0f234111d90c7da60f359"
+    }
+  },
+  "sha256": {
+    "cases.csv": "e16f1750a7039bf4f197bfd05fab29a0e30df602bc67edd334fafa7193530005",
+    "archives.csv": "238c61ad0b7a98b5286674d752dfce54290306a9b670f55dd9b247f7d1fe6c76",
+    "training.csv": "e98bb6f05bb91a564fa3c9dca2ec2b093bd542d040db33f5c990753a43729ebc",
+    "replay_holdout.py": "0d146be7b32e754289cf4221d2a045dc1bce798c22f3838994ed8a56b8ee3ecb",
+    "train_recognizer.py": "790097a72ea4e63ac9d3b97774c77c044c5f288f42a836f740725495f449d469",
+    "evaluate.py": "208c1fc2290a95b761b2fcbd17ed5bcfafa9360992d3525c4d50aaf517c7e7f1",
+    "extract_hands.py": "1b1cf4d4e6f63e13c8acf3501a96d8c4baa8e258649b07a177ea490efae6cf67",
+    "pose_landmarker_lite.task": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+    "hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "11.zip": "a2c84ab4551096e5d0392d7857132c0514051b3522c17586a40515ec5a657f46",
+    "12.zip": "114e5f3c98d8ee2b9cd1547e3ca59cc92a3402f42dc55e8c4cf92018ecb38b95",
+    "13.zip": "7bbf072b5cef7bb98ff5bb351066179affd28c627f3c188bf6d921fc1d2d64c1"
+  },
+  "fps": 12,
+  "window": 3.6,
+  "aspect": 0.75,
+  "mediapipe": "0.10.35",
+  "av": "17.1.0",
+  "opencv": "5.0.0",
+  "validation": {
+    "v039": {
+      "known": {
+        "retry": 96,
+        "compare": 18,
+        "correct": 59,
+        "wrong": 3
+      },
+      "outside": {
+        "retry": 171,
+        "false_accept": 4,
+        "compare": 1
+      }
+    },
+    "v040": {
+      "known": {
+        "correct": 77,
+        "retry": 79,
+        "compare": 17,
+        "wrong": 3
+      },
+      "outside": {
+        "retry": 175,
+        "false_accept": 1
+      }
+    }
+  },
+  "test": {
+    "v039": {
+      "known": {
+        "retry": 21,
+        "correct": 56,
+        "compare": 10,
+        "wrong": 1
+      },
+      "outside": {
+        "retry": 77,
+        "compare": 4,
+        "false_accept": 7
+      }
+    },
+    "v040": {
+      "known": {
+        "compare": 10,
+        "correct": 65,
+        "retry": 12,
+        "wrong": 1
+      },
+      "outside": {
+        "retry": 85,
+        "false_accept": 2,
+        "compare": 1
+      }
+    }
+  }
+}

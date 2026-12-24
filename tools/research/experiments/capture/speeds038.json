@@ -1,0 +1,226 @@
+{
+  "hashes": {
+    "camera038.json": "15106d4ac6a084c52347a59787f6dabc8e13de6b35677151423c0ce923f491f6",
+    "speeds.py": "e60e4e4c751b9a442b0d35704fbfc06b350c8d04cc235e8206df2ab1bced4461",
+    "compare_speeds.py": "34b4819c7313789d042547ea40c1ff3433d5ce75e1b3d7ea9ee3909d354a6ac6"
+  },
+  "frames_sha256": "0ebf1922607e9d4b50e2ed3da5672ff18a32b96a3fe5134f34f8efa60c919ebe",
+  "outputs_sha256": "39684965ba59fd562d2968dd9428dd1f4094d3c87b55e06dd82ef5ecd46d67e4",
+  "conditions": {
+    "8_24_50": {
+      "total": 240,
+      "correct": 145,
+      "wrong": 2,
+      "retry": 93,
+      "outside": 112,
+      "false_accepts": 1,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "2/1925>5742",
+        "4/1779>5051"
+      ],
+      "source_frames": 5192,
+      "shortened_lead": 20,
+      "unique_frames_used": 5192,
+      "submitted": 15347,
+      "shoulders": 15347,
+      "hands": 4294,
+      "outside_errors": [
+        "8/3525>1879"
+      ],
+      "correct_by_signer": [
+        17,
+        19,
+        16,
+        18,
+        18,
+        18,
+        21,
+        18
+      ],
+      "paired": {}
+    },
+    "8_24_90": {
+      "total": 240,
+      "correct": 149,
+      "wrong": 1,
+      "retry": 90,
+      "outside": 112,
+      "false_accepts": 1,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "4/1779>5051"
+      ],
+      "source_frames": 5192,
+      "shortened_lead": 20,
+      "unique_frames_used": 5192,
+      "submitted": 11616,
+      "shoulders": 11616,
+      "hands": 3180,
+      "outside_errors": [
+        "8/3525>1879"
+      ],
+      "correct_by_signer": [
+        16,
+        19,
+        19,
+        20,
+        20,
+        18,
+        20,
+        17
+      ],
+      "paired": {}
+    },
+    "8_30_90": {
+      "total": 240,
+      "correct": 142,
+      "wrong": 1,
+      "retry": 97,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "4/1779>5051"
+      ],
+      "source_frames": 5192,
+      "shortened_lead": 20,
+      "unique_frames_used": 5192,
+      "submitted": 12672,
+      "shoulders": 12672,
+      "hands": 3546,
+      "outside_errors": [],
+      "correct_by_signer": [
+        15,
+        20,
+        14,
+        18,
+        21,
+        20,
+        20,
+        14
+      ],
+      "paired": {
+        "50": {
+          "gained": 14,
+          "lost": 17
+        },
+        "90": {
+          "gained": 11,
+          "lost": 18
+        }
+      }
+    },
+    "12_24_50": {
+      "total": 240,
+      "correct": 155,
+      "wrong": 2,
+      "retry": 83,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "4/1779>5051",
+        "6/2133>6304"
+      ],
+      "source_frames": 5192,
+      "shortened_lead": 0,
+      "unique_frames_used": 5192,
+      "submitted": 15347,
+      "shoulders": 15347,
+      "hands": 3392,
+      "outside_errors": [],
+      "correct_by_signer": [
+        17,
+        21,
+        19,
+        19,
+        20,
+        18,
+        22,
+        19
+      ],
+      "paired": {}
+    },
+    "12_24_90": {
+      "total": 240,
+      "correct": 131,
+      "wrong": 0,
+      "retry": 109,
+      "outside": 112,
+      "false_accepts": 2,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [],
+      "source_frames": 5192,
+      "shortened_lead": 0,
+      "unique_frames_used": 3999,
+      "submitted": 11616,
+      "shoulders": 11616,
+      "hands": 2549,
+      "outside_errors": [
+        "1/3525>1879",
+        "8/3525>1879"
+      ],
+      "correct_by_signer": [
+        18,
+        17,
+        17,
+        13,
+        18,
+        15,
+        17,
+        16
+      ],
+      "paired": {}
+    },
+    "12_30_90": {
+      "total": 240,
+      "correct": 127,
+      "wrong": 0,
+      "retry": 113,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [],
+      "source_frames": 5192,
+      "shortened_lead": 0,
+      "unique_frames_used": 4449,
+      "submitted": 12672,
+      "shoulders": 12672,
+      "hands": 2787,
+      "outside_errors": [],
+      "correct_by_signer": [
+        18,
+        18,
+        16,
+        17,
+        17,
+        13,
+        16,
+        12
+      ],
+      "paired": {
+        "50": {
+          "gained": 4,
+          "lost": 32
+        },
+        "90": {
+          "gained": 18,
+          "lost": 22
+        }
+      }
+    }
+  }
+}

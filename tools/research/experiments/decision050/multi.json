@@ -1,0 +1,1435 @@
+{
+  "builds": {
+    "049": {
+      "SignRecognizer.cs": "c6b9d8aa7e6afeeea9b31fe83c52fd50018c1e014dc2d631402ae7370ae83ae0",
+      "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+      "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d"
+    },
+    "050": {
+      "SignRecognizer.cs": "f25ddbc43cfbcd4372b8067be7a9c4ccd0fdf473197a337643c10836140a1219",
+      "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+      "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d"
+    }
+  },
+  "counts": {
+    "new": 252,
+    "previous": 636,
+    "pairs": 972
+  },
+  "changes": [
+    {
+      "index": 160,
+      "group": "new",
+      "source": "f8c0a82f68425fba3d8f0f514b058895f65dc813d1f92395c6d84832b7389086",
+      "before": {
+        "n": 35,
+        "good": 35,
+        "detected": 13,
+        "id": "3374",
+        "top": [
+          "3374",
+          "6488",
+          "4897"
+        ],
+        "score": 0.46314588,
+        "gap": 0.3946495,
+        "nearest": 44.44686,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 35,
+        "good": 35,
+        "detected": 13,
+        "id": null,
+        "top": [
+          "3374",
+          "6488",
+          "4897"
+        ],
+        "score": 0.46314588,
+        "gap": 0.3946495,
+        "nearest": 44.44686,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 248,
+      "group": "new",
+      "source": "2c433685375339c1010cafd6126a8dfb51fa7c9d8d8d1eb8b95458cf27e08081",
+      "before": {
+        "n": 33,
+        "good": 33,
+        "detected": 11,
+        "id": null,
+        "top": [
+          "6418",
+          "2386",
+          "5716"
+        ],
+        "score": 0.48277393,
+        "gap": 0.1855804,
+        "nearest": 25.968813,
+        "comparison": [
+          "6418",
+          "2386"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 33,
+        "good": 33,
+        "detected": 11,
+        "id": "6418",
+        "top": [
+          "6418",
+          "2386",
+          "5716"
+        ],
+        "score": 0.48277393,
+        "gap": 0.1855804,
+        "nearest": 25.968813,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 275,
+      "group": "previous",
+      "source": "b131ec3eeecd156de175ddc3853ce50477611418c2e65631ccc2e7884409f22f",
+      "before": {
+        "n": 29,
+        "good": 29,
+        "detected": 17,
+        "id": null,
+        "top": [
+          "1284",
+          "0869",
+          "0886"
+        ],
+        "score": 0.389065,
+        "gap": 0.17867692,
+        "nearest": 42.83949,
+        "comparison": [
+          "1284",
+          "0869"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 29,
+        "good": 29,
+        "detected": 17,
+        "id": "1284",
+        "top": [
+          "1284",
+          "0869",
+          "0886"
+        ],
+        "score": 0.389065,
+        "gap": 0.17867692,
+        "nearest": 42.83949,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 276,
+      "group": "previous",
+      "source": "65dd2c4247316dcf1ead3464608c33225ee6856fcb4f59bb98d85876cd95e208",
+      "before": {
+        "n": 30,
+        "good": 30,
+        "detected": 11,
+        "id": null,
+        "top": [
+          "6571",
+          "2441",
+          "0488"
+        ],
+        "score": 0.3845601,
+        "gap": 0.16158679,
+        "nearest": 33.847157,
+        "comparison": [
+          "6571",
+          "2441"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 30,
+        "good": 30,
+        "detected": 11,
+        "id": "6571",
+        "top": [
+          "6571",
+          "2441",
+          "0488"
+        ],
+        "score": 0.3845601,
+        "gap": 0.16158679,
+        "nearest": 33.847157,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 335,
+      "group": "previous",
+      "source": "f44cf02457165911452bc65c0f679722c392db2ac58733b7acf2a9299cc191c2",
+      "before": {
+        "n": 32,
+        "good": 32,
+        "detected": 10,
+        "id": null,
+        "top": [
+          "4946",
+          "4979",
+          "4235"
+        ],
+        "score": 0.36211562,
+        "gap": 0.25785458,
+        "nearest": 22.16304,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": "4946"
+      },
+      "after": {
+        "n": 32,
+        "good": 32,
+        "detected": 10,
+        "id": "4946",
+        "top": [
+          "4946",
+          "4979",
+          "4235"
+        ],
+        "score": 0.36211562,
+        "gap": 0.25785458,
+        "nearest": 22.16304,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 337,
+      "group": "previous",
+      "source": "4d5943eb407511b9793ca0ab0d8af8de777d4b29ce304678009998dc09ebd875",
+      "before": {
+        "n": 35,
+        "good": 35,
+        "detected": 13,
+        "id": null,
+        "top": [
+          "3149",
+          "4002",
+          "0145"
+        ],
+        "score": 0.4703672,
+        "gap": 0.1976448,
+        "nearest": 23.49869,
+        "comparison": [
+          "3149",
+          "4002"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 35,
+        "good": 35,
+        "detected": 13,
+        "id": "3149",
+        "top": [
+          "3149",
+          "4002",
+          "0145"
+        ],
+        "score": 0.4703672,
+        "gap": 0.1976448,
+        "nearest": 23.49869,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 434,
+      "group": "previous",
+      "source": "5423222ace166a29fc36d86fe4a80110609a121304ad50c304f4eb66aff22233",
+      "before": {
+        "n": 35,
+        "good": 35,
+        "detected": 15,
+        "id": "4079",
+        "top": [
+          "4079",
+          "0999",
+          "4187"
+        ],
+        "score": 0.4597365,
+        "gap": 0.24640465,
+        "nearest": 17.882963,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 35,
+        "good": 35,
+        "detected": 15,
+        "id": null,
+        "top": [
+          "4079",
+          "0999",
+          "4187"
+        ],
+        "score": 0.4597365,
+        "gap": 0.24640465,
+        "nearest": 17.882963,
+        "comparison": [
+          "4079",
+          "0999"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 439,
+      "group": "previous",
+      "source": "207a7d9c6f575ddceb8ab988ff3de620e5e92ef052cd33a8508c5389e8f4035e",
+      "before": {
+        "n": 35,
+        "good": 35,
+        "detected": 13,
+        "id": null,
+        "top": [
+          "5513",
+          "6149",
+          "4046"
+        ],
+        "score": 0.3927281,
+        "gap": 0.18199573,
+        "nearest": 16.452103,
+        "comparison": [
+          "5513",
+          "6149"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 35,
+        "good": 35,
+        "detected": 13,
+        "id": "5513",
+        "top": [
+          "5513",
+          "6149",
+          "4046"
+        ],
+        "score": 0.3927281,
+        "gap": 0.18199573,
+        "nearest": 16.452103,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 442,
+      "group": "previous",
+      "source": "46e3c45b6791bc0bb33f888e313e69c405f03119886f8d394351c0571eeaeeb4",
+      "before": {
+        "n": 34,
+        "good": 34,
+        "detected": 11,
+        "id": null,
+        "top": [
+          "5575",
+          "0963",
+          "4466"
+        ],
+        "score": 0.37819868,
+        "gap": 0.2268562,
+        "nearest": 19.801964,
+        "comparison": [
+          "5575",
+          "0963"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 34,
+        "good": 34,
+        "detected": 11,
+        "id": "5575",
+        "top": [
+          "5575",
+          "0963",
+          "4466"
+        ],
+        "score": 0.37819868,
+        "gap": 0.2268562,
+        "nearest": 19.801964,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 444,
+      "group": "previous",
+      "source": "d9861ad1d1fd3e6fbc422d8eafa78a9ca82e72c139100fff29a714f0831a8f7b",
+      "before": {
+        "n": 33,
+        "good": 33,
+        "detected": 13,
+        "id": null,
+        "top": [
+          "1658",
+          "2694",
+          "0109"
+        ],
+        "score": 0.38454527,
+        "gap": 0.15164027,
+        "nearest": 15.532146,
+        "comparison": [
+          "1658",
+          "2694"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 33,
+        "good": 33,
+        "detected": 13,
+        "id": "1658",
+        "top": [
+          "1658",
+          "2694",
+          "0109"
+        ],
+        "score": 0.38454527,
+        "gap": 0.15164027,
+        "nearest": 15.532146,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 477,
+      "group": "previous",
+      "source": "a3438f15aa0adbeaca31e7603b41152cc40569350327f1c8a3f465acd05d1299",
+      "before": {
+        "n": 35,
+        "good": 35,
+        "detected": 11,
+        "id": "3153",
+        "top": [
+          "3153",
+          "3553",
+          "3903"
+        ],
+        "score": 0.3756131,
+        "gap": 0.26613325,
+        "nearest": 21.993168,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 35,
+        "good": 35,
+        "detected": 11,
+        "id": null,
+        "top": [
+          "3153",
+          "3553",
+          "3903"
+        ],
+        "score": 0.3756131,
+        "gap": 0.26613325,
+        "nearest": 21.993168,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": "3153"
+      }
+    },
+    {
+      "index": 486,
+      "group": "previous",
+      "source": "88b661abb5e74fe14ea2b6337e79c13f44233fe61f98bc27e2ab51bf65a47935",
+      "before": {
+        "n": 32,
+        "good": 32,
+        "detected": 14,
+        "id": null,
+        "top": [
+          "0963",
+          "4871",
+          "3113"
+        ],
+        "score": 0.25216165,
+        "gap": 0.14518565,
+        "nearest": 28.604374,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 32,
+        "good": 32,
+        "detected": 14,
+        "id": "0963",
+        "top": [
+          "0963",
+          "4871",
+          "3113"
+        ],
+        "score": 0.25216165,
+        "gap": 0.14518565,
+        "nearest": 28.604374,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 521,
+      "group": "previous",
+      "source": "f5ce17c128cb2198e44099a4c9b1edef8fb3c431e31efd96eb419318d310a357",
+      "before": {
+        "n": 35,
+        "good": 35,
+        "detected": 22,
+        "id": "0165",
+        "top": [
+          "0165",
+          "3789",
+          "0514"
+        ],
+        "score": 0.391738,
+        "gap": 0.33555093,
+        "nearest": 53.92982,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 35,
+        "good": 35,
+        "detected": 22,
+        "id": null,
+        "top": [
+          "0165",
+          "3789",
+          "0514"
+        ],
+        "score": 0.391738,
+        "gap": 0.33555093,
+        "nearest": 53.92982,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 534,
+      "group": "previous",
+      "source": "ac50593ac46dcee9f86a363b35d65a841b2807d10219a97f20d53dbf830218b7",
+      "before": {
+        "n": 34,
+        "good": 34,
+        "detected": 9,
+        "id": "6304",
+        "top": [
+          "6304",
+          "0356",
+          "2133"
+        ],
+        "score": 0.49312946,
+        "gap": 0.2826744,
+        "nearest": 14.79875,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 34,
+        "good": 34,
+        "detected": 9,
+        "id": null,
+        "top": [
+          "6304",
+          "0356",
+          "2133"
+        ],
+        "score": 0.49312946,
+        "gap": 0.2826744,
+        "nearest": 14.79875,
+        "comparison": [
+          "6304",
+          "0356"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 537,
+      "group": "previous",
+      "source": "8a37f787430fbe4db89d40b569508fc8cdde80f6bef8c29c5af0e050ec3e1418",
+      "before": {
+        "n": 34,
+        "good": 34,
+        "detected": 13,
+        "id": null,
+        "top": [
+          "1201",
+          "0477",
+          "0225"
+        ],
+        "score": 0.3547366,
+        "gap": 0.18533906,
+        "nearest": 36.05846,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 34,
+        "good": 34,
+        "detected": 13,
+        "id": "1201",
+        "top": [
+          "1201",
+          "0477",
+          "0225"
+        ],
+        "score": 0.3547366,
+        "gap": 0.18533906,
+        "nearest": 36.05846,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 540,
+      "group": "previous",
+      "source": "2606946d64b21a65d1576c903ba93a76edadfa24c960a54499a082d9c4b09e8a",
+      "before": {
+        "n": 40,
+        "good": 40,
+        "detected": 15,
+        "id": null,
+        "top": [
+          "5716",
+          "2229",
+          "3308"
+        ],
+        "score": 0.38209876,
+        "gap": 0.2481085,
+        "nearest": 31.218864,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 40,
+        "good": 40,
+        "detected": 15,
+        "id": "5716",
+        "top": [
+          "5716",
+          "2229",
+          "3308"
+        ],
+        "score": 0.38209876,
+        "gap": 0.2481085,
+        "nearest": 31.218864,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 643,
+      "group": "previous",
+      "source": "a8e907bf5bc8ffaf5f642a9377db5f92cae15bf7d1cf48146c0adec3598d328b",
+      "before": {
+        "n": 30,
+        "good": 30,
+        "detected": 6,
+        "id": null,
+        "top": [
+          "2832",
+          "5504",
+          "6645"
+        ],
+        "score": 0.37920696,
+        "gap": 0.21380529,
+        "nearest": 23.454214,
+        "comparison": [
+          "2832",
+          "5504"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 30,
+        "good": 30,
+        "detected": 6,
+        "id": "2832",
+        "top": [
+          "2832",
+          "5504",
+          "6645"
+        ],
+        "score": 0.37920696,
+        "gap": 0.21380529,
+        "nearest": 23.454214,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 679,
+      "group": "previous",
+      "source": "2d7b251737dfaebb3246fe1a14b28d7e59636f510ef68c06c929e2d5cf265a92",
+      "before": {
+        "n": 26,
+        "good": 26,
+        "detected": 15,
+        "id": null,
+        "top": [
+          "1925",
+          "4240",
+          "2832"
+        ],
+        "score": 0.3283339,
+        "gap": 0.14752868,
+        "nearest": 21.644863,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 26,
+        "good": 26,
+        "detected": 15,
+        "id": "1925",
+        "top": [
+          "1925",
+          "4240",
+          "2832"
+        ],
+        "score": 0.3283339,
+        "gap": 0.14752868,
+        "nearest": 21.644863,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 721,
+      "group": "previous",
+      "source": "98ccf979f728427038265e36d1f55f758ca6c5f9b0dd852b9115c6dc369be44d",
+      "before": {
+        "n": 25,
+        "good": 25,
+        "detected": 10,
+        "id": "6450",
+        "top": [
+          "6450",
+          "2441",
+          "2187"
+        ],
+        "score": 0.46831968,
+        "gap": 0.3001638,
+        "nearest": 31.987894,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 25,
+        "good": 25,
+        "detected": 10,
+        "id": null,
+        "top": [
+          "6450",
+          "2441",
+          "2187"
+        ],
+        "score": 0.46831968,
+        "gap": 0.3001638,
+        "nearest": 31.987894,
+        "comparison": [
+          "6450",
+          "2441"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 739,
+      "group": "previous",
+      "source": "f1ce75f9ff0fc35e558d7fd27e226204f4129980a7562fc4f317b41bd1365720",
+      "before": {
+        "n": 25,
+        "good": 25,
+        "detected": 11,
+        "id": null,
+        "top": [
+          "4466",
+          "4235",
+          "6343"
+        ],
+        "score": 0.29526,
+        "gap": 0.1317173,
+        "nearest": 28.292725,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 25,
+        "good": 25,
+        "detected": 11,
+        "id": "4466",
+        "top": [
+          "4466",
+          "4235",
+          "6343"
+        ],
+        "score": 0.29526,
+        "gap": 0.1317173,
+        "nearest": 28.292725,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 869,
+      "group": "previous",
+      "source": "e198026e29e16863a3d821e782213b0ff905ad047169560d171c225066e79c84",
+      "before": {
+        "n": 26,
+        "good": 26,
+        "detected": 11,
+        "id": null,
+        "top": [
+          "0831",
+          "3439",
+          "0109"
+        ],
+        "score": 0.3509842,
+        "gap": 0.14560336,
+        "nearest": 28.974134,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 26,
+        "good": 26,
+        "detected": 11,
+        "id": "0831",
+        "top": [
+          "0831",
+          "3439",
+          "0109"
+        ],
+        "score": 0.3509842,
+        "gap": 0.14560336,
+        "nearest": 28.974134,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 883,
+      "group": "previous",
+      "source": "a5dfefd01260687e000a3fdf74073874e70db1f30a7a9619a97664d0c2ab8312",
+      "before": {
+        "n": 27,
+        "good": 27,
+        "detected": 16,
+        "id": null,
+        "top": [
+          "1167",
+          "2462",
+          "1682"
+        ],
+        "score": 0.4052837,
+        "gap": 0.20549072,
+        "nearest": 18.116138,
+        "comparison": [
+          "1167",
+          "2462"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 27,
+        "good": 27,
+        "detected": 16,
+        "id": "1167",
+        "top": [
+          "1167",
+          "2462",
+          "1682"
+        ],
+        "score": 0.4052837,
+        "gap": 0.20549072,
+        "nearest": 18.116138,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1617,
+      "group": "pairs",
+      "source": "1e69bc4a650caf0d2ada4205a1df73e111fc7121ac659697e318819f8437160f",
+      "before": {
+        "n": 9,
+        "good": 9,
+        "detected": 8,
+        "id": "0477",
+        "top": [
+          "0477",
+          "2092",
+          "9001"
+        ],
+        "score": 0.43681213,
+        "gap": 0.23561242,
+        "nearest": 31.33554,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 9,
+        "good": 9,
+        "detected": 8,
+        "id": null,
+        "top": [
+          "0477",
+          "2092",
+          "9001"
+        ],
+        "score": 0.43681213,
+        "gap": 0.23561242,
+        "nearest": 31.33554,
+        "comparison": [
+          "0477",
+          "2092"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1619,
+      "group": "pairs",
+      "source": "1e69bc4a650caf0d2ada4205a1df73e111fc7121ac659697e318819f8437160f",
+      "before": {
+        "n": 9,
+        "good": 9,
+        "detected": 8,
+        "id": "0477",
+        "top": [
+          "0477",
+          "2092",
+          "9001"
+        ],
+        "score": 0.43681213,
+        "gap": 0.23561242,
+        "nearest": 31.33554,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 9,
+        "good": 9,
+        "detected": 8,
+        "id": null,
+        "top": [
+          "0477",
+          "2092",
+          "9001"
+        ],
+        "score": 0.43681213,
+        "gap": 0.23561242,
+        "nearest": 31.33554,
+        "comparison": [
+          "0477",
+          "2092"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1623,
+      "group": "pairs",
+      "source": "e19a759fd7e92f541586c2c2584758be1b6024f3f12fa3bb8e8cbf1b03947d93",
+      "before": {
+        "n": 11,
+        "good": 11,
+        "detected": 9,
+        "id": null,
+        "top": [
+          "0477",
+          "9001",
+          "4871"
+        ],
+        "score": 0.4611468,
+        "gap": 0.16950715,
+        "nearest": 34.13872,
+        "comparison": [
+          "0477",
+          "9001"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 11,
+        "good": 11,
+        "detected": 9,
+        "id": "0477",
+        "top": [
+          "0477",
+          "9001",
+          "4871"
+        ],
+        "score": 0.4611468,
+        "gap": 0.16950715,
+        "nearest": 34.13872,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1625,
+      "group": "pairs",
+      "source": "e19a759fd7e92f541586c2c2584758be1b6024f3f12fa3bb8e8cbf1b03947d93",
+      "before": {
+        "n": 11,
+        "good": 11,
+        "detected": 9,
+        "id": null,
+        "top": [
+          "0477",
+          "9001",
+          "4871"
+        ],
+        "score": 0.4611468,
+        "gap": 0.16950715,
+        "nearest": 34.13872,
+        "comparison": [
+          "0477",
+          "9001"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 11,
+        "good": 11,
+        "detected": 9,
+        "id": "0477",
+        "top": [
+          "0477",
+          "9001",
+          "4871"
+        ],
+        "score": 0.4611468,
+        "gap": 0.16950715,
+        "nearest": 34.13872,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1785,
+      "group": "pairs",
+      "source": "4095bbadf54875746ce7e5dddcf7a5e28965c58a19154435f635b928b8adc308",
+      "before": {
+        "n": 11,
+        "good": 11,
+        "detected": 11,
+        "id": null,
+        "top": [
+          "1925",
+          "4240",
+          "2832"
+        ],
+        "score": 0.31844226,
+        "gap": 0.09411769,
+        "nearest": 21.618984,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 11,
+        "good": 11,
+        "detected": 11,
+        "id": "1925",
+        "top": [
+          "1925",
+          "4240",
+          "2832"
+        ],
+        "score": 0.31844226,
+        "gap": 0.09411769,
+        "nearest": 21.618984,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1815,
+      "group": "pairs",
+      "source": "c2456debd94e8c0625b114d21f5428d8d580819faa63459a3aabbfbc3bf57ce0",
+      "before": {
+        "n": 7,
+        "good": 7,
+        "detected": 7,
+        "id": null,
+        "top": [
+          "1925",
+          "1325",
+          "2832"
+        ],
+        "score": 0.307797,
+        "gap": 0.120118655,
+        "nearest": 21.082153,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 7,
+        "good": 7,
+        "detected": 7,
+        "id": "1925",
+        "top": [
+          "1925",
+          "1325",
+          "2832"
+        ],
+        "score": 0.307797,
+        "gap": 0.120118655,
+        "nearest": 21.082153,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1817,
+      "group": "pairs",
+      "source": "8b08302091f88d2dbb5177322216a7191652b7b2c443df40069aec7bd00e3ef9",
+      "before": {
+        "n": 8,
+        "good": 8,
+        "detected": 8,
+        "id": null,
+        "top": [
+          "1925",
+          "2832",
+          "1325"
+        ],
+        "score": 0.2940177,
+        "gap": 0.1107052,
+        "nearest": 19.701393,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 8,
+        "good": 8,
+        "detected": 8,
+        "id": "1925",
+        "top": [
+          "1925",
+          "2832",
+          "1325"
+        ],
+        "score": 0.2940177,
+        "gap": 0.1107052,
+        "nearest": 19.701393,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1842,
+      "group": "pairs",
+      "source": "d34813d63f250a0ca352533e4647a4f015688cdc9055a89a4b9b4711e3a090b7",
+      "before": {
+        "n": 35,
+        "good": 35,
+        "detected": 32,
+        "id": "0968",
+        "top": [
+          "0968",
+          "9001",
+          "1406"
+        ],
+        "score": 0.42647174,
+        "gap": 0.24094488,
+        "nearest": 41.291462,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 35,
+        "good": 35,
+        "detected": 32,
+        "id": null,
+        "top": [
+          "0968",
+          "9001",
+          "1406"
+        ],
+        "score": 0.42647174,
+        "gap": 0.24094488,
+        "nearest": 41.291462,
+        "comparison": [
+          "0968",
+          "9001"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1843,
+      "group": "pairs",
+      "source": "efa85a7405b6b91f73a80f8a5a899f6dcb7b2e7bc7e8ffe9f1285971bdc5b02e",
+      "before": {
+        "n": 18,
+        "good": 18,
+        "detected": 16,
+        "id": "0968",
+        "top": [
+          "0968",
+          "9001",
+          "1406"
+        ],
+        "score": 0.45695937,
+        "gap": 0.28363854,
+        "nearest": 38.96131,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 18,
+        "good": 18,
+        "detected": 16,
+        "id": null,
+        "top": [
+          "0968",
+          "9001",
+          "1406"
+        ],
+        "score": 0.45695937,
+        "gap": 0.28363854,
+        "nearest": 38.96131,
+        "comparison": [
+          "0968",
+          "9001"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1854,
+      "group": "pairs",
+      "source": "42860180e2f100cbc858efe652d9de4a7f2b82aa550a614109e8d3482b12bdab",
+      "before": {
+        "n": 31,
+        "good": 31,
+        "detected": 30,
+        "id": "0968",
+        "top": [
+          "0968",
+          "9001",
+          "1406"
+        ],
+        "score": 0.44615734,
+        "gap": 0.24526162,
+        "nearest": 41.14451,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 31,
+        "good": 31,
+        "detected": 30,
+        "id": null,
+        "top": [
+          "0968",
+          "9001",
+          "1406"
+        ],
+        "score": 0.44615734,
+        "gap": 0.24526162,
+        "nearest": 41.14451,
+        "comparison": [
+          "0968",
+          "9001"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    },
+    {
+      "index": 1855,
+      "group": "pairs",
+      "source": "c778c704d52335177598aa777f1321d7e647385b340a41307ff2524afe025231",
+      "before": {
+        "n": 16,
+        "good": 16,
+        "detected": 15,
+        "id": "0968",
+        "top": [
+          "0968",
+          "9001",
+          "1406"
+        ],
+        "score": 0.46561795,
+        "gap": 0.27897775,
+        "nearest": 36.430172,
+        "comparison": [],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      },
+      "after": {
+        "n": 16,
+        "good": 16,
+        "detected": 15,
+        "id": null,
+        "top": [
+          "0968",
+          "9001",
+          "1406"
+        ],
+        "score": 0.46561795,
+        "gap": 0.27897775,
+        "nearest": 36.430172,
+        "comparison": [
+          "0968",
+          "9001"
+        ],
+        "term": null,
+        "partial": false,
+        "suggestion": null
+      }
+    }
+  ],
+  "detail": "9b71f1ec44fa1bb180142fec9bc811093aa3ae7b10a85b69cd67616a72b06ffa"
+}

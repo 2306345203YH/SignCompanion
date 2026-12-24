@@ -1,0 +1,13 @@
+internal object Details()
+    {
+        var feat = Features(frames,out int seen,out bool thumb,out int first,out int last);
+        if (feat==null) return null;
+        int onset = ThumbOnset(first,last,out bool continuous);
+        var scores = Scores(feat,out float nearest);
+        int id = Array.IndexOf(labels,"9001");
+        double greeting = scores[id];
+        int rank = 1;
+        foreach (var value in scores) if (value>greeting) rank++;
+        return new { first,last,seen,thumb,onset,continuous,nearest,rank,greeting,
+            support=HelloSupport(feat),minScore,minGap,maxDistance };
+    }

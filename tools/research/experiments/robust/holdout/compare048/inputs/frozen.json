@@ -1,0 +1,32 @@
+{
+  "cases": "b1cb0798477ff4d5ac3ac3b14447a2aab0e01cbd3ded02729efedfa5186fd38b",
+  "archives": {
+    "11.zip": "a2c84ab4551096e5d0392d7857132c0514051b3522c17586a40515ec5a657f46",
+    "12.zip": "114e5f3c98d8ee2b9cd1547e3ca59cc92a3402f42dc55e8c4cf92018ecb38b95",
+    "13.zip": "7bbf072b5cef7bb98ff5bb351066179affd28c627f3c188bf6d921fc1d2d64c1"
+  },
+  "compared": 10636,
+  "files": {
+    "tools/research/experiments/robust/holdout/archives.csv": "238c61ad0b7a98b5286674d752dfce54290306a9b670f55dd9b247f7d1fe6c76",
+    "tools/research/experiments/robust/mapping.csv": "13ad2560339617dd6fe9c1a592a23d0f8b9899c06cea9aeb707d81dff6eb117d",
+    "tools/research/experiments/robust/training043.csv": "b4dc10a1048b949ea9c14c3a67f459739c527caed09855ed89f238236be15a67",
+    "tools/research/experiments/robust/additional045.csv": "c392784d04a7d22ea1ed096e6068cd014ebd1fc9ee04b991076e99f1e4629fc7",
+    "content/sign_catalog_300.json": "76bf66bb5dd6376e113cd1144fb0bbb5cd8f9041b2ff643885d7f6410abeb8db",
+    "content/senses.json": "4f1a8e23aec0dca76f52ebe21ec587630473e9602f80f7e908039d655c21738c",
+    ".work/gloss.csv": "b93ce81cbcf6a5cfbee166fc0b81ecd44a418a4a0e1a07853fdd5e774226fa21",
+    ".work/standard041/cnsl_bench.json": "5ac137d41af740172ff3bbeeeb37190c6246f64f009de6986f8e521246f864d0",
+    ".work/data045/robust.json": "c4d666492c88f81aa07186249f3f1255cb55a2d90e6d71fef358dbea4e34fdb2",
+    ".work/data045/dc_robust.json": "cd0ca04bea9337ea0676bc95abdc70a118c7029eaccceab5e31bbd2fc5bb444a",
+    ".work/corpus040/robust/index.csv": "db93aa8ecd48755ea5cb93a0918a4d2b239066edb0a34fa773fe6b2ba930d18f",
+    ".work/held048/freeze.py": "9d9196237b83080590db1cd6cdc080f53167c7264366955a74726b4818ea3201",
+    ".work/held048/prepare.py": "b46056f47bee2752547d4934de28f744871fb57479c39407a2dfcefdc59d982d",
+    "tools/research/background_033.txt": "a09bffeef7d73507939b7be912d38eb0a1fa92db1e0988711b59cc1dce00f4b5",
+    "tools/research/blind_033.txt": "daa54e7ae062bea9d6ed5f4ee1c2d9d0c577daa9438a76110ef9f5f5dc2c297c",
+    "tools/research/labels.txt": "3c415089a3cc18b0fcda48e598879ba0d39065967f6ef78ddefa59392feb8d73",
+    "tools/research/labels_032.txt": "8bcf9c333b942ca18f7ba70c25d1f0c4944684483e9dced9ef5327f8b8a53260",
+    "tools/research/novel_031.txt": "26c8fc7519fd86d910d7a5ca8bd38a5e9a943e26a19422bd415cdba4397d9de6",
+    "tools/research/train.txt": "6f7b51cc115bc3e7856348cd313474965b3bc463a119da5b553ff8ed9af4b4d7",
+    "tools/research/train_032.txt": "daf841d9ecf4769622a3194284e2e591354ff9eeda1b641ebf20c8b137fa1b6d",
+    "tools/research/unseen.txt": "10a7550a227b7922d9a2144077cb346e793a3b00d96581fe88f8069b141eb6d8"
+  }
+}

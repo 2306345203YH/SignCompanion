@@ -1,0 +1,99 @@
+{
+  "templates": 2010,
+  "mixed": 1979,
+  "missing": [
+    "1/2488",
+    "3/0963",
+    "3/1224",
+    "3/3147",
+    "3/4187",
+    "6/0317",
+    "6/2102"
+  ],
+  "standard": {
+    "folds": [
+      "92c6795f8b075b728258f6d80285fb24312d1f18b90ffb99fcbc849f24afcde2",
+      "68872b6a9f8a999efa464708102c7e1a8acf679752d56b5484c3387c7c7656e3",
+      "c48ce66fdf0692adbf7e3f196e91c66675bda97e4fb1b0d1dad9c07ec2251f97",
+      "01718435b3d8bd917a965410d7d4a0a32fc7ee4059a7ea1cf02685e7ef70c169",
+      "5e52527b5708929ab9e75b33740afe34214ef88919a88c9c5f295e124e9edc86",
+      "3a5f8e46c1ed10868cd61a5d52ab82bd0d816b800d4a73ed72ecbfa9406e7cfc",
+      "b9e78ec77bfb1cc2572798ab082fe18debc0217d662f92effedbd8369cd2fdc9",
+      "f9b9a35fa056331cfb7ca77bbfec089d98581d98f4601998a0cdbc4f5e1b798e"
+    ],
+    "original": {
+      "total": 1888,
+      "correct": 1229,
+      "wrong": 2,
+      "retry": 657,
+      "outside": 1600,
+      "false_accepts": 40,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "4/1779>5051",
+        "8/2229>2386"
+      ]
+    },
+    "brick": {
+      "total": 240,
+      "correct": 141,
+      "wrong": 1,
+      "retry": 98,
+      "outside": 112,
+      "false_accepts": 1,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "4/1779>5051"
+      ]
+    }
+  },
+  "grey25": {
+    "folds": [
+      "ee149c8ab93ef82fa22fc8bffbc08751611552b9171d9b66647feb6fdf9a5080",
+      "8441fa6e9dc417ae768c0c2acad3b04af617353421043a22709a81585d28f4a7",
+      "eba69f8dd340560f9f81a39c54ef65740a21cc7f763b101f47a1816c8986d221",
+      "de738808a7787c53a708fd99f12f2964efb63627a3c942c8231ede5238bda249",
+      "f9c6fcfcd0603a71a78d6f67679087503abd7957712896e85108704f73159a29",
+      "4470896ce7d1445a0bc51b7cfc85592692ce796f74a7ed87a800c8df4faaaa13",
+      "403894ba14054f530cea6ec8a3b6056cbd196cfb6e6886a4a2d047783e4e893c",
+      "7e720e7d8fc3d1256be7e0a30e94515114bbf6105495033b152374b112c33bf3"
+    ],
+    "original": {
+      "total": 1888,
+      "correct": 1222,
+      "wrong": 6,
+      "retry": 660,
+      "outside": 1600,
+      "false_accepts": 43,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "1/4462>1931",
+        "1/6149>2659",
+        "3/6149>4485",
+        "4/1779>5051",
+        "4/6418>2386",
+        "8/2229>2386"
+      ]
+    },
+    "brick": {
+      "total": 240,
+      "correct": 141,
+      "wrong": 1,
+      "retry": 98,
+      "outside": 112,
+      "false_accepts": 1,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "4/1779>5051"
+      ]
+    }
+  }
+}

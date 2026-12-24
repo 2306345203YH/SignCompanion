@@ -1,0 +1,245 @@
+{
+  "people": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "words": [
+    "1925",
+    "2092",
+    "1325",
+    "4046",
+    "5094",
+    "5742",
+    "1928",
+    "0911",
+    "2133",
+    "4923",
+    "3147",
+    "0999",
+    "6514",
+    "4187",
+    "1779",
+    "4668",
+    "2462",
+    "2455",
+    "4758",
+    "3670",
+    "2502",
+    "3903",
+    "6105",
+    "4910",
+    "2310",
+    "1188",
+    "1270",
+    "1167",
+    "5726",
+    "4904"
+  ],
+  "outside": [
+    "3525",
+    "5203",
+    "3537",
+    "1684",
+    "3533",
+    "3565",
+    "5194",
+    "5192",
+    "1665",
+    "3530",
+    "1689",
+    "3555",
+    "5187",
+    "3529"
+  ],
+  "frames_sha256": "51feb98c6efbba676daf51c570d87852a172e2ce5c24023447307522c5dc3f53",
+  "hashes": {
+    "SignRecognizer.cs": "dba322f58f135daecd67f22066f997886c941e2919e37341fe7f8d5eb1ebd676",
+    "Replay.cs": "0a9414a6b52454e4352b5b21beac7427632205f4c25c5cb1bc503464adda8502",
+    "feature_scales.npy": "38290d239558d186749b86fa7d206f306058bf1bac1e00d282bff87b70b76130",
+    "train_recognizer.py": "e011b03eca744d3bb7e86d52056341ece9d607e5ce9caede12de9a36c18efbe9",
+    "labels.txt": "3c415089a3cc18b0fcda48e598879ba0d39065967f6ef78ddefa59392feb8d73",
+    "train.txt": "6f7b51cc115bc3e7856348cd313474965b3bc463a119da5b553ff8ed9af4b4d7",
+    "background_033.txt": "a09bffeef7d73507939b7be912d38eb0a1fa92db1e0988711b59cc1dce00f4b5",
+    "frames.py": "971a0f04ac3649eb2b9d89d7af55b9e8cad9a0111db69b62b34fefea2fa4ac03",
+    "score.py": "40bcd13fed34cb68e6831c21a219287c3be27ef8286836f81851fcc58dce9c29"
+  },
+  "camera": {
+    "mirror": {
+      "raw": {
+        "total": 240,
+        "correct": 34,
+        "wrong": 4,
+        "retry": 202,
+        "outside": 112,
+        "false_accepts": 0,
+        "known_negatives": 0,
+        "negative_accepted": 0,
+        "corrected": 0,
+        "words_with_error": [
+          "5/2133>6264",
+          "5/6514>2187",
+          "5/4758>3556",
+          "7/2133>6264"
+        ]
+      }
+    },
+    "normal": {
+      "raw": {
+        "total": 240,
+        "correct": 154,
+        "wrong": 1,
+        "retry": 85,
+        "outside": 112,
+        "false_accepts": 1,
+        "known_negatives": 0,
+        "negative_accepted": 0,
+        "corrected": 0,
+        "words_with_error": [
+          "4/1779>5051"
+        ]
+      }
+    },
+    "tilt_left": {
+      "raw": {
+        "total": 240,
+        "correct": 152,
+        "wrong": 1,
+        "retry": 87,
+        "outside": 112,
+        "false_accepts": 1,
+        "known_negatives": 0,
+        "negative_accepted": 0,
+        "corrected": 0,
+        "words_with_error": [
+          "4/1779>5051"
+        ]
+      }
+    },
+    "tilt_right": {
+      "raw": {
+        "total": 240,
+        "correct": 153,
+        "wrong": 1,
+        "retry": 86,
+        "outside": 112,
+        "false_accepts": 2,
+        "known_negatives": 0,
+        "negative_accepted": 0,
+        "corrected": 0,
+        "words_with_error": [
+          "4/1779>5051"
+        ]
+      }
+    }
+  },
+  "full": {
+    "raw_clean": {
+      "raw": {
+        "total": 1888,
+        "correct": 1198,
+        "wrong": 3,
+        "retry": 687,
+        "outside": 1600,
+        "false_accepts": 42,
+        "known_negatives": 128,
+        "negative_accepted": 0,
+        "corrected": 0,
+        "words_with_error": [
+          "4/1779>5051",
+          "4/6418>2386",
+          "8/5051>1779"
+        ]
+      }
+    },
+    "raw_mirror": {
+      "raw": {
+        "total": 1888,
+        "correct": 256,
+        "wrong": 22,
+        "retry": 1610,
+        "outside": 1600,
+        "false_accepts": 18,
+        "known_negatives": 128,
+        "negative_accepted": 3,
+        "corrected": 0,
+        "words_with_error": [
+          "1/3147>2187",
+          "1/4668>2066",
+          "2/4466>2187",
+          "2/5314>2187",
+          "2/5954>2187",
+          "3/5954>2187",
+          "4/2806>6105",
+          "4/4466>2187",
+          "5/0963>2187",
+          "5/1284>0886",
+          "5/1879>6264",
+          "5/1931>2187",
+          "5/3113>2187",
+          "5/4079>2187",
+          "5/4466>2187",
+          "5/4489>2187",
+          "5/2133>6264",
+          "6/1887>3645",
+          "7/0145>2187",
+          "7/5807>6264",
+          "7/2133>6264",
+          "8/2229>2386"
+        ]
+      }
+    },
+    "raw_single": {
+      "raw": {
+        "total": 998,
+        "correct": 524,
+        "wrong": 0,
+        "retry": 474,
+        "outside": 419,
+        "false_accepts": 14,
+        "known_negatives": 62,
+        "negative_accepted": 0,
+        "corrected": 0,
+        "words_with_error": []
+      }
+    },
+    "raw_swapped": {
+      "raw": {
+        "total": 998,
+        "correct": 20,
+        "wrong": 18,
+        "retry": 960,
+        "outside": 419,
+        "false_accepts": 5,
+        "known_negatives": 62,
+        "negative_accepted": 2,
+        "corrected": 0,
+        "words_with_error": [
+          "1/3147>2187",
+          "2/4466>2187",
+          "2/5314>2187",
+          "2/5954>2187",
+          "3/5954>2187",
+          "4/4466>2187",
+          "5/0963>2187",
+          "5/1879>6264",
+          "5/1931>2187",
+          "5/3113>2187",
+          "5/4079>2187",
+          "5/4466>2187",
+          "5/4489>2187",
+          "5/2133>6264",
+          "6/1887>3645",
+          "7/0145>2187",
+          "7/5807>6264",
+          "7/2133>6264"
+        ]
+      }
+    }
+  }
+}

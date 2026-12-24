@@ -1,0 +1,7 @@
+person,group,target,result,first,second,correct
+9,blind_033,1545,single,1406,4825,False
+10,contrast,1395,single,5504,2498,False
+9,isolated,1682,single,1682,2462,True
+9,isolated,5984,single,5984,5554,True
+10,isolated,2598,single,2598,2488,True
+10,isolated,2133,single,2133,6304,True

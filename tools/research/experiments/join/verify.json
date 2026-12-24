@@ -1,0 +1,102 @@
+{
+  "totals": {
+    "normal": 8,
+    "joined": 64,
+    "join_wrong": 0,
+    "single": 1174,
+    "wrong": 5,
+    "negative": 0,
+    "background": 46,
+    "false_greeting": 0
+  },
+  "folds": [
+    {
+      "person": 1,
+      "normal": 1,
+      "joined": 10,
+      "join_wrong": 0,
+      "single": 161,
+      "wrong": 1,
+      "negative": 0,
+      "background": 4,
+      "false_greeting": 0
+    },
+    {
+      "person": 2,
+      "normal": 1,
+      "joined": 10,
+      "join_wrong": 0,
+      "single": 150,
+      "wrong": 0,
+      "negative": 0,
+      "background": 4,
+      "false_greeting": 0
+    },
+    {
+      "person": 3,
+      "normal": 1,
+      "joined": 0,
+      "join_wrong": 0,
+      "single": 131,
+      "wrong": 0,
+      "negative": 0,
+      "background": 6,
+      "false_greeting": 0
+    },
+    {
+      "person": 4,
+      "normal": 1,
+      "joined": 10,
+      "join_wrong": 0,
+      "single": 141,
+      "wrong": 2,
+      "negative": 0,
+      "background": 5,
+      "false_greeting": 0
+    },
+    {
+      "person": 5,
+      "normal": 1,
+      "joined": 10,
+      "join_wrong": 0,
+      "single": 153,
+      "wrong": 1,
+      "negative": 0,
+      "background": 4,
+      "false_greeting": 0
+    },
+    {
+      "person": 6,
+      "normal": 1,
+      "joined": 5,
+      "join_wrong": 0,
+      "single": 150,
+      "wrong": 0,
+      "negative": 0,
+      "background": 9,
+      "false_greeting": 0
+    },
+    {
+      "person": 7,
+      "normal": 1,
+      "joined": 9,
+      "join_wrong": 0,
+      "single": 154,
+      "wrong": 0,
+      "negative": 0,
+      "background": 7,
+      "false_greeting": 0
+    },
+    {
+      "person": 8,
+      "normal": 1,
+      "joined": 10,
+      "join_wrong": 0,
+      "single": 134,
+      "wrong": 1,
+      "negative": 0,
+      "background": 7,
+      "false_greeting": 0
+    }
+  ]
+}

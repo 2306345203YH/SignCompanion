@@ -1,0 +1,750 @@
+{
+  "source": "e34b8fda9f015ed1f0788cb40023bbe0b77876f51f299b80b02baf0a13405880",
+  "replay": "4abdf5d0bf701f532e76c8a6345656d74a0b89dcba6ec3eedc853e313ae36994",
+  "diagnostic": "f60cde3853ebe836c99da4fb2b666801d6eeaaa71143d51ed7dc39333154362d",
+  "windows": [
+    {
+      "row": 91,
+      "window": "phone",
+      "n": 44,
+      "good": 44,
+      "detected": 34,
+      "predict": null,
+      "score": 0.0888783,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "0225",
+          "4485",
+          "0968"
+        ],
+        "handFrames": 34,
+        "nearest": 44.236248,
+        "gap": 0.002486447,
+        "joint": 0.04568237014124824,
+        "raisedThumb": true,
+        "parts": {
+          "first": 9,
+          "mid": 26,
+          "last": 43,
+          "thumbFrames": [
+            26,
+            27
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.0636287596570127,
+            "next": 0.01877125517572552,
+            "other": "3188",
+            "rival": 0.09706580236899809
+          },
+          "right": {
+            "id": "2092",
+            "score": -0.023855873295558806,
+            "next": null,
+            "other": "0225",
+            "rival": 0.14898392761541907
+          }
+        },
+        "failed": [
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 91,
+      "window": "context",
+      "n": 20,
+      "good": 20,
+      "detected": 19,
+      "predict": null,
+      "score": 0.16280265,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "9001",
+          "0881",
+          "4871"
+        ],
+        "handFrames": 19,
+        "nearest": 43.55236,
+        "gap": 0.062259655,
+        "joint": 0.11253115395720595,
+        "raisedThumb": true,
+        "parts": {
+          "first": 0,
+          "mid": 10,
+          "last": 19,
+          "thumbFrames": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.11552768740909547,
+            "next": 0.011919993036369463,
+            "other": "4825",
+            "rival": 0.13258090940731715
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.11235554237954676,
+            "next": null,
+            "other": "4893",
+            "rival": 0.1168855804565385
+          }
+        },
+        "failed": [
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 91,
+      "window": "core",
+      "n": 10,
+      "good": 10,
+      "detected": 9,
+      "predict": null,
+      "score": 0.22920223,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "9001",
+          "0881",
+          "3188"
+        ],
+        "handFrames": 9,
+        "nearest": 34.515472,
+        "gap": 0.09011876,
+        "joint": 0.15966048913090392,
+        "raisedThumb": true,
+        "parts": {
+          "first": 0,
+          "mid": 5,
+          "last": 9,
+          "thumbFrames": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.21989227422896868,
+            "next": 0.005748088227085545,
+            "other": "0225",
+            "rival": 0.10688806508535252
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.058029476970418416,
+            "next": null,
+            "other": "1597",
+            "rival": 0.16854997291832852
+          }
+        },
+        "failed": [
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 106,
+      "window": "phone",
+      "n": 44,
+      "good": 44,
+      "detected": 44,
+      "predict": null,
+      "score": 0.061986547,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "1830",
+          "2310",
+          "2502"
+        ],
+        "handFrames": 40,
+        "nearest": 65.29284,
+        "gap": 0.00011134343,
+        "joint": 0.03104894495061323,
+        "raisedThumb": true,
+        "parts": {
+          "first": 4,
+          "mid": 24,
+          "last": 43,
+          "thumbFrames": [
+            24,
+            25,
+            26
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.04611493252780907,
+            "next": 0.008516917321191643,
+            "other": "2310",
+            "rival": 0.09033097039886531
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.0020267313258747616,
+            "next": null,
+            "other": "2502",
+            "rival": 0.1047446893931746
+          }
+        },
+        "failed": [
+          "distance",
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 106,
+      "window": "context",
+      "n": 20,
+      "good": 20,
+      "detected": 20,
+      "predict": null,
+      "score": 0.11948055,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "2310",
+          "9001",
+          "5239"
+        ],
+        "handFrames": 20,
+        "nearest": 57.55288,
+        "gap": 0.037381697,
+        "joint": 0.0784311245837582,
+        "raisedThumb": true,
+        "parts": {
+          "first": 0,
+          "mid": 10,
+          "last": 19,
+          "thumbFrames": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.08309371943418321,
+            "next": 0.013382763248820161,
+            "other": "2310",
+            "rival": 0.11879703153180797
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.048405695590770854,
+            "next": null,
+            "other": "2310",
+            "rival": 0.1456394195755294
+          }
+        },
+        "failed": [
+          "distance",
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 106,
+      "window": "core",
+      "n": 10,
+      "good": 10,
+      "detected": 10,
+      "predict": null,
+      "score": 0.16338627,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "9001",
+          "2310",
+          "6084"
+        ],
+        "handFrames": 10,
+        "nearest": 61.098297,
+        "gap": 0.07985651,
+        "joint": 0.12162139246685749,
+        "raisedThumb": true,
+        "parts": {
+          "first": 0,
+          "mid": 5,
+          "last": 9,
+          "thumbFrames": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.06333113576206004,
+            "next": -0.0006601381690607287,
+            "other": "6084",
+            "rival": 0.10291972425917092
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.2903490661075359,
+            "next": null,
+            "other": "1325",
+            "rival": 0.22081217796260405
+          }
+        },
+        "failed": [
+          "distance",
+          "score",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 476,
+      "window": "phone",
+      "n": 44,
+      "good": 44,
+      "detected": 31,
+      "predict": null,
+      "score": 0.07360848,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "1664",
+          "3993",
+          "1747"
+        ],
+        "handFrames": 31,
+        "nearest": 74.61251,
+        "gap": 0.002816691,
+        "joint": 0.03821258696552552,
+        "raisedThumb": true,
+        "parts": {
+          "first": 13,
+          "mid": 28,
+          "last": 43,
+          "thumbFrames": [
+            28,
+            38
+          ],
+          "left": {
+            "id": "3645",
+            "score": 0.01767891779007117,
+            "next": -0.010029088580421069,
+            "other": "3188",
+            "rival": 0.2768019488820087
+          },
+          "right": {
+            "id": "2092",
+            "score": -0.0011507987777839095,
+            "next": null,
+            "other": "1104",
+            "rival": 0.07978758137825487
+          }
+        },
+        "failed": [
+          "distance",
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 476,
+      "window": "context",
+      "n": 16,
+      "good": 16,
+      "detected": 16,
+      "predict": null,
+      "score": 0.21166654,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "3188",
+          "9001",
+          "2455"
+        ],
+        "handFrames": 16,
+        "nearest": 39.301186,
+        "gap": 0.019546496,
+        "joint": 0.1156065145871562,
+        "raisedThumb": true,
+        "parts": {
+          "first": 0,
+          "mid": 8,
+          "last": 15,
+          "thumbFrames": [
+            12,
+            13,
+            14
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.1693972469948677,
+            "next": 0.031249789280078964,
+            "other": "0225",
+            "rival": 0.18973319424807325
+          },
+          "right": null
+        },
+        "failed": [
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 476,
+      "window": "core",
+      "n": 7,
+      "good": 7,
+      "detected": 7,
+      "predict": null,
+      "score": 0,
+      "retry": "上身入镜时间太短，请后退一步重试",
+      "Trace": {
+        "failed": [
+          "body"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 495,
+      "window": "phone",
+      "n": 44,
+      "good": 44,
+      "detected": 25,
+      "predict": null,
+      "score": 0.110155,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "1830",
+          "0165",
+          "3670"
+        ],
+        "handFrames": 25,
+        "nearest": 61.103462,
+        "gap": 0.020046173,
+        "joint": 0.0651005867780932,
+        "raisedThumb": true,
+        "parts": {
+          "first": 17,
+          "mid": 30,
+          "last": 43,
+          "thumbFrames": [
+            40
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.02835267210819689,
+            "next": 0.01827453732408484,
+            "other": "5984",
+            "rival": 0.172824650120131
+          },
+          "right": {
+            "id": "2092",
+            "score": -0.004079243582980403,
+            "next": null,
+            "other": "1664",
+            "rival": 0.12294526204249738
+          }
+        },
+        "failed": [
+          "distance",
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 495,
+      "window": "context",
+      "n": 16,
+      "good": 16,
+      "detected": 11,
+      "predict": null,
+      "score": 0.120536804,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "6593",
+          "1325",
+          "2488"
+        ],
+        "handFrames": 11,
+        "nearest": 29.855911,
+        "gap": 0.0148626845,
+        "joint": 0.0676997426417145,
+        "raisedThumb": true,
+        "parts": {
+          "first": 5,
+          "mid": 10,
+          "last": 15,
+          "thumbFrames": [
+            10,
+            11
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.05888218802329823,
+            "next": 0.011660251326181044,
+            "other": "2832",
+            "rival": 0.255205748785018
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.058352840983777875,
+            "next": null,
+            "other": "6593",
+            "rival": 0.27637591215313223
+          }
+        },
+        "failed": [
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 495,
+      "window": "core",
+      "n": 6,
+      "good": 6,
+      "detected": 6,
+      "predict": null,
+      "score": 0,
+      "retry": "上身入镜时间太短，请后退一步重试",
+      "Trace": {
+        "failed": [
+          "body"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 497,
+      "window": "phone",
+      "n": 44,
+      "good": 44,
+      "detected": 44,
+      "predict": null,
+      "score": 0.10218029,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "1747",
+          "2502",
+          "1830"
+        ],
+        "handFrames": 37,
+        "nearest": 73.88203,
+        "gap": 0.04079028,
+        "joint": 0.07148528410584623,
+        "raisedThumb": true,
+        "parts": {
+          "first": 7,
+          "mid": 25,
+          "last": 43,
+          "thumbFrames": [
+            25,
+            26,
+            28
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.09088998188418532,
+            "next": 0.0023139440534293504,
+            "other": "2502",
+            "rival": 0.10185940237608157
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.005750627082626347,
+            "next": null,
+            "other": "4897",
+            "rival": 0.1704324108271182
+          }
+        },
+        "failed": [
+          "distance",
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 497,
+      "window": "context",
+      "n": 20,
+      "good": 20,
+      "detected": 20,
+      "predict": null,
+      "score": 0.118151434,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "9001",
+          "5239",
+          "3188"
+        ],
+        "handFrames": 20,
+        "nearest": 66.958694,
+        "gap": 0.04148412,
+        "joint": 0.07981777634842929,
+        "raisedThumb": true,
+        "parts": {
+          "first": 0,
+          "mid": 10,
+          "last": 19,
+          "thumbFrames": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.11546040225181516,
+            "next": 0.007678913230184332,
+            "other": "2502",
+            "rival": 0.06384468751749477
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.15161554914940814,
+            "next": null,
+            "other": "1325",
+            "rival": 0.27683872641813967
+          }
+        },
+        "failed": [
+          "distance",
+          "score",
+          "gap",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    },
+    {
+      "row": 497,
+      "window": "core",
+      "n": 10,
+      "good": 10,
+      "detected": 10,
+      "predict": null,
+      "score": 0.24602503,
+      "retry": "动作未确定，请完整做一次并放下双手",
+      "Trace": {
+        "top": [
+          "9001",
+          "0911",
+          "2832"
+        ],
+        "handFrames": 10,
+        "nearest": 70.870445,
+        "gap": 0.13379095,
+        "joint": 0.18990798818386703,
+        "raisedThumb": true,
+        "parts": {
+          "first": 0,
+          "mid": 5,
+          "last": 9,
+          "thumbFrames": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "left": {
+            "id": "1925",
+            "score": 0.18199697530183595,
+            "next": -5.614943496672683e-05,
+            "other": "0911",
+            "rival": 0.0872621999521712
+          },
+          "right": {
+            "id": "2092",
+            "score": 0.35792647006613404,
+            "next": null,
+            "other": "1325",
+            "rival": 0.2629184637300296
+          }
+        },
+        "failed": [
+          "distance",
+          "joint"
+        ]
+      },
+      "Comparison": [],
+      "GreetingTerm": null,
+      "Reviewed": false
+    }
+  ]
+}

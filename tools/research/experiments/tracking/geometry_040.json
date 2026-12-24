@@ -1,0 +1,60 @@
+{
+  "model_sha256": "e05b6575b03a5c91d6930ebf990c601443e9ffa412a4c962a2f5b7e6179d8588",
+  "classifier_sha256": "f76c0aa4c718c7e231449cd7cc6c5b98245f6840e3e0f234111d90c7da60f359",
+  "groups": {
+    "isolated": 472,
+    "composite": 2,
+    "known_negative": 32,
+    "out_of_vocab": 100
+  },
+  "results": {
+    "256x256": {
+      "cases": 606,
+      "accepted": 307,
+      "changes": {
+        "predict": [],
+        "retry": [],
+        "shown": [],
+        "comparison": []
+      },
+      "comparisons": 52,
+      "max_score_delta": 0.0
+    },
+    "1080x1920": {
+      "cases": 606,
+      "accepted": 307,
+      "changes": {
+        "predict": [],
+        "retry": [],
+        "shown": [],
+        "comparison": []
+      },
+      "comparisons": 52,
+      "max_score_delta": 2.205371856689453e-06
+    },
+    "480x640": {
+      "cases": 606,
+      "accepted": 307,
+      "changes": {
+        "predict": [],
+        "retry": [],
+        "shown": [],
+        "comparison": []
+      },
+      "comparisons": 52,
+      "max_score_delta": 2.7567148208618164e-06
+    },
+    "1920x1080": {
+      "cases": 606,
+      "accepted": 307,
+      "changes": {
+        "predict": [],
+        "retry": [],
+        "shown": [],
+        "comparison": []
+      },
+      "comparisons": 52,
+      "max_score_delta": 2.205371856689453e-06
+    }
+  }
+}

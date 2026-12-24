@@ -1,0 +1,24 @@
+{
+  "number": "dev-00409",
+  "kind": "you",
+  "fps": 24,
+  "source": {
+    "width": 1920,
+    "height": 1080,
+    "frames": 141,
+    "seconds": 4.7
+  },
+  "n": 87,
+  "good": 87,
+  "predict": null,
+  "score": 0.21555094,
+  "word": "2498",
+  "PartialTerm": null,
+  "Suggestion": null,
+  "Comparison": [],
+  "PartialGreeting": false,
+  "GreetingTerm": null,
+  "message": "动作未确定，请完整做一次并放下双手",
+  "guidance": "仅识别到相似片段，请对照示范",
+  "sha256": "8d15af86ba6973ab95d9ee79d9b19debaa450f57098eb9944ab1a8aa4f02580a"
+}

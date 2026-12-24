@@ -1,0 +1,104 @@
+{
+  "044": {
+    "classifier": "a2df4aaf0522ddc7126acbda9fa263d63720b464203dda5da10f92a7c7997a01",
+    "folds": [
+      "c4f93951dfd5e6d951568ec5e708e4ee67a723f0acc1ac0445dee9332bf3dfc2",
+      "d290c9b28b8552c30ce689badd0dde8a26f76d4ed353273d30d1cc0f421ba3aa",
+      "994e0875342d0ce68b7f9de0292778847c019231a8dc4b17424e8945ea1d3203",
+      "03e56c4fece247e650c485db114a7fa0cf2cf4a3877bd092a3f520b9ece7fdbb",
+      "91a6333d21b9174242f1c68d1241d02cacc1f64029067644daeb119477ecf818",
+      "912e906a54accb4508397d75eeaad0b03e507e9bb7aca3c2ef7444fcb7917374",
+      "0333c8b3f49b2a70902211b032378e0f9e1ff632266c951e0788ea21bfab5f74",
+      "8de8ecc5418fe23f625dd1f88c490e165cf0c9e7ca0a0ee311abf3a4ed7a6121"
+    ],
+    "national": {
+      "hit": 1242,
+      "wrong": 3,
+      "pair": 160,
+      "retry": 483,
+      "pair_contains_target": 157
+    },
+    "robust": {
+      "hit": 554,
+      "wrong": 5,
+      "pair": 62,
+      "retry": 369,
+      "pair_contains_target": 59
+    },
+    "contrast": {
+      "hit": 0,
+      "wrong": 0,
+      "pair": 1,
+      "retry": 127
+    },
+    "background": {
+      "hit": 0,
+      "wrong": 43,
+      "pair": 45,
+      "retry": 1512
+    },
+    "extra": {
+      "hit": 0,
+      "wrong": 65,
+      "pair": 58,
+      "retry": 2181
+    },
+    "other": {
+      "hit": 0,
+      "wrong": 5,
+      "pair": 5,
+      "retry": 678
+    }
+  },
+  "045": {
+    "classifier": "93e15bd15ac8d986ce9e98403eab69fd3f136f29b91b4405a7f914e7d0c89a93",
+    "folds": [
+      "072029b93a5a304d94f912c2e3a3c1d50325062878004a7eab6b7b69d1a3fbf3",
+      "f46da2eaf5f2be7d9dc049527435cfa7f08386990c3ecc1da574037d0bd6a8e0",
+      "563df9382bcc9ce48f0772fcd2007962d41dfb10b48cf3d8818dcaa9a5134e07",
+      "ed46345b43b81ce887b78dccde0253d86f9b5f5e2d58bd3d61763faabbf98dd5",
+      "8ffe05ec7fc34fce18f156f58d9525998fd47dca34d443bfd361210193d305a6",
+      "9339a8cb9335ee2228e79635e137f21345a319a62e1647a9feee4ef1bd33b4cc",
+      "6a7e5ead04b282e8fc9447fb652aedeb5547b66dc890900b528b2583cd9bdaa6",
+      "05209a6a85eae409e511506064f45cd4c751a9e3706dc30970f4c7573df31f8e"
+    ],
+    "national": {
+      "hit": 1231,
+      "wrong": 1,
+      "pair": 178,
+      "retry": 478,
+      "pair_contains_target": 174
+    },
+    "robust": {
+      "hit": 560,
+      "wrong": 4,
+      "pair": 76,
+      "retry": 350,
+      "pair_contains_target": 73
+    },
+    "contrast": {
+      "hit": 0,
+      "wrong": 1,
+      "pair": 1,
+      "retry": 126
+    },
+    "background": {
+      "hit": 0,
+      "wrong": 37,
+      "pair": 43,
+      "retry": 1520
+    },
+    "extra": {
+      "hit": 0,
+      "wrong": 59,
+      "pair": 61,
+      "retry": 2184
+    },
+    "other": {
+      "hit": 0,
+      "wrong": 4,
+      "pair": 3,
+      "retry": 681
+    }
+  }
+}

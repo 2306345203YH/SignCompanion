@@ -1,0 +1,184 @@
+{
+  "people": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "words": [
+    "1925",
+    "2092",
+    "1325",
+    "4046",
+    "5094",
+    "5742",
+    "1928",
+    "0911",
+    "2133",
+    "4923",
+    "3147",
+    "0999",
+    "6514",
+    "4187",
+    "1779",
+    "4668",
+    "2462",
+    "2455",
+    "4758",
+    "3670",
+    "2502",
+    "3903",
+    "6105",
+    "4910",
+    "2310",
+    "1188",
+    "1270",
+    "1167",
+    "5726",
+    "4904"
+  ],
+  "outside": [
+    "3525",
+    "5203",
+    "3537",
+    "1684",
+    "3533",
+    "3565",
+    "5194",
+    "5192",
+    "1665",
+    "3530",
+    "1689",
+    "3555",
+    "5187",
+    "3529"
+  ],
+  "frames_sha256": "c131a319655b09d4303a47a5b458bdad73e00c3a589d747e267e6e13c8e6e7a2",
+  "hashes": {
+    "SignRecognizer.cs": "f76c0aa4c718c7e231449cd7cc6c5b98245f6840e3e0f234111d90c7da60f359",
+    "Replay.cs": "0a9414a6b52454e4352b5b21beac7427632205f4c25c5cb1bc503464adda8502",
+    "feature_scales.npy": "38290d239558d186749b86fa7d206f306058bf1bac1e00d282bff87b70b76130",
+    "train_recognizer.py": "eec81324334152d8b10709ec76351cde00576bdbefb528481a7ec2c43fd93cd7",
+    "labels.txt": "3c415089a3cc18b0fcda48e598879ba0d39065967f6ef78ddefa59392feb8d73",
+    "train.txt": "6f7b51cc115bc3e7856348cd313474965b3bc463a119da5b553ff8ed9af4b4d7",
+    "background_033.txt": "a09bffeef7d73507939b7be912d38eb0a1fa92db1e0988711b59cc1dce00f4b5",
+    "frames.py": "d34ee736635871c569fe007c2d088465501a68b0bba6eddc49dd52bba5150e61",
+    "score.py": "40bcd13fed34cb68e6831c21a219287c3be27ef8286836f81851fcc58dce9c29",
+    "training041.csv": "e11a5c727079dd220805e6fc3893bdcc6a48e8f14b632dc121e5e290ccd2691f",
+    "training.csv": "e98bb6f05bb91a564fa3c9dca2ec2b093bd542d040db33f5c990753a43729ebc",
+    "SignCamera.cs": "4f93cb96dd04de3727a23f1167bd330d99d53ed3e55ad9cd9b1d7da96d267af7",
+    "cadence.py": "e11630775e554ec93a7d1ac5155f111478bee291351dd91b0b594c6fee0ff998",
+    "compare.py": "1d4caf037e43a9b832fbdbcaee6f73ccfe3da1c8bb36f21addb1c9e49b0c9aab",
+    "extract_hands.py": "1b1cf4d4e6f63e13c8acf3501a96d8c4baa8e258649b07a177ea490efae6cf67",
+    "hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+    "pose_landmarker_lite.task": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+  },
+  "folds": [
+    "b0d01f1c89c28efb51623c5041bb50c54d1b9c7ee661ed95d9961343fd4ef773",
+    "0979d69971cf141f5e1c003cca581aeae617f9089eeecdd09eb0ffbcc7586d19",
+    "727d070e72dde0ed095c46d425b61b2dba76384aea57d01cd77262d3110da8e6",
+    "11ebcd152f0743084060afd05bf96902e01a4b97cc9ab559ba8eeda0bb909093",
+    "1d8929cfb63eaa32e779260f70f8b0966633f8910596f3a5e4f9290f4b6543e3",
+    "928071659f0c1e144abb115ab8cab92613e8e781fb0aa029039dc61c21c31ea4",
+    "f49ffe13ad61b604dbc3342d0d27338479e9f76a6ecbfb21f4ad985df3b0944d",
+    "66d2e04fc2b06731dcd75221c445be57c8f1f2ae087c6e0060ef9f96a1c30613"
+  ],
+  "outputs_sha256": "6be7e8f2dcecc966c2bbb684135589276681c24af88260d4bcb9e27a875baf19",
+  "conditions": {
+    "24_50": {
+      "total": 240,
+      "correct": 150,
+      "wrong": 0,
+      "retry": 90,
+      "outside": 112,
+      "false_accepts": 1,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [],
+      "frames": 15347,
+      "frames_with_hands": 3719,
+      "frames_with_shoulders": 15347,
+      "submitted_per_clip": [
+        43,
+        44
+      ],
+      "max_tick_gap_ms": 100.0,
+      "outside_errors": [
+        "5/3537>4466"
+      ]
+    },
+    "30_50": {
+      "total": 240,
+      "correct": 151,
+      "wrong": 1,
+      "retry": 88,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "2/1925>5742"
+      ],
+      "frames": 19008,
+      "frames_with_hands": 4712,
+      "frames_with_shoulders": 19008,
+      "submitted_per_clip": [
+        54
+      ],
+      "max_tick_gap_ms": 66.67,
+      "outside_errors": [],
+      "gained": 18,
+      "lost": 17
+    },
+    "24_90": {
+      "total": 240,
+      "correct": 134,
+      "wrong": 1,
+      "retry": 105,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [
+        "8/1167>1879"
+      ],
+      "frames": 11616,
+      "frames_with_hands": 2754,
+      "frames_with_shoulders": 11616,
+      "submitted_per_clip": [
+        33
+      ],
+      "max_tick_gap_ms": 133.33,
+      "outside_errors": []
+    },
+    "30_90": {
+      "total": 240,
+      "correct": 164,
+      "wrong": 0,
+      "retry": 76,
+      "outside": 112,
+      "false_accepts": 0,
+      "known_negatives": 0,
+      "negative_accepted": 0,
+      "corrected": 0,
+      "words_with_error": [],
+      "frames": 12672,
+      "frames_with_hands": 3090,
+      "frames_with_shoulders": 12672,
+      "submitted_per_clip": [
+        36
+      ],
+      "max_tick_gap_ms": 100.0,
+      "outside_errors": [],
+      "gained": 39,
+      "lost": 9
+    }
+  }
+}

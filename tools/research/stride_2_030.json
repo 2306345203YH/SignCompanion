@@ -1,0 +1,216 @@
+{
+  "model_sha256": "97e31cb8c0ec05d9128e6f49b9673796ff2f4e617155e566586291527b462cc8",
+  "frame_step": 2,
+  "classifier_sha256": "31e77729ecf0671b49912d259cb069055d485feccfefc9493ed903c88f69d422",
+  "labels": 234,
+  "holdout": [
+    9,
+    10
+  ],
+  "isolated": {
+    "total": 466,
+    "no_features": 112,
+    "top1": 265,
+    "top3": 308,
+    "accepted": 110,
+    "rejected": 356,
+    "rejection_rate": 0.7639,
+    "correct_accepted": 108,
+    "wrong_accepted": 2,
+    "precision": 0.9818,
+    "correct_output_rate": 0.2318
+  },
+  "per_signer": {
+    "9": {
+      "total": 233,
+      "no_features": 53,
+      "top1": 142,
+      "top3": 161,
+      "accepted": 63,
+      "rejected": 170,
+      "rejection_rate": 0.7296,
+      "correct_accepted": 63,
+      "wrong_accepted": 0,
+      "precision": 1.0,
+      "correct_output_rate": 0.2704
+    },
+    "10": {
+      "total": 233,
+      "no_features": 59,
+      "top1": 123,
+      "top3": 147,
+      "accepted": 47,
+      "rejected": 186,
+      "rejection_rate": 0.7983,
+      "correct_accepted": 45,
+      "wrong_accepted": 2,
+      "precision": 0.9574,
+      "correct_output_rate": 0.1931
+    }
+  },
+  "simulation": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 2,
+    "top3": 2,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 1,
+    "wrong_accepted": 0,
+    "precision": 1.0,
+    "correct_output_rate": 0.5
+  },
+  "outside": {
+    "total": 100,
+    "accepted": 4,
+    "labels": [
+      "0013",
+      "0055",
+      "0179",
+      "0312",
+      "0324",
+      "0373",
+      "0441",
+      "0444",
+      "0593",
+      "0737",
+      "0740",
+      "0782",
+      "0859",
+      "0909",
+      "1067",
+      "1140",
+      "1200",
+      "1353",
+      "1389",
+      "2085",
+      "2256",
+      "2266",
+      "2275",
+      "2482",
+      "2599",
+      "2687",
+      "2831",
+      "2847",
+      "2876",
+      "2906",
+      "2930",
+      "3223",
+      "3235",
+      "3480",
+      "3679",
+      "3727",
+      "3829",
+      "4008",
+      "4074",
+      "4576",
+      "4785",
+      "4796",
+      "4892",
+      "5102",
+      "5699",
+      "5997",
+      "6250",
+      "6562",
+      "6564",
+      "6605"
+    ]
+  },
+  "synthetic_controls": {
+    "blank": {
+      "total": 12,
+      "accepted": 0
+    },
+    "no_hands": {
+      "total": 12,
+      "accepted": 0
+    },
+    "static": {
+      "total": 12,
+      "accepted": 0
+    },
+    "rest": {
+      "total": 12,
+      "accepted": 0
+    },
+    "one_frame": {
+      "total": 12,
+      "accepted": 0
+    }
+  },
+  "1925": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 0,
+    "top3": 1,
+    "accepted": 0,
+    "rejected": 2,
+    "rejection_rate": 1.0,
+    "correct_accepted": 0,
+    "wrong_accepted": 0,
+    "precision": null,
+    "correct_output_rate": 0.0
+  },
+  "2092": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 1,
+    "top3": 2,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 0,
+    "wrong_accepted": 1,
+    "precision": 0.0,
+    "correct_output_rate": 0.0
+  },
+  "1325": {
+    "total": 2,
+    "no_features": 1,
+    "top1": 1,
+    "top3": 1,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 1,
+    "wrong_accepted": 0,
+    "precision": 1.0,
+    "correct_output_rate": 0.5
+  },
+  "4046": {
+    "total": 2,
+    "no_features": 0,
+    "top1": 2,
+    "top3": 2,
+    "accepted": 1,
+    "rejected": 1,
+    "rejection_rate": 0.5,
+    "correct_accepted": 1,
+    "wrong_accepted": 0,
+    "precision": 1.0,
+    "correct_output_rate": 0.5
+  },
+  "known_negatives": {
+    "total": 32,
+    "accepted": 0,
+    "labels": [
+      "0021",
+      "0921",
+      "1307",
+      "1395",
+      "2732",
+      "2961",
+      "3213",
+      "3429",
+      "3441",
+      "3735",
+      "4270",
+      "4691",
+      "5574",
+      "5800",
+      "5912",
+      "6127"
+    ]
+  }
+}

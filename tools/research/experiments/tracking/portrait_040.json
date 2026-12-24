@@ -1,0 +1,41 @@
+{
+  "model_sha256": "e05b6575b03a5c91d6930ebf990c601443e9ffa412a4c962a2f5b7e6179d8588",
+  "width": 480,
+  "height": 640,
+  "fps": 10,
+  "frames": 36,
+  "outside": 200,
+  "insufficient_body": 0,
+  "whole_window": {
+    "isolated": {
+      "total": 472,
+      "no_features": 10,
+      "top1": 432,
+      "top3": 455,
+      "accepted": 311,
+      "rejected": 161,
+      "rejection_rate": 0.3411,
+      "correct_accepted": 309,
+      "wrong_accepted": 2,
+      "precision": 0.9936,
+      "correct_output_rate": 0.6547
+    },
+    "false_alarms": 8
+  },
+  "action_only": {
+    "isolated": {
+      "total": 472,
+      "no_features": 10,
+      "top1": 433,
+      "top3": 456,
+      "accepted": 313,
+      "rejected": 159,
+      "rejection_rate": 0.3369,
+      "correct_accepted": 310,
+      "wrong_accepted": 3,
+      "precision": 0.9904,
+      "correct_output_rate": 0.6568
+    },
+    "false_alarms": 7
+  }
+}

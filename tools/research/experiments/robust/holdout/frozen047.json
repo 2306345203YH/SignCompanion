@@ -1,0 +1,41 @@
+{
+  "builds": {
+    "v046": {
+      "SignRecognizer.cs": "f945c79da35cbf292db048fc9de3dce53f43fae87a0d431e9d2dda9b07b1b00e",
+      "SignModel.bytes": "5a13c8fba369684e388bf40d84da80d93da15d2d36c322d7a164411a8b79e0f4",
+      "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d"
+    },
+    "v047": {
+      "SignRecognizer.cs": "65ae533a27eb6b65307e0ca59787b577da247b6c5cc3d5755653b963bca60341",
+      "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+      "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d"
+    }
+  },
+  "sha256": {
+    "frozen046.json": "a0ce9c90a3cf36aa4151e49f66298e490d7bd9bb72bf85989733fa899a0db9f9",
+    "results046.csv": "f3823687868f8c1c0764fddefc80db37415a522c563d8a1a72e94c4a33408786",
+    "changes046.csv": "93ca704161385bc7fc9722c0138d80f76e59c980f80ee7f5341b2836c2d46432",
+    "errors046.csv": "db5b3d9f033be3a0215afe2d5e9ca741f1dd3f54f1f58ca44c1b54ae268c0837",
+    "greetings046.csv": "49a964a7f50ba32477433be2e5deca32b5a18c5c62b45d4f7fa26659580bbb19",
+    "greeting_changes046.csv": "70c45dd68e8538c1a5c1012effa1223ed8c2645b2202fcf951f7d96b3b1a932d",
+    "summary046.json": "94591330fa93c951ae994f2f630611fb56ccc4f2b638673021b7e05ffa51642c",
+    "replay_holdout046.py": "32ba2f2b11a8c4d8891a9a2f4c8b93828fec5b966ee7803fd88e46cdfe24ca39",
+    "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d",
+    "greetings044.py": "a084fca3c3d31a763fdd4c8c5c10a06d66669ec246ebf09e223093b7491d0fd5",
+    "catalog046.json": "76bf66bb5dd6376e113cd1144fb0bbb5cd8f9041b2ff643885d7f6410abeb8db",
+    "sign_catalog_300.json": "76bf66bb5dd6376e113cd1144fb0bbb5cd8f9041b2ff643885d7f6410abeb8db",
+    "replay_holdout047.py": "bab454ed84ce441ba4dcec8c1d699d0172b7b4c43d33e019317c938ec9b2f272",
+    "frames.bin": "55b4bbb0ec28736f4cdd4d52e74435a4a1c22e82d785d56d0b912e9a6a9599fc",
+    "network": "3dd3dd5bf1b9dffca551c3bafa36f69f0d094beed78a14df81b7b64c0507c795"
+  },
+  "pair_code": {
+    "greeting_parts/replay.py": "11f1779c74f2eed6fcae1860ea1026a402c620d761a829994c5f60a3f2ffaeaa",
+    "sequence042/pairs.py": "722cf45348753d6513ee5852bb80c9227bc42c4e171218a47dbcdc93084f01fe",
+    "error_sources/replay.py": "8e25a7a8373e29e6b731fcdd192dfcd204bb30f5b1f5acaaada3bd76ea52adda",
+    "external/Replay.cs": "3ed959c68d993cc9fecdc3312c1294efbc7bd67330d268d23343c11376cd99e1"
+  },
+  "header": "54434e3108000000ee00000044190400",
+  "fps": 12,
+  "aspect": 0.75,
+  "window": 3.6
+}

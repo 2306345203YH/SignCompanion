@@ -1,0 +1,94 @@
+{
+  "guide_before": "3b2503425ff53f5e430d18d0d62854c73466d8d2410fa586b5c715a1299d5696",
+  "guide_after": "fbf2e1267f9cbacd373846fd328f27d9d84fefcb6ac7a34926ac47811cad5e1d",
+  "inputs": "68709acf94de975898bc5cdf7b825c4adfe2df12d0b477add9f004061829700e",
+  "classifier": "93e15bd15ac8d986ce9e98403eab69fd3f136f29b91b4405a7f914e7d0c89a93",
+  "groups": {
+    "96": {
+      "before": {
+        "距离合适，保持头部和双手入镜": 112
+      },
+      "after": {
+        "头部靠近上沿，请把镜头向上抬": 104,
+        "距离合适，保持头部和双手入镜": 8
+      },
+      "replay": {
+        "correct": 47,
+        "wrong": 0,
+        "uncertain": 33,
+        "outside_alarms": 0,
+        "insufficient_pose": 0,
+        "frames_with_hand": 2125,
+        "frames": 2182
+      }
+    },
+    "270": {
+      "before": {
+        "距离合适，保持头部和双手入镜": 112
+      },
+      "after": {
+        "距离合适，保持头部和双手入镜": 112
+      },
+      "replay": {
+        "correct": 49,
+        "wrong": 0,
+        "uncertain": 31,
+        "outside_alarms": 0,
+        "insufficient_pose": 0,
+        "frames_with_hand": 765,
+        "frames": 2182
+      }
+    },
+    "544": {
+      "before": {
+        "距离合适，保持头部和双手入镜": 112
+      },
+      "after": {
+        "双手容易出画，请把镜头向下移": 112
+      },
+      "replay": {
+        "correct": 38,
+        "wrong": 0,
+        "uncertain": 42,
+        "outside_alarms": 0,
+        "insufficient_pose": 0,
+        "frames_with_hand": 510,
+        "frames": 2182
+      }
+    }
+  },
+  "zoom_changes": {
+    "320": 0,
+    "480": 0,
+    "720": 0,
+    "960": 0
+  },
+  "words": [
+    "1925",
+    "2092",
+    "1325",
+    "4046",
+    "5094",
+    "5742",
+    "1928",
+    "0911",
+    "2133",
+    "4923"
+  ],
+  "outside": [
+    "3525",
+    "5203",
+    "3537",
+    "1684"
+  ],
+  "people": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

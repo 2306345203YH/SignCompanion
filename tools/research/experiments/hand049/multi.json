@@ -1,0 +1,20 @@
+{
+  "builds": {
+    "048": {
+      "SignRecognizer.cs": "4289b3449a63005f08a779f8b8f84ea1a6e772d4bcfee9d489a98513508688bd",
+      "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+      "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d"
+    },
+    "049": {
+      "SignRecognizer.cs": "c6b9d8aa7e6afeeea9b31fe83c52fd50018c1e014dc2d631402ae7370ae83ae0",
+      "SignModel.bytes": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+      "Replay046.cs": "75cad98c7cafe560351a86c35fbd3a2cba84793091cde2d42830f016baf2d25d"
+    }
+  },
+  "counts": {
+    "new": 252,
+    "previous": 636,
+    "pairs": 972
+  },
+  "changes": []
+}

@@ -1,0 +1,19 @@
+{
+  "before": "727cc3e7c7a670746ad277db629b27c7d6165ef696b103099328210d61a9e631",
+  "after": "0d4a00a079d50564cae93df855186d3990bdc7cc04940f9f976dd3febd12863a",
+  "model": "1819f3e1c8a045d46d963fc159abec9de4a7d32458716c334b3632f656dea84c",
+  "previous": "916bd75d86b0356c9a1e076046b6a2d14c155d71cf2d4e32d6e05d14cea5e380",
+  "current": "efe0cd252c85ddb9acbda43c030811d6f1510c54aeda29a5aca3fd46c3b105c9",
+  "count": 450,
+  "changes": [],
+  "phone": {
+    "n": 48,
+    "direct": 0,
+    "partial": 4
+  },
+  "controls": {
+    "n": 286,
+    "direct": 0,
+    "partial": 0
+  }
+}

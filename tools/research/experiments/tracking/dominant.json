@@ -1,0 +1,34 @@
+{
+  "none": {
+    "changed": 0,
+    "top1": 1640,
+    "correct": 1159,
+    "wrong": 5,
+    "negative": 0,
+    "single": 971,
+    "single_correct": 505,
+    "single_wrong": 1,
+    "out_of_vocab": 45
+  },
+  "left_only": {
+    "changed": 9,
+    "top1": 1648,
+    "correct": 1164,
+    "wrong": 6,
+    "negative": 1,
+    "single": 971,
+    "single_correct": 510,
+    "single_wrong": 2,
+    "out_of_vocab": 44
+  },
+  "mirror_all_singles": {
+    "changed": 1043,
+    "top1": 1639,
+    "correct": 1155,
+    "wrong": 4,
+    "negative": 0,
+    "single": 971,
+    "single_correct": 504,
+    "single_wrong": 1
+  }
+}

@@ -1,0 +1,4 @@
+person,id,label_zh,recognition_id,group,sha256,frames,samples,source,shoulders,detected,v045,v045_ids,v046,v046_ids,partial,suggestion,phone045,phone046
+11,541,不喜欢,1201,known,44a6ed15a389508d54028bfaf5a30715664b5aebd8f1877d46375ac49629d963,47,24,fdac27a0cc0a7cae3bc0b8d63d42d84e9a5f4c19f8e6c1aec7215b801687def3,24,14,retry,,suggest,1201,0,1201,retry,suggest
+11,816,老板,4946,known,9c255647c4d43d91517631e6db8f0f5d2689873ba531ae530f4e1fc2e240c13a,79,32,f44cf02457165911452bc65c0f679722c392db2ac58733b7acf2a9299cc191c2,32,10,retry,,suggest,4946,0,4946,retry,suggest
+13,541,不喜欢,1201,known,17547dbe6e9956d20309b6f38d9b73ea898c2f9b465184d5f0b59d07dea5830c,72,29,7b5ab0db734d8d6c6e1a7ae1f3ab87b7f8f6da878e9aeec305308f2c22d9eaa5,29,15,retry,,suggest,1201,0,1201,retry,suggest

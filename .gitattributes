@@ -1,0 +1,8 @@
+# Keep Unity assets and checksum-verified files byte-identical on checkout.
+* -text
+*.mp4 binary
+*.ttf binary
+*.bytes binary
+*.npy binary
+*.bin binary
+*.task binary

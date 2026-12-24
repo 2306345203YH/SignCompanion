@@ -1,0 +1,159 @@
+{
+  "source": "643d2d8e4d265d9e915ee122c6c6e2f866e109d28679fc5021d28e28b6df2fe6",
+  "previous": "f25ddbc43cfbcd4372b8067be7a9c4ccd0fdf473197a337643c10836140a1219",
+  "model": "8dd4d7b1aef749e0fd7720fe07882aa4bf09c2d0ef52bd1877c9f78d2f68c07f",
+  "external": {
+    "groups": {
+      "known": 184,
+      "controls": 71,
+      "clinic/phone": 5,
+      "clinic/context": 5,
+      "clinic/core": 5,
+      "strict": 15,
+      "variant": 10,
+      "context": 1
+    },
+    "changes": [
+      {
+        "source": "clinic/context",
+        "key": 497,
+        "expected": "9001",
+        "sha256": "0dcf3c37c93a896686a5e3f3cfb3074920735454d9fe4cd2fa2fc28f9f89aa1f",
+        "before": {
+          "n": 20,
+          "good": 20,
+          "detected": 20,
+          "predict": null,
+          "score": 0.11273618,
+          "retry": "动作未确定，请完整做一次并放下双手",
+          "Comparison": [],
+          "GreetingTerm": null,
+          "PartialGreeting": false,
+          "Suggestion": null,
+          "top": [
+            "9001",
+            "5239",
+            "3188"
+          ]
+        },
+        "group": "clinic/context",
+        "after": {
+          "n": 20,
+          "good": 20,
+          "detected": 20,
+          "predict": null,
+          "score": 0.11273618,
+          "retry": "片段可能是「你好」",
+          "Comparison": [],
+          "GreetingTerm": null,
+          "PartialGreeting": true,
+          "Suggestion": null,
+          "top": [
+            "9001",
+            "5239",
+            "3188"
+          ]
+        }
+      }
+    ]
+  },
+  "raw": {
+    "n": 38877,
+    "before": {
+      "direct": 3165,
+      "hello": 288,
+      "generic": 803,
+      "time": 37,
+      "partial": 186,
+      "compare": 1129,
+      "suggest": 68
+    },
+    "after": {
+      "direct": 3165,
+      "hello": 288,
+      "generic": 803,
+      "time": 37,
+      "partial": 186,
+      "compare": 1129,
+      "suggest": 68
+    },
+    "changed": 0
+  },
+  "unique_motion": {
+    "n": 38454,
+    "before": {
+      "direct": 3000,
+      "hello": 190,
+      "generic": 753,
+      "time": 29,
+      "partial": 185,
+      "compare": 1114,
+      "suggest": 67
+    },
+    "after": {
+      "direct": 3000,
+      "hello": 190,
+      "generic": 753,
+      "time": 29,
+      "partial": 185,
+      "compare": 1114,
+      "suggest": 67
+    },
+    "changed": 0
+  },
+  "development": {
+    "n": 7598,
+    "before": {
+      "direct": 1961,
+      "hello": 0,
+      "generic": 0,
+      "time": 0,
+      "partial": 0,
+      "compare": 323,
+      "suggest": 65
+    },
+    "after": {
+      "direct": 1961,
+      "hello": 0,
+      "generic": 0,
+      "time": 0,
+      "partial": 0,
+      "compare": 323,
+      "suggest": 65
+    },
+    "changed": 0
+  },
+  "held": {
+    "n": 1106,
+    "before": {
+      "direct": 328,
+      "hello": 0,
+      "generic": 1,
+      "time": 0,
+      "partial": 0,
+      "compare": 61,
+      "suggest": 10
+    },
+    "after": {
+      "direct": 328,
+      "hello": 0,
+      "generic": 1,
+      "time": 0,
+      "partial": 0,
+      "compare": 61,
+      "suggest": 10
+    },
+    "changed": 0
+  },
+  "scenes": {
+    "new": 252,
+    "previous": 636,
+    "pairs": 972
+  },
+  "camera_modes": [
+    "normal",
+    "mirror",
+    "tilt_right",
+    "tilt_left"
+  ]
+}

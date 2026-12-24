@@ -1,0 +1,87 @@
+{
+  "schema_version": "0.3.0",
+  "source": "Siyuan Jing, NationalCSL-DP v3, https://doi.org/10.6084/m9.figshare.27261843.v3",
+  "sign_language": "国家通用手语",
+  "records": [
+    {
+      "id": "sense-0109",
+      "term": "什么",
+      "category": "同形词",
+      "kind": "alias",
+      "clips": [
+        "0109"
+      ],
+      "glosses": [
+        "什么"
+      ],
+      "note": "竖起食指左右摆动，留意疑问表情，与哪里同形",
+      "gloss": "什么",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0109.mp4",
+      "signer": "07",
+      "recognition_id": "0109"
+    },
+    {
+      "id": "sense-5648",
+      "term": "客户",
+      "category": "同形词",
+      "kind": "alias",
+      "clips": [
+        "5648"
+      ],
+      "glosses": [
+        "客户"
+      ],
+      "note": "双掌向上前后交替，再搭屋顶，与客厅同形",
+      "gloss": "客户",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/5648.mp4",
+      "signer": "05",
+      "recognition_id": "5648"
+    },
+    {
+      "id": "sense-0477",
+      "term": "快",
+      "category": "同形词",
+      "kind": "alias",
+      "clips": [
+        "0477"
+      ],
+      "glosses": [
+        "快"
+      ],
+      "note": "拇指和食指捏圈，快速向一侧划动",
+      "gloss": "快",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/0477.mp4",
+      "signer": "04",
+      "recognition_id": "0477"
+    },
+    {
+      "id": "sense-6304",
+      "term": "数量",
+      "category": "同形词",
+      "kind": "alias",
+      "clips": [
+        "6304"
+      ],
+      "glosses": [
+        "数"
+      ],
+      "note": "掌心朝自己，五指分开交替点动，表示数量",
+      "gloss": "数",
+      "video_status": "reference",
+      "review_status": "pending_signer_review",
+      "license_status": "NationalCSL-DP v3 / research preview",
+      "video_file": "CSL/6304.mp4",
+      "signer": "01",
+      "recognition_id": "6304"
+    }
+  ]
+}
