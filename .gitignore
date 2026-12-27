@@ -44,3 +44,7 @@ __pycache__/
 /progress.md
 /findings.md
 /椛暗式-言和ver1.0/
+
+# Local-only user supplied PMX and textures
+/unity/Assets/Resources/LocalCharacter/
+/unity/Assets/Resources/LocalCharacter.meta

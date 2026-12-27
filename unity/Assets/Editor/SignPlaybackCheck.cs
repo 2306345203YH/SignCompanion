@@ -83,6 +83,12 @@ public static class SignPlaybackCheck
         if (!EditorApplication.isPlaying || !GameObject.Find("Main")) return;
         var controller = UnityEngine.Object.FindAnyObjectByType<SignAppController>();
         var player = controller.GetComponent<VideoPlayer>();
+        if (stage==0 && UnityEngine.Object.FindAnyObjectByType<SignAnimator>())
+        {
+            controller.Translate("你好");
+            GameObject.Find("Button 真人对照").GetComponent<Button>().onClick.Invoke();
+            return;
+        }
         if (stage == 13)
         {
             if (!player.isPlaying || player.frame<1) return;
@@ -175,7 +181,7 @@ public static class SignPlaybackCheck
             {
                 case 4:
                     if (!GameObject.Find("Words") || player.isPlaying) { Finish("Library failed"); return; }
-                    if (!GameObject.Find("Words").GetComponentsInChildren<Text>().Any(t=>t.text.StartsWith("全部词  319 条")))
+                    if (!GameObject.Find("Words").GetComponentsInChildren<Text>().Any(t=>t.text.StartsWith("全部词  320 条")))
                     { Finish("Supplementary phrases missing from library"); return; }
                     GameObject.Find("Button 识别词").GetComponent<Button>().onClick.Invoke();
                     break;
@@ -196,6 +202,19 @@ public static class SignPlaybackCheck
                     { Finish("Camera panel failed"); return; }
                     var result=controller.GetComponent<SignCamera>().result;
                     void show(string id,float score) => result(id,score,null);
+                    show("1325",.93f);
+                    if(controller.SpokenText!="谢谢" || !GameObject.Find("Recognition").GetComponentsInChildren<Text>().Any(t=>t.text=="谢谢" && t.fontSize==24))
+                    { Finish("Missing caption or speech request"); return; }
+                    var voice=GameObject.Find("Button 播报开").GetComponent<Button>();
+                    voice.onClick.Invoke();
+                    show("1325",.91f);
+                    if(controller.SpokenText!=null) { Finish("Voice disabled"); return; }
+                    voice.onClick.Invoke();
+                    show("2009",.7f);
+                    if(controller.SpokenText!=null) { Finish("Ambiguous word spoken"); return; }
+                    result("9001",.9f,"你好");
+                    if(controller.SpokenText!="你好") { Finish("Greeting speech missing"); return; }
+                    Debug.Log("Verified captions, speech requests, mute and ambiguity");
                     var hand=GameObject.Find("Button 惯用右手").GetComponent<Button>();
                     hand.onClick.Invoke();
                     if (!controller.GetComponent<SignCamera>().LeftHanded || hand.GetComponentInChildren<Text>().text!="惯用左手")
@@ -393,7 +412,8 @@ public static class SignPlaybackCheck
                         if (!labels.Any(t=>t.text.Contains($"可能是「{term}」")) ||
                             (term=="你好" && !labels.Any(t=>t.text.Contains("指向对方再竖拇指") && t.text.Contains("赞许"))) ||
                             !labels.Any(t=>t.text==$"看「{term}」") ||
-                            labels.Any(t=>t.text==term))
+                            labels.Count(t=>t.text==term)!=1 || !labels.Any(t=>t.text==term && t.fontSize==24) ||
+                            controller.SpokenText!=term)
                         { Finish("Wrong greeting review " + term); return; }
                     }
                     Debug.Log("Verified four greeting choices");
@@ -501,7 +521,7 @@ public static class SignPlaybackCheck
                     if (!player.isPlaying || player.frame<1) return;
                     if (player.clip.name!="1925-2092") { Finish("Wrong review clip"); return; }
                     local=controller.catalog.Where(e=>e.clip).ToArray();
-                    if (local.Length!=300) { Finish("Missing offline clips"); return; }
+                    if (local.Length!=301) { Finish("Missing offline clips"); return; }
                     stage=9;
                     controller.Translate(local[0].term);
                     break;

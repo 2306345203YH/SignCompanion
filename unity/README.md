@@ -1,5 +1,13 @@
 # Unity Android 应用
 
+## 0.6.1 本地人物版
+
+版本号 29。先按[角色说明](../tools/character/README.md)从本地 PMX 导出角色，再打开 Unity 并运行 `Sign Companion → Configure Android and Build APK`。导出的模型和贴图被 Git 忽略。缺少角色时只能查看真人参考。含角色的安装包禁止再分发。
+
+在[原有构建命令](#构建和复测)中使用 `SignAvatarCheck.Run` 或 `SignPlaybackCheck.Run` 作为入口、移除 `-quit`，可分别验收人物和真人演示。相机、骨架和播报的测试见[新版手机验收](../tools/android/README.md)。人物版首次启动演示“你叫什么名字”。识别页在双手校准后自动采集单词，已替代旧版手动录制。
+
+## 0.5.4 历史说明
+
 [手语随行 0.5.4](https://github.com/2306345203YH/SignCompanion/releases/download/v0.5.4/SignCompanion-0.5.4.apk) · [内容目录](../content/README.md) · [识别报告](../tools/research/README.md)
 
 - 包名 `com.syfanyi.signcompanion`，版本号 27，最低 Android 9（API 28），目标 API 36，ARM64。安装包为测试签名。
@@ -11,7 +19,7 @@
 
 ## 构建和复测
 
-从项目根目录运行。先关闭同一工程的 Unity 编辑器。构建入口会从随包目录重新生成主场景，并核对主表 300 个词条、15 条补充表达、4 个同形词及对应的视频与识别编号。首次构建还需要联网获取 Gradle 和 Unity 依赖。
+从项目根目录运行。先关闭同一工程的 Unity 编辑器。仓库未附带个人模型，未执行角色转换时仍可构建并检验真人对照。若本机没有 Rig.bytes，包内检查会明确跳过角色比对。人物渲染验证和手机自动验收需要本地角色。构建入口会从随包目录重新生成主场景，并核对主表 300 个词条、15 条补充表达、4 个同形词及对应的视频与识别编号。首次构建还需要联网获取 Gradle 和 Unity 依赖。
 
 ```powershell
 $editor = 'C:\Program Files\Unity\Hub\Editor\6000.5.5f1\Editor'
@@ -26,9 +34,13 @@ Start-Process -FilePath "$editor\Unity.exe" -WindowStyle Hidden -Wait -ArgumentL
 Select-String -Path unity-playback.log -Pattern 'Verified local playback|Verified side playback|PLAYBACK PASS|PLAYBACK FAIL'
 ```
 
-[编辑器测试](Assets/Editor/SignPlaybackCheck.cs)要求图形设备。本次逐个打开 300 个本地入口和 73 个双视角入口，实测画面、切换与恢复、暂停、单帧、半速、缺词、词库筛选及翻页。单独查询“你好”和“您好”从侧面开始，两个视角都[放大约三分之一](../content/official/lingua046.md)。暂停时切换全幅和近景，验证帧号不变。第一步指向对方，第二步竖起拇指。“电灯多少钱”依次播放“灯、价格”。另以模拟输出检查[四组同形词](../content/official/senses_044.md)、三个示范切换、“不是 / 是不是”、“没关系 / 没有关联”、短暂指向时的“你 / 那里”、四种问候、“多少 / 麻烦你”“三 / 卫生间”候选提示、候选切换、“生病”和“你好”的相似示范正侧面回看、“早上好”的正面回看及未确认标记、“什么 / 哪里”“可以 / 能”的双视角回看、“哪些 / 哪几个”的对照和“是 / 十”的局部提示、三组嘴部和胸前动作对照、惯用手和取景提示。编辑器没有调用 Android 相机。见 Unity 运行日志和[分词用例](../content/official/senses_050.md)。构建日志对应 0 个错误、0 个警告。本次播放检查通过。UnityEditor.Search 在建立索引时报告越界，未标色彩参数的视频由 Windows 播放器使用默认颜色。Android 16 大屏设备可能忽略竖屏设置。
+[编辑器测试](Assets/Editor/SignPlaybackCheck.cs)要求图形设备。0.6.1 逐个打开 301 个真人对照入口（含姓名）和 73 个双视角入口，实测画面、切换与恢复、暂停、单帧、半速、缺词、词库筛选及翻页。真人对照模式单独查询“你好”和“您好”从侧面开始，两个视角都[放大约三分之一](../content/official/lingua046.md)。暂停时切换全幅和近景，验证帧号不变。第一步指向对方，第二步竖起拇指。“电灯多少钱”依次播放“灯、价格”。另以模拟输出检查[四组同形词](../content/official/senses_044.md)、三个示范切换、“不是 / 是不是”、“没关系 / 没有关联”、短暂指向时的“你 / 那里”、四种问候、“多少 / 麻烦你”“三 / 卫生间”候选提示、候选切换、“生病”和“你好”的相似示范正侧面回看、“早上好”的正面回看及未确认标记、“什么 / 哪里”“可以 / 能”的双视角回看、“哪些 / 哪几个”的对照和“是 / 十”的局部提示、三组嘴部和胸前动作对照、惯用手和取景提示。编辑器没有调用 Android 相机。见 Unity 运行日志和[分词用例](../content/official/senses_050.md)。构建日志对应 0 个错误、0 个警告。本次播放检查通过。UnityEditor.Search 在建立索引时报告越界，未标色彩参数的视频由 Windows 播放器使用默认颜色。Android 16 大屏设备可能忽略竖屏设置。
 
 ## 真机验收
+
+0.6.1 请按[人物版验收流程](../tools/android/README.md)验证自动分段、双手校准、前后镜头、骨架和语音回调。以下保留视频版验收记录，旧版的手动开始及倒计时不适用于 0.6.1。
+
+### 0.5.4 旧版流程
 
 可用[验收工具与说明](../tools/android/README.md)检查安装包和指定设备。先在电脑上运行 `python -X utf8 -B tools/android/check_phone.py --check-apk`。测试包将首帧就绪、相机就绪、开始采集、完成推理或帧数不足、关闭相机写入本机 Android 日志。事件中没有拍摄帧、关键点、输入词或识别结果。相机授权和动作须由手机前的测试者操作。
 

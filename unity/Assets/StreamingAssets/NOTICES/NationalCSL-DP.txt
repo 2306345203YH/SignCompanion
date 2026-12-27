@@ -12,6 +12,8 @@ The NationalCSL-DP features in SignModel.bytes come from participants 1–8,
 including composite sequences for the greeting classifier.
 Left-view sources are listed in catalog/side_views.json. The left view of
 1188 uses participant 6 and the left view of 2092 uses participant 5.
+Resources/5584.mp4 uses participant 5, front view, for name questions.
+SignMotion.bytes contains pose and hand coordinates for 277 front clips.
 Each 9001 joins parts of 1925 and 2092 performed by participant 5.
 See catalog/sign_catalog_300.json for source ids, variants and annotations.
 Real people appear in the source footage. No endorsement or review is implied.

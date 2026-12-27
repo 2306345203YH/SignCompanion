@@ -58,8 +58,7 @@ public final class HandTracker {
         body = PoseLandmarker.createFromOptions(context, options);
     }
 
-    // VIDEO mode keeps tracking history. Queue after any pending preview frame,
-    // which Unity still polls and discards before accepting capture frames.
+    // VIDEO mode keeps tracking history. Queue a manual reset behind the prior frame.
     public void beginCapture() {
         if (worker.isShutdown() || !initialization.isDone())
             throw new IllegalStateException("Tracker is not initialized");
@@ -97,8 +96,12 @@ public final class HandTracker {
             float[] pose;
             try (MPImage image = new ByteBufferImageBuilder(buffer, w, h, MPImage.IMAGE_FORMAT_RGBA).build()) {
                 pose = packPose(body.detectForVideo(image, timestamp));
+                if (!trackHands || Math.min(w,h) < 32) return new float[][] { new float[1], pose };
+                // A person may show only their hands while positioning the phone.
+                // Draw them over the preview. Recognition still needs both shoulders.
+                if (!crop.locate(pose, w, h))
+                    return new float[][] { pack(hands.detect(image), null), pose };
             }
-            if (!trackHands || !crop.locate(pose, w, h)) return new float[][] { new float[1], pose };
             try (MPImage image = new ByteBufferImageBuilder(crop.copy(oriented), crop.size, crop.size,
                     MPImage.IMAGE_FORMAT_RGBA).build()) {
                 return new float[][] { pack(hands.detect(image), crop), pose };
@@ -185,7 +188,11 @@ public final class HandTracker {
             var points = result.landmarks().get(i);
             if (points.size() != 21) throw new IllegalStateException("Unexpected landmark count");
             for (var point : points) {
-                crop.restore(frame, p, point.x(), point.y(), point.z());
+                if (crop == null) {
+                    frame[p] = point.x();
+                    frame[p+1] = point.y();
+                    frame[p+2] = point.z();
+                } else crop.restore(frame, p, point.x(), point.y(), point.z());
                 p += 3;
             }
         }

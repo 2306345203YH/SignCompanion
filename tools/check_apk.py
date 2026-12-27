@@ -14,6 +14,19 @@ with ZipFile(apk) as z:
     assert 'lib/arm64-v8a/libmediapipe_tasks_jni.so' in z.namelist()
     assert any(b'com/syfanyi/signcompanion/HandTracker' in dex and b'beginCapture\0' in dex
                for dex in (z.read(i) for i in z.namelist() if i.endswith('.dex')))
+    assert any(b'com/syfanyi/signcompanion/SignVoice' in dex and b'android/speech/tts/TextToSpeech' in dex
+               for dex in (z.read(i) for i in z.namelist() if i.endswith('.dex')))
+    rig=assets/'Resources/LocalCharacter/Rig.bytes'
+    required=['SignMotion.bytes','5584.mp4']
+    if rig.is_file():
+        required.append('LocalCharacter/Rig.bytes')
+    else:
+        print('SKIP private character comparison: no local Rig.bytes')
+    for name in required:
+        data=(assets/'Resources'/name).read_bytes()
+        assert any(data in z.read(i) for i in z.infolist()
+                   if len(data)<=i.file_size<len(data)+1024),name
+    print('Resources PASS',', '.join(required),'and Android TTS')
     for f in streams.rglob('*'):
         if not f.is_file() or f.suffix=='.meta': continue
         dest='assets/'+f.relative_to(streams).as_posix()

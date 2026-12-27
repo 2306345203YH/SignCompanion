@@ -31,13 +31,19 @@ public class SignAppController : MonoBehaviour
     readonly List<Button> cells = new List<Button>();
     SignEntry[] listed, recognizable;
     RectTransform root, body, playerBox, library, textPanel, cameraPanel;
+    SignAnimator avatar;
+    Button mode, turn, flip, voice;
+    Text caption, detected;
+    AndroidJavaObject speech;
+    bool reference, speaking, speak=true;
+    float nextSpeechCheck, inputDue;
+    public string SpokenText { get; private set; }
     VideoPlayer player;
     RawImage video;
     SignCamera capture;
     Text title, type, hint, playText, speedText, pageText, filterText, recordText, empty, status;
     Button play, replay, speed, review, record, previous, next, toText, toCamera, angle, framing, hand;
     SignEntry match;
-    Text cameraHint;
     readonly Button[] alternatives = new Button[3];
     readonly string[] comparison = new string[3];
     readonly Button[] shortcuts = new Button[4];
@@ -62,6 +68,14 @@ public class SignAppController : MonoBehaviour
         words.Add("思念",words["想念"]);
         words.Add("怀念",words["想念"]);
         words.Add("思考",words["想"]);
+        var name=new SignEntry {term="姓名",clip=Resources.Load<VideoClip>("5584"),kind="exact",
+            note="右手食指从左手中指划向小指"};
+        words.Add("名字",name);
+        words.Add("姓名",name);
+        foreach(char d in "一二三四五六日") words.Add("周"+d,words["星期"+d]);
+        words.Add("星期天",words["星期日"]);
+        words.Add("周天",words["星期日"]);
+        catalog=catalog.Append(name).ToArray();
         listed = catalog;
         recognizable = catalog.Where(e=>!string.IsNullOrEmpty(e.recognition_id)).ToArray();
         if (!FindAnyObjectByType<EventSystem>())
@@ -78,7 +92,12 @@ public class SignAppController : MonoBehaviour
         player.sendFrameReadyEvents = true;
         player.frameReady += Frame;
         player.loopPointReached += Ended;
-        player.errorReceived += (source,error) => { Debug.LogError(error); Failed("视频读取失败，请重新播放"); };
+        player.errorReceived += (source,error) =>
+        {
+            if (Animating || cameraMode || queue.Count==0) return;
+            Debug.LogError(error);
+            Failed("视频读取失败，请重新播放");
+        };
         capture = gameObject.AddComponent<SignCamera>();
         capture.status = s => status.text = s;
         capture.result = Result;
@@ -87,7 +106,15 @@ public class SignAppController : MonoBehaviour
         capture.partialGreeting = SuggestGreeting;
         capture.partialWord = SuggestWord;
         Layout();
-        Translate("你好");
+        if (Resources.Load<TextAsset>("LocalCharacter/Rig"))
+        {
+            avatar=new GameObject("Signer").AddComponent<SignAnimator>();
+            var frame=Display(playerBox,"Model");
+            frame.rectTransform.sizeDelta=video.rectTransform.sizeDelta;
+            avatar.Initialize(frame);
+        }
+        else reference=true;
+        Translate(avatar ? "你叫什么名字" : "你好");
         StartCoroutine(Fade(0,1));
     }
 
@@ -116,6 +143,7 @@ public class SignAppController : MonoBehaviour
         input.placeholder = Label(field,"输入词语或短句",12,0,w-116,49,16,Muted);
         input.characterLimit = 60;
         input.lineType = InputField.LineType.SingleLine;
+        input.onValueChanged.AddListener(_ => inputDue=Time.unscaledTime+.45f);
         input.onSubmit.AddListener(_ => Translate(input.text));
         ButtonAt(textPanel,"播放",width-102,0,84,49,Blue,Paper,() => Translate(input.text));
         float cw = (w-24)/4;
@@ -129,6 +157,16 @@ public class SignAppController : MonoBehaviour
         }
         title = Label(textPanel,"",18,107,w-143,38,23,Ink,true);
         type = Label(textPanel,"",width-157,107,139,38,14,Blue,false,TextAnchor.MiddleRight);
+        mode=ButtonAt(textPanel,"真人对照",18,h-129,88,44,Tint,Blue,() => {
+            reference=!reference;
+            sideView=reference && queue.Count==1 && queue[0].recognition_id=="9001";
+            current=0;
+            StartClip();
+        });
+        turn=ButtonAt(textPanel,"转视角",width-106,h-129,88,44,Tint,Blue,() => {
+            avatar.SetAngle(!avatar.Alternate);
+            turn.GetComponentInChildren<Text>().text=avatar.Alternate ? "回正面" : "转视角";
+        });
         float size = Mathf.Min(h-278, w);
         float y = 147 + (h-278-size)*.5f;
         playerBox = Box(textPanel,"Screen",Wash);
@@ -158,22 +196,33 @@ public class SignAppController : MonoBehaviour
         speed = ButtonAt(textPanel,"慢放",34+2*third,h-80,third,47,Wash,Ink,SpeedOrStep);
         playText=play.GetComponentInChildren<Text>();
         speedText=speed.GetComponentInChildren<Text>();
-        Label(textPanel,"国家通用手语参考  ·  NationalCSL-DP  ·  待复核",10,h-31,width-20,26,12,Muted,false,TextAnchor.MiddleCenter);
+        Label(textPanel,"NationalCSL-DP  ·  动作待手语使用者复核",10,h-31,width-20,26,12,Muted,false,TextAnchor.MiddleCenter);
 
         cameraPanel = Area(body,"Recognition",0,0,width,h);
         status = Label(cameraPanel,"",18,0,w,54,16,Ink,true,TextAnchor.MiddleCenter);
         var lens = Box(cameraPanel,"Lens",Wash);
-        Place(lens,18,60,w,h-220);
+        Place(lens,18,56,w,h-264);
+        caption=Label(cameraPanel,"",18,h-208,w,48,24,Ink,true,TextAnchor.MiddleCenter);
+        detected=Label(cameraPanel,"",18,h-160,w,44,15,Muted,false,TextAnchor.MiddleCenter);
         capture.preview = Display(lens,"Camera");
-        cameraHint = Label(cameraPanel,"一次做一个词，支持范围见词库的「识别词」",18,h-155,w,44,15,Muted,false,TextAnchor.MiddleCenter);
-        hand = ButtonAt(cameraPanel,"惯用右手",width-128,h-50,110,44,Tint,Blue,() =>
+        flip=ButtonAt(cameraPanel,"切到后置",18,h-50,third,44,Tint,Blue,() => {
+            Silence();
+            capture.SwitchCamera();
+        });
+        voice=ButtonAt(cameraPanel,"播报开",26+third,h-50,third,44,Tint,Blue,() => {
+            speak=!speak;
+            if (!speak) Silence();
+            else EnableSpeech();
+            RefreshVoice();
+        });
+        hand = ButtonAt(cameraPanel,"惯用右手",34+2*third,h-50,third,44,Tint,Blue,() =>
         {
             if (capture.Recording) return;
             capture.LeftHanded=!capture.LeftHanded;
             hand.GetComponentInChildren<Text>().text=capture.LeftHanded ? "惯用左手" : "惯用右手";
             Style(hand,capture.LeftHanded);
             Result(null,0);
-            if (capture.Ready) status.text=capture.LeftHanded ? "左手模式，按平时习惯做动作" : "右手模式，按平时习惯做动作";
+            Silence();
         });
         for (int i=0;i<alternatives.Length;i++)
         {
@@ -184,13 +233,14 @@ public class SignAppController : MonoBehaviour
         }
         record = ButtonAt(cameraPanel,"开始识别",18,h-106,half,50,Blue,Paper,() =>
         {
+            Silence();
             if (capture.Ready) capture.Capture();
             else capture.Open();
         });
         recordText=record.GetComponentInChildren<Text>();
         review = ButtonAt(cameraPanel,"回看示范",26+half,h-106,half,50,Tint,Blue,() => Switch(false,false,match.term));
         review.interactable = false;
-        Label(cameraPanel,"实验识别 · 画面留在本机\n匹配分不代表正确率",18,h-50,w-118,44,13,Muted,false,TextAnchor.MiddleCenter);
+
         cameraPanel.gameObject.SetActive(false);
 
         library = Area(body,"Words",0,0,width,h);
@@ -224,13 +274,33 @@ public class SignAppController : MonoBehaviour
             root.GetComponentInParent<CanvasScaler>().scaleFactor=scale;
             Place(root,safe.center.x/scale-width/2,(Screen.height-safe.center.y)/scale-height/2,width,height);
         }
-        if (CanStep) speed.interactable=player.frame+1<(long)player.frameCount;
+        if (inputDue>0 && Time.unscaledTime>=inputDue && !switching && textPanel.gameObject.activeInHierarchy &&
+            string.IsNullOrEmpty(Input.compositionString))
+            Translate(input.text);
+        if (Animating && !paused)
+        {
+            avatar.Seek(avatar.Clock+Mathf.Min(Time.unscaledDeltaTime,.08f)*(slow ? .5f : 1));
+            if (current!=avatar.Word || queue[current].recognition_id=="9001") ShowWord();
+        }
+        if (CanStep && !Animating) speed.interactable=player.frame+1<(long)player.frameCount;
         if (waitUntil>0 && Time.unscaledTime>waitUntil) Failed("视频加载超时，请重播");
         if (cameraMode)
         {
             hand.interactable = !capture.Recording;
+            flip.interactable=capture.Ready && capture.CanSwitchCamera;
+            flip.GetComponentInChildren<Text>().text=!capture.CanSwitchCamera && capture.Ready ? "单镜头" :
+                capture.FrontFacing ? "切到后置" : "切到前置";
+            if (Time.unscaledTime>=nextSpeechCheck)
+            {
+                RefreshVoice();
+                nextSpeechCheck=Time.unscaledTime+.15f;
+            }
+            if (capture.Ready)
+                detected.text=(capture.FrontFacing ? "前置" : "后置")+"  ·  已检测 "+capture.DetectedHands+" / 2 只手"+
+                    (capture.HandsReady ? "  ·  自动识别" : "  ·  请举起双手");
+            else detected.text="先让双手和双肩入镜，再按提示做一个词";
             record.interactable = !capture.Recording && !capture.Opening;
-            recordText.text = capture.Recording ? "识别中" : capture.Opening ? "打开中" : capture.Ready ? "开始识别" : "重新打开";
+            recordText.text = capture.Recording ? "识别中" : capture.Opening ? "打开中" : capture.Ready ? "重新校准" : "重新打开";
         }
         if (Input.GetKeyDown(KeyCode.Escape) && (cameraMode || library.gameObject.activeSelf)) Switch(false,false);
     }
@@ -242,11 +312,13 @@ public class SignAppController : MonoBehaviour
 
     IEnumerator Change(bool camera, bool list, string term)
     {
+        inputDue=0;
         switching=true;
         surface.interactable=false;
         yield return Fade(1,0);
         StopVideo();
         capture.Close();
+        Silence();
         cameraMode=camera;
         textPanel.gameObject.SetActive(!camera && !list);
         cameraPanel.gameObject.SetActive(camera);
@@ -255,7 +327,7 @@ public class SignAppController : MonoBehaviour
         Style(toCamera,camera);
         if (camera)
         {
-            Result(null,0);
+            EnableSpeech();
             capture.Open();
         }
         else if (list) { exampleCount=0; ShowPage(page); }
@@ -303,8 +375,9 @@ public class SignAppController : MonoBehaviour
             if(n>=listed.Length) continue;
             var e=listed[n];
             var label=cell.GetComponentInChildren<Text>();
-            label.text=e.clip ? e.term : e.term+(e.kind=="online" ? " · 网" : " · 缺");
-            label.color=e.clip ? Ink : Muted;
+            bool offline=e.clip || (avatar && avatar.Supports(e));
+            label.text=offline ? e.term : e.term+(e.kind=="online" ? " · 网" : " · 缺");
+            label.color=offline ? Ink : Muted;
             label.fontSize=label.text.Length>5 ? 14 : 16;
         }
     }
@@ -393,7 +466,7 @@ public class SignAppController : MonoBehaviour
     void ShowExamples(params string[] terms)
     {
         exampleCount=terms.Length+(match==null ? 0 : 1);
-        cameraHint.gameObject.SetActive(false);
+        detected.gameObject.SetActive(false);
         float w=(width-36-8*(terms.Length-1))/terms.Length;
         for (int i=0;i<alternatives.Length;i++)
         {
@@ -419,11 +492,86 @@ public class SignAppController : MonoBehaviour
 
     static readonly string[] Greetings = { "你好","早上好","下午好","晚上好" };
 
+    void EnableSpeech()
+    {
+#if UNITY_ANDROID && !UNITY_EDITOR
+        if (!speak) return;
+        if (speech!=null)
+        {
+            speech.Call("retry");
+            return;
+        }
+        using var unity=new AndroidJavaClass("com.unity3d.player.UnityPlayer");
+        using var activity=unity.GetStatic<AndroidJavaObject>("currentActivity");
+        speech=new AndroidJavaObject("com.syfanyi.signcompanion.SignVoice",activity);
+#endif
+    }
+
+    void RefreshVoice()
+    {
+        if (speech!=null)
+        {
+            int code;
+            while ((code=speech.Call<int>("poll"))!=0)
+            {
+                speaking=code==1;
+                switch(code)
+                {
+                    case 1: Debug.Log("SYFANYI SPEECH_STARTED"); break;
+                    case 2: Debug.Log("SYFANYI SPEECH_DONE"); break;
+                    case -1: Debug.Log("SYFANYI SPEECH_UNAVAILABLE"); break;
+                    case -2: Debug.Log("SYFANYI SPEECH_ERROR"); break;
+                    case -3: Debug.Log("SYFANYI SPEECH_STOPPED"); break;
+                }
+            }
+        }
+        int state=speech==null ? 0 : speech.Call<int>("status");
+        voice.GetComponentInChildren<Text>().text=!speak ? "播报关" :
+            state==-1 ? "缺中文语音" : state==-2 ? "播报失败" : speaking ? "播报中" : "播报开";
+    }
+
+    void Silence()
+    {
+        speaking=false;
+        speech?.Call("stop");
+    }
+
+    void OnApplicationPause(bool pausedApp)
+    {
+        if (pausedApp) Silence();
+    }
+
+    void OnDestroy()
+    {
+        if (speech==null) return;
+        speech.Call("close");
+        speech.Dispose();
+    }
+
+    void Subtitle(string text)
+    {
+        caption.text=text;
+        caption.fontSize=text.Length>12 ? 18 : 24;
+        if (!TouchFeedback.Reduced)
+        {
+            caption.CrossFadeAlpha(0,0,true);
+            caption.CrossFadeAlpha(1,.14f,true);
+        }
+        if (speak && cameraMode)
+        {
+            SpokenText=text.Replace(" / ","，或").Replace("（","，").Replace("）","");
+            speech?.Call("speak",SpokenText);
+            Debug.Log("SYFANYI SPEECH_REQUEST");
+        }
+    }
+
     void Result(string id,float score,string greeting=null)
     {
         exampleCount=0;
         foreach (var button in alternatives) button.gameObject.SetActive(false);
-        cameraHint.gameObject.SetActive(true);
+        detected.gameObject.SetActive(true);
+        caption.text="";
+        SpokenText=null;
         review.GetComponentInChildren<Text>().text="回看示范";
         review.interactable=id!=null && id!="2009";
         match=null;
@@ -442,6 +590,8 @@ public class SignAppController : MonoBehaviour
                 ? $"可能是问候　匹配分 {score:0.00}\n请对照「你好」和不同时段的示范"
                 : $"可能是「{greeting}」　问候匹配分 {score:0.00}\n"+
                   (greeting=="你好" ? "先指向对方再竖拇指，也可能是赞许" : "请对照示范确认");
+            if (greeting!=null) Subtitle(greeting);
+            else caption.text="可能是问候";
             ShowExamples(Greetings.Where(term=>term!=match.term).ToArray());
             return;
         }
@@ -456,10 +606,12 @@ public class SignAppController : MonoBehaviour
         }
         if (id=="0109")
         {
+            Subtitle(label);
             status.text=$"可能是 {label}，需结合问句判断\n若先点向多处，请对照下方示范";
             ShowExamples("哪些","哪几个");
             return;
         }
+        Subtitle(label);
         status.text=$"可能是 {label}\n匹配分 {score:0.00}";
         ShowContrast(match.term,null,$"可能是 {label}　匹配分 {score:0.00}");
         if (exampleCount==0 && label!=match.term) exampleCount=1;
@@ -594,6 +746,7 @@ public class SignAppController : MonoBehaviour
 
     void StartQuery(string query)
     {
+        inputDue=0;
         int count=exampleCount==0 ? hot.Length : exampleCount;
         float w=(width-36-8*(count-1))/count;
         for (int i=0;i<shortcuts.Length;i++)
@@ -614,8 +767,13 @@ public class SignAppController : MonoBehaviour
         sideView=false;
         fullView=false;
         Place(hint.rectTransform,18,textPanel.rect.height-129,width-36,44);
-        input.SetTextWithoutNotify(query);
+        if (input.text!=query) input.SetTextWithoutNotify(query);
         queue.Clear();
+        string phrase=string.Concat(query.Split(Separators,StringSplitOptions.RemoveEmptyEntries));
+        if (phrase=="你叫什么名字" || phrase=="您叫什么名字" || phrase=="你叫什么" ||
+            phrase=="你的名字是什么" || phrase=="您的名字是什么" || phrase=="你叫什么名")
+            query="你 姓名 什么";
+        else query=query.Replace("你叫什么名字"," 你 姓名 什么 ").Replace("您叫什么名字"," 你 姓名 什么 ");
         foreach(string part in query.Split(Separators,StringSplitOptions.RemoveEmptyEntries))
         {
             if (!words.TryGetValue(part,out var entry) && SplitWords(part)) continue;
@@ -639,6 +797,7 @@ public class SignAppController : MonoBehaviour
             return;
         }
         current=0;
+        if (avatar && queue.Any(e=>e.kind=="online")) reference=false;
         // Pointing towards the viewer is foreshortened in the front camera.
         sideView=queue.Count==1 && exampleCount==0 && queue[0].recognition_id=="9001";
         StartClip();
@@ -647,6 +806,9 @@ public class SignAppController : MonoBehaviour
     void StopVideo()
     {
         waitUntil=0;
+        if (avatar) avatar.Stop();
+        mode.gameObject.SetActive(false);
+        turn.gameObject.SetActive(false);
         player.Stop();
         player.clip=null;
         video.texture=null;
@@ -666,15 +828,67 @@ public class SignAppController : MonoBehaviour
             framing.GetComponentInChildren<Text>().text=fullView ? "放大手势" : "看全幅";
     }
 
+    bool Animating => avatar && avatar.gameObject.activeSelf;
+
+    void ShowWord()
+    {
+        current=avatar.Word;
+        var e=queue[current];
+        title.text=exampleCount>0 ? Meaning(e) : e.term;
+        title.fontSize=title.text.Length>9 ? 18 : 23;
+        string count=queue.Count>1 ? "  "+(current+1)+"/"+queue.Count : "";
+        type.text=(exampleCount>0 && match==null ? "未确认" : "人物演示")+count;
+        if (e.term.StartsWith("星期",StringComparison.Ordinal)) { hint.text="右手做数形，碰左掌"; return; }
+        if (e.term.EndsWith("月",StringComparison.Ordinal) && e.category=="时间日期")
+        {
+            hint.text="右手做数形下划\n不同于部分对照示范";
+            return;
+        }
+        switch (e.term)
+        {
+            case "你好": case "您好": hint.text=avatar.TimeInWord<1.45f ? "食指指向对方" : "收起四指，竖拇指"; break;
+            case "你": hint.text="食指指向对方"; break;
+            case "姓名": hint.text="右食指依次划过\n左手中指至小指"; break;
+            case "什么": case "哪里": hint.text="食指竖起，左右摆动"; break;
+            default: hint.text=e.note; break;
+        }
+    }
+
     void StartClip()
     {
         StopVideo();
+        bool local=avatar && queue.All(avatar.Supports);
+        mode.gameObject.SetActive(local);
+        mode.GetComponentInChildren<Text>().text=reference ? "人物演示" : queue.Any(w=>w.kind=="online") ? "联网对照" : "真人对照";
+        Place(mode.GetComponent<RectTransform>(),reference ? width-125 : 18,
+            reference ? 105 : textPanel.rect.height-129,reference ? 107 : 88,44);
+        Place(type.rectTransform,reference && local ? width-261 : width-157,107,139,38);
+        Place(title.rectTransform,18,107,width-(reference && local ? 277 : 179),38);
+        title.resizeTextForBestFit=reference && local;
+        title.resizeTextMinSize=13;
+        hint.resizeTextForBestFit=true;
+        hint.resizeTextMinSize=12;
+        hint.resizeTextMaxSize=15;
+        if (!reference && local)
+        {
+            sideView=false;
+            empty.text="";
+            turn.gameObject.SetActive(true);
+            Place(hint.rectTransform,110,textPanel.rect.height-129,width-220,44);
+            play.interactable=replay.interactable=speed.interactable=true;
+            playText.text="暂停";
+            speedText.text=slow ? "恢复原速" : "半速播放";
+            avatar.Play(queue);
+            ShowWord();
+            return;
+        }
         SignEntry e=queue[current];
         bool greeting=e.recognition_id=="9001";
         framing.gameObject.SetActive(greeting);
         SetFraming();
         title.text=exampleCount>0 ? Meaning(e) : e.term;
         title.fontSize=title.text.Length>9 ? 18 : 23;
+        title.resizeTextMaxSize=title.fontSize;
         string kind=e.kind=="online" ? "在线参考" : e.kind=="sequence" ? "分词示范" : e.kind=="alias" ? "相关词义" : "真人示范";
         type.text=queue.Count>1 ? $"逐词 · {kind}  {current+1}/{queue.Count}" : kind;
         if (sideView) type.text=queue.Count>1 ? $"侧面  {current+1}/{queue.Count}" : "侧面 · "+kind;
@@ -711,7 +925,7 @@ public class SignAppController : MonoBehaviour
 
     void Frame(VideoPlayer source,long index)
     {
-        if(!source.texture || queue.Count==0 || cameraMode) return;
+        if(Animating || !source.texture || queue.Count==0 || cameraMode) return;
         video.texture=source.texture;
         if (queue[current].recognition_id=="9001")
         {
@@ -734,13 +948,14 @@ public class SignAppController : MonoBehaviour
     void Failed(string reason)
     {
         StopVideo();
+        mode.gameObject.SetActive(reference && avatar && queue.Count>0 && queue.All(avatar.Supports));
         empty.text=reason;
         replay.interactable=queue.Count>0;
     }
 
     void Ended(VideoPlayer source)
     {
-        if (queue.Count==0 || cameraMode) return;
+        if (Animating || queue.Count==0 || cameraMode) return;
         if (queue.Count==1)
         {
             if (queue[0].kind=="online")
@@ -760,23 +975,24 @@ public class SignAppController : MonoBehaviour
     void TogglePlay()
     {
         paused=!paused;
-        if(paused) player.Pause(); else player.Play();
+        if (!Animating) { if(paused) player.Pause(); else player.Play(); }
         playText.text=paused ? "继续" : "暂停";
         speedText.text=CanStep ? "下一帧" : slow ? "恢复原速" : "半速播放";
-        speed.interactable=CanStep ? player.frame+1<(long)player.frameCount : player.canSetPlaybackSpeed;
+        speed.interactable=Animating || (CanStep ? player.frame+1<(long)player.frameCount : player.canSetPlaybackSpeed);
     }
 
-    bool CanStep => paused && player.source==VideoSource.VideoClip && player.canSetTime;
+    bool CanStep => paused && (Animating || player.source==VideoSource.VideoClip && player.canSetTime);
 
     void SpeedOrStep()
     {
         if (CanStep)
         {
-            player.frame+=1;
+            if (Animating) { avatar.Seek(avatar.Clock+1f/24); ShowWord(); }
+            else player.frame+=1;
             return;
         }
         slow=!slow;
-        player.playbackSpeed=slow ? .5f : 1;
+        if (!Animating) player.playbackSpeed=slow ? .5f : 1;
         speedText.text=slow ? "恢复原速" : "半速播放";
     }
 

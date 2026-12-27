@@ -1,5 +1,6 @@
 """Run actual Unity camera callbacks and compare preview UV coordinates to HandTracker.orient."""
 from pathlib import Path
+import csv
 import os
 import shutil
 import struct
@@ -15,11 +16,40 @@ CACHE = Path.home()/'.gradle/caches/9.1.0/transforms'
 
 
 def capture(path):
-    for f in (HERE/'Capture.cs',ASSETS/'Scripts/SignCamera.cs',ASSETS/'Scripts/SignRecognizer.cs'):
+    for f in (HERE/'Capture.cs',ASSETS/'Scripts/SignCamera.cs',ASSETS/'Scripts/SignRecognizer.cs',
+              ASSETS/'Scripts/HandSkeleton.cs', ASSETS/'Resources/SignModel.bytes'):
         shutil.copyfile(f,path/f.name)
+    work = ASSETS.parents[1]/'.work'
+    rows = [r for r in csv.DictReader((HERE.parents[2]/'evaluation.csv').read_text('utf8').splitlines())
+            if r['kind'] not in ('control','composite')]
+    assert len(rows) == 604
+    if all((work/folder/r['subject']/(r['reference']+'.npy')).exists()
+           for folder in ('pose','upper_hands') for r in rows):
+        with (path/'words.bin').open('wb') as output:
+            for r in rows:
+                who,term = r['subject'],r['reference']
+                hands,pose = (np.load(work/f'{kind}/{who}/{term}.npy') for kind in ('upper_hands','pose'))
+                frames = np.hstack([hands.reshape(-1,130),pose.reshape(-1,132)])
+                output.write(struct.pack('<i', len(frames)))
+                output.write(frames.astype('<f4').tobytes())
+    else:
+        print('SKIP continuous replay: local landmark cache missing')
     (path/'Capture.csproj').write_text('<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup>'
-        '<TargetFramework>net8.0</TargetFramework><OutputType>Exe</OutputType></PropertyGroup></Project>')
+        '<TargetFramework>net8.0</TargetFramework><DefineConstants>UNITY_ANDROID</DefineConstants>'
+        '<OutputType>Exe</OutputType></PropertyGroup></Project>')
     run(['dotnet','run','-c','Release'],cwd=path,check=True)
+    if (path/'words.bin').exists():
+        predictions = (path/'results.txt').read_text().splitlines()
+        results = list(zip(rows,predictions,strict=True))
+        for kind in ('isolated','known_negative','out_of_vocab'):
+            group = [(r['reference'],p) for r,p in results if r['kind']==kind]
+            hit = sum(ref == p for ref,p in group)
+            wrong = sum(bool(p) and ref != p for ref,p in group)
+            print(kind, 'hits',hit,'wrong',wrong,'unconfirmed',len(group)-hit-wrong)
+            if kind=='isolated':
+                assert hit>=312 and not wrong
+            else:
+                assert wrong <= (2 if kind=='out_of_vocab' else 0)
     jars = [next(CACHE.glob(f'*/workspace/transformed/jetified-tasks-{name}-0.10.35-runtime.jar'))
             for name in ('core','vision')]
     cp = os.pathsep.join(map(str,[ANDROID/'SDK/platforms/android-36/android.jar',*jars,path]))

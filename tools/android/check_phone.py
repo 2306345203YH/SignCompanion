@@ -18,7 +18,10 @@ ENGINE = Path('C:/Program Files/Unity/Hub/Editor') / VERSION / 'Editor/Data/Play
 BUILD = ENGINE / 'SDK/build-tools/36.0.0'
 PACKAGE = 'com.syfanyi.signcompanion'
 ACTIVITY = 'com.unity3d.player.UnityPlayerGameActivity'
-STEPS = ['VIDEO_READY', 'CAMERA_READY', 'CAPTURE_STARTED', 'CAPTURE_DONE', 'CAMERA_CLOSED', 'VIDEO_READY']
+STEPS = ['AVATAR_READY', 'AVATAR_PLAY', 'CAMERA_FRONT', 'CAMERA_READY', 'CAMERA_CLOSED',
+         'CAMERA_REAR', 'CAMERA_READY', 'HANDS_READY', 'CAPTURE_STARTED', 'CAPTURE_DONE',
+         'SPEECH_REQUEST', 'SPEECH_STARTED', 'SPEECH_DONE', 'CAMERA_CLOSED', 'CAMERA_FRONT', 'CAMERA_READY',
+         'CAMERA_CLOSED', 'AVATAR_PLAY']
 
 
 def require(ok, message):
@@ -39,7 +42,7 @@ def check_apk():
         require(item in info, 'APK 缺少 ' + item)
     with ZipFile(APK) as apk:
         meta = apk.read('assets/bin/Data/Managed/Metadata/global-metadata.dat')
-        for step in [*STEPS, 'CAPTURE_INSUFFICIENT']:
+        for step in [*STEPS, 'CAPTURE_INSUFFICIENT', 'SPEECH_ERROR', 'SPEECH_STOPPED', 'SPEECH_UNAVAILABLE']:
             require(('SYFANYI ' + step).encode() in meta, '请重新构建 APK，缺少状态信号 ' + step)
     print('APK 签名、清单、资源及状态信号检查通过', flush=True)
 
@@ -66,8 +69,8 @@ def hello_frames():
     return np.array(frames)
 
 
-def inspect_playback(screen, reference):
-    # Unity draws non-native controls. Derive tab and record centres from the
+def locate(screen):
+    # Unity draws non-native controls. Derive tab and camera switch centres from the
     # measured left tab and bottom pause button, including device safe insets.
     height, width = screen.shape[:2]
     require(height > width, '请保持手机竖屏并关闭分屏')
@@ -84,8 +87,35 @@ def inspect_playback(screen, reference):
     cx, cy = pauses[0]
     text = (round(x+w/2), round(y+h/2))
     camera = (round(2*cx-text[0]), text[1])
-    record = (text[0], round(cy-24.5*h/46))
-    require(0 < camera[0] < width and text[1] < record[1] < height, '页签坐标越界')
+    scale = h / 46
+    switch = (round(cx - (2*w+16*scale)/3), round(cy + 28.5*scale))
+    require(0 < switch[0] < camera[0] < width and text[1] < switch[1] < height, '按钮坐标越界')
+    return (text, camera, switch), (y, w, h, cx, cy)
+
+
+def inspect_avatar(screen):
+    buttons, (y, w, h, cx, cy) = locate(screen)
+    scale = h / 46
+    # Square inside the region from layout y=263 to 74.5 units above the pause button.
+    top, bottom = y+203*scale, cy-74.5*scale
+    side = min(bottom-top, 2*w+8*scale)
+    x0, y0 = round(cx-side/2), round((top+bottom-side)/2)
+    n = round(side)
+    require(n > 100 and x0>=0 and y0>=0, '人物区域尺寸异常')
+    box = cv2.resize(screen[y0:y0+n, x0:x0+n], (128,128), interpolation=cv2.INTER_AREA)
+    bg = cv2.inRange(box,(245,224,212),(255,250,244))
+    require(np.mean(bg > 0) > .25, '没有看到人物演示背景')
+    gray = cv2.cvtColor(box,cv2.COLOR_BGR2GRAY)
+    require(gray.std() > 18, '未看到人物')
+    return gray[54:119,13:115], buttons
+
+
+def changed(a,b):
+    return np.mean(cv2.absdiff(a,b) > 32) >= .03
+
+
+def inspect_playback(screen, reference):
+    buttons, (y,w,h,cx,cy) = locate(screen)
     # Locate only the green-backed reference clip. Compare upper-body motion.
     b, g, r = cv2.split(screen[y+2*h:round(cy-h)].astype(np.int16))
     mask = ((g > 70) & (10*g > 13*r) & (10*g > 11*b)).astype(np.uint8)
@@ -95,7 +125,7 @@ def inspect_playback(screen, reference):
     frame = descriptor(screen[vy:vy+vh, vx:vx+vw])
     scores = (reference * frame).mean(axis=(1, 2))
     require(scores.max() >= .94, '视频与内置问候示范不一致')
-    return int(scores.argmax()), (text, camera, record)
+    return int(scores.argmax()), buttons
 
 
 def check_events(log, wanted):
@@ -108,8 +138,26 @@ def check_events(log, wanted):
         require(frames >= 8, f'相机只处理了 {frames} 帧，未执行分类')
         raise RuntimeError(f'双肩仅在 {visible}/{frames} 帧内可见，未执行分类')
     seen = re.findall(r'(?m)^SYFANYI ([A-Z_]+)\s*$', log)
-    require(seen == STEPS[:len(seen)], f'应用状态顺序异常，已读取 {len(seen)} 个状态')
-    return len(seen) >= wanted
+    matched = 0
+    for event in seen:
+        if event == 'SPEECH_UNAVAILABLE':
+            raise RuntimeError('手机没有可用的离线中文语音，请在系统设置中安装中文语音包')
+        if event in ('SPEECH_ERROR', 'SPEECH_STOPPED'):
+            raise RuntimeError('语音引擎报告播报失败或被中断')
+        if matched < len(STEPS) and event == STEPS[matched]:
+            matched += 1
+        elif event == 'CAPTURE_STARTED' and matched == 10:
+            # A rejected word may be repeated without turning off the rear camera.
+            matched = 9
+        elif event == 'HANDS_READY' and matched in (8, 9, 10):
+            matched = 8
+        elif matched in (4, 13, 16) and event in ('HANDS_READY','CAPTURE_STARTED','CAPTURE_DONE','SPEECH_REQUEST','SPEECH_STARTED','SPEECH_DONE'):
+            continue
+        else:
+            raise RuntimeError(f'应用状态顺序异常，已确认 {matched} 个状态')
+        if matched >= wanted:
+            return True
+    return False
 
 
 class Phone:
@@ -137,15 +185,20 @@ class Phone:
                 print(STEPS[step-1], flush=True)
                 return
             time.sleep(.4)
-        if step == 2:
+        if step in (4,7,16):
             raise RuntimeError('未收到相机就绪信号。请检查手机权限、摄像头占用及系统隐私开关。')
-        if step == 4:
+        if step == 8:
+            raise RuntimeError('双手校准超时，请保持双手与双肩清楚入镜')
+        if step == 13:
+            raise RuntimeError('未收到语音引擎的开始及完成回调，无法确认播报')
+        if step == 11:
+            raise RuntimeError('未收到字幕播报请求，请核对语音开关并重试清晰的单词')
+        if step == 10:
             raise RuntimeError('未收到识别调用结束信号。请检查头部、双肩、双手是否完整入镜。')
         raise RuntimeError('等待超时 ' + STEPS[step-1])
 
     def playback(self):
-        reference = hello_frames()
-        pointing = False
+        distinct = []
         start = time.monotonic()
         deadline = start + 22
         while time.monotonic() < deadline:
@@ -154,20 +207,20 @@ class Phone:
             screen = cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_COLOR)
             require(screen is not None, '无法读取播放页面')
             try:
-                index, buttons = inspect_playback(screen, reference)
+                frame, buttons = inspect_avatar(screen)
             except RuntimeError:
-                # Decoder callbacks can precede the first visible frame during splash/fade.
+                # Rendering callbacks can precede the first visible frame during splash/fade.
                 if time.monotonic() > start + 3:
                     raise
                 time.sleep(.2)
                 continue
-            if index in (3, 4, 5):
-                pointing = True
-            if pointing and index in (7, 8, 9, 10):
-                print('已看到先指向对方再竖起拇指的两段视频帧', flush=True)
+            if all(changed(frame,prev) for prev in distinct):
+                distinct.append(frame)
+            if len(distinct) == 3:
+                print('人物区域已检测到三种不同姿态', flush=True)
                 return buttons
             time.sleep(.14)
-        raise RuntimeError('未依次看到两段问候动作，检查播放是否停顿或 USB 传输是否过慢')
+        raise RuntimeError('人物演示区未见足够变化，请检查是否卡帧或传输过慢')
 
     def tap(self, xy):
         self.foreground()
@@ -182,29 +235,36 @@ class Phone:
         require('Status: ok' in launch, '启动未成功')
         self.pid = self.command('shell', 'pidof', '-s', PACKAGE)
         require(self.pid.isdigit(), '未找到应用进程')
-        self.wait(1, 30)
-        text, camera, record = self.playback()
-        print('若手机弹窗，请确认允许本应用使用相机。头、上身和双手请完整入镜。', flush=True)
+        self.wait(2, 30)
+        text, camera, switch = self.playback()
+        print('若手机弹窗，请确认允许本应用使用相机。即将切换至后置镜头。', flush=True)
         closed = False
         try:
             self.tap(camera)
-            self.wait(2, 60)
-            print('放下双手，看到开始提示后做一个词，再放下双手。', flush=True)
-            time.sleep(2)
-            self.tap(record)
-            self.wait(3, 8)
-            self.wait(4, 12)
-            time.sleep(.6)
+            self.wait(4, 60)
+            time.sleep(.4)
+            self.tap(switch)
+            self.wait(7, 25)
+            print('请在后置相机前举起双手，掌心朝向镜头，双肩入镜。', flush=True)
+            self.wait(8, 45)
+            print('请放下双手，再抬手做一个词，做完放下双手。未确认可重试。', flush=True)
+            self.wait(9, 40)
+            self.wait(10, 12)
+            self.wait(11, 60)
+            self.wait(13, 15)
+            print('语音引擎报告完成。请核对字幕和实际听到的播报，将切回前置。',flush=True)
+            time.sleep(3)
+            self.tap(switch)
+            self.wait(16, 25)
+            time.sleep(.5)
             self.tap(text)
-            self.wait(5, 8)
+            self.wait(18, 15)
             closed = True
         finally:
             if not closed:
                 self.command('shell', 'am', 'force-stop', '--user', 'current', PACKAGE)
-        self.wait(6, 15)
         self.playback()
-        self.wait(6, 5)
-        print('手机播放、相机、识别调用及恢复播放均完成。请另行核对手语含义。')
+        print('人物动画、镜头切换、自动识别、语音引擎回调及恢复播放通过。实际语音和手语含义需另行核对。')
 
 
 if __name__ == '__main__':

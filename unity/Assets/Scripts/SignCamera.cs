@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using UnityEngine;
 using UnityEngine.UI;
@@ -16,22 +17,41 @@ public sealed class SignCamera : MonoBehaviour
     public Action<string> suggest, partialGreeting, partialWord;
     public bool Recording { get; private set; }
     public bool Ready { get; private set; }
-    public bool LeftHanded { get; set; }
+    public bool HandsReady { get; private set; }
+    public int DetectedHands { get; private set; }
+    public bool FrontFacing { get; private set; } = true;
+    public bool CanSwitchCamera { get; private set; }
     public bool Opening => accepting && !Ready;
+    public bool LeftHanded
+    {
+        get => leftHanded;
+        set
+        {
+            if (leftHanded == value) return;
+            leftHanded = value;
+            if (Ready) ResetGuide();
+        }
+    }
+
     WebCamTexture cameraTexture;
+    Texture2D snapshot;
+    HandSkeleton skeleton;
     SignRecognizer recognizer;
     AndroidJavaObject tracker;
     Color32[] colors;
     int[] pixels;
-    float opened, started, sent, aspect;
-    bool accepting, finishing, guiding, previewPending, preparing;
+    float opened, started, sent, aspect, lastFrame, lastPerson, lastRaised;
+    bool accepting, leftHanded, armed, pendingLeft, pendingFlip;
+    int stable, receivedFrames, goodFrames, pendingAngle;
     string lastHint;
-    int receivedFrames, goodFrames;
     const float Duration = 3.6f;
+    const string ShowHands = "请举起双手，掌心朝向镜头";
+    readonly Queue<(float[] hands, float[] pose)> lead = new Queue<(float[],float[])>(4);
 
     public void Open()
     {
         Close();
+        result(null,0,null);
         accepting = true;
 #if UNITY_ANDROID && !UNITY_EDITOR
         if (!Permission.HasUserAuthorizedPermission(Permission.Camera))
@@ -52,14 +72,24 @@ public sealed class SignCamera : MonoBehaviour
         StartPreview();
     }
 
+    public void SwitchCamera()
+    {
+        if (!Ready || !CanSwitchCamera) return;
+        FrontFacing = !FrontFacing;
+        Open();
+    }
+
     void StartPreview()
     {
 #if UNITY_ANDROID && !UNITY_EDITOR
         var devices = WebCamTexture.devices;
         if (devices.Length == 0) { accepting = false; status("未找到相机"); return; }
-        var device = Array.FindIndex(devices, d => d.isFrontFacing);
-        if (device < 0) device = 0;
-        status("正在打开相机");
+        int front = Array.FindIndex(devices, d => d.isFrontFacing);
+        int rear = Array.FindIndex(devices, d => !d.isFrontFacing);
+        CanSwitchCamera = front >= 0 && rear >= 0;
+        if (!CanSwitchCamera) FrontFacing = front >= 0;
+        int device = FrontFacing ? front : rear;
+        status(FrontFacing ? "正在打开前置相机，请举起双手" : "正在打开后置相机，请举起双手");
         try
         {
             if (recognizer == null) recognizer = new SignRecognizer(Resources.Load<TextAsset>("SignModel").bytes);
@@ -68,8 +98,6 @@ public sealed class SignCamera : MonoBehaviour
                 tracker = new AndroidJavaObject("com.syfanyi.signcompanion.HandTracker", activity);
             opened = Time.unscaledTime;
             cameraTexture = new WebCamTexture(devices[device].name, 640, 480, 24);
-            preview.texture = cameraTexture;
-            preview.enabled = true;
             cameraTexture.Play();
         }
         catch (AndroidJavaException ex) { OnError(ex); }
@@ -79,19 +107,26 @@ public sealed class SignCamera : MonoBehaviour
 #endif
     }
 
+    // Restart calibration on demand. No button press is needed between words.
     public void Capture()
     {
         if (!Ready || Recording) return;
+        if (!HandsReady) { status(ShowHands); return; }
         try { tracker.Call("beginCapture"); }
         catch (AndroidJavaException ex) { OnError(ex); return; }
-        guiding = false;
-        result(null, 0, null);
-        status("请放下双手，等提示后开始");
+        ResetGuide();
+    }
+
+    void ResetGuide()
+    {
+        Recording = HandsReady = armed = false;
+        DetectedHands = stable = 0;
+        lastHint = null;
+        lead.Clear();
         recognizer.Reset();
-        receivedFrames = goodFrames = 0;
-        started = Time.unscaledTime;
-        Recording = preparing = true;
-        finishing = false;
+        if (skeleton) skeleton.enabled = false;
+        result(null,0,null);
+        status(ShowHands);
     }
 
     public static string CaptureHint(int received, int visible)
@@ -135,97 +170,178 @@ public sealed class SignCamera : MonoBehaviour
     {
         float now = Time.unscaledTime;
         if (!Ready && now - opened > 12) { Close(); status("相机启动超时，请重试"); return; }
-        if (Recording && now - started > Duration + 4) { Close(); status("相机处理超时，请重新打开"); return; }
+        if (Ready && now - lastFrame > 4) { Close(); status("相机处理超时，请重新打开"); return; }
         if (cameraTexture.width < 32 || cameraTexture.height < 32) return;
-        int w = cameraTexture.width, h = cameraTexture.height, rot = cameraTexture.videoRotationAngle;
-        bool swap = rot == 90 || rot == 270;
-        var rect = preview.rectTransform;
-        float scale = Mathf.Min(rect.parent.GetComponent<RectTransform>().rect.width / (swap ? h : w),
-                                rect.parent.GetComponent<RectTransform>().rect.height / (swap ? w : h));
-        rect.sizeDelta = new Vector2(w * scale, h * scale);
-        rect.localRotation = Quaternion.Euler(0, 0, -rot);
-        preview.uvRect = cameraTexture.videoVerticallyMirrored ? new Rect(0, 1, 1, -1) : new Rect(0, 0, 1, 1);
-        if (!Ready && cameraTexture.didUpdateThisFrame && tracker.Call<bool>("ready"))
+        if (!Ready)
         {
+            if (!cameraTexture.didUpdateThisFrame || !tracker.Call<bool>("ready")) return;
             Ready = true;
-            guiding = true;
+            lastFrame = now;
+            Debug.Log(FrontFacing ? "SYFANYI CAMERA_FRONT" : "SYFANYI CAMERA_REAR");
             Debug.Log("SYFANYI CAMERA_READY");
-            status("正对相机，头部、上身和双手入镜");
+            status(ShowHands);
         }
-        if (!Recording && !guiding) return;
         var hands = tracker.Call<float[]>("poll");
         if (hands.Length > 0)
         {
+            lastFrame = now;
             var pose = tracker.Call<float[]>("pose");
-            if (previewPending)
+            if (pendingLeft == LeftHanded)
             {
-                previewPending = false;
-                string hint = FramingHint(pose, aspect);
-                if (guiding && hint == lastHint) status(hint);
-                lastHint = hint;
-            }
-            else
-            {
-                receivedFrames++;
-                recognizer.Add(hands, pose, aspect);
-                if (pose.Length > 0 && pose[47] >= .5f && pose[51] >= .5f) goodFrames++;
+                ShowFrame(hands);
+                Observe(hands, pose, sent);
             }
         }
-        if (guiding) { Submit(now, w, h, rot, swap); return; }
-        if (preparing)
+        if (now - lastFrame > .5f)
         {
-            if (!tracker.Call<bool>("ready")) return;
-            preparing = false;
-            started = now;
-            Debug.Log("SYFANYI CAPTURE_STARTED");
+            if (skeleton) skeleton.enabled = false;
+            DetectedHands = stable = 0;
+            if (HandsReady && now - lastFrame > 1) ResetGuide();
         }
-        float elapsed = now - started;
-        if (elapsed < .75f) return;
-        if (elapsed >= Duration + .75f) finishing = true;
-        if (finishing)
+        if (!cameraTexture.didUpdateThisFrame || now - sent < .05f || !tracker.Call<bool>("ready")) return;
+        int w = cameraTexture.width, h = cameraTexture.height;
+        int angle = cameraTexture.videoRotationAngle;
+        bool flip = cameraTexture.videoVerticallyMirrored;
+        if (colors == null || snapshot.width != w || snapshot.height != h)
         {
-            if (!tracker.Call<bool>("ready")) return;
-            Recording = false;
-            string hint = CaptureHint(receivedFrames, goodFrames);
-            if (hint != null)
-            {
-                Debug.Log($"SYFANYI CAPTURE_INSUFFICIENT {receivedFrames} {goodFrames}");
-                status(hint);
-                return;
-            }
-            string id = recognizer.Predict(out float score, out string guidance);
-            Debug.Log("SYFANYI CAPTURE_DONE");
-            if (id == null)
-            {
-                status(guidance);
-                if (recognizer.Comparison.Length>0) compare(recognizer.Comparison);
-                else if (recognizer.PartialGreeting)
-                {
-                    // QuickHello and ContainsHello only test for 你好.
-                    if (recognizer.PartialTerm==null) partialGreeting("你好");
-                    else partialGreeting(recognizer.PartialTerm);
-                }
-                else if (recognizer.Suggestion!=null) suggest(recognizer.Suggestion);
-                else if (recognizer.PartialWord!=null) partialWord(recognizer.PartialWord);
-                return;
-            }
-            result(id, score, recognizer.GreetingTerm);
-            return;
+            if (snapshot) { Destroy(snapshot); ResetGuide(); }
+            snapshot = new Texture2D(w, h, TextureFormat.RGBA32, false);
+            colors = new Color32[w*h];
+            pixels = new int[w*h];
         }
-        status("现在做一个词，做完放下双手   " + Mathf.CeilToInt(Duration + .75f - elapsed) + " 秒");
-        Submit(now, w, h, rot, swap);
-    }
-
-    void Submit(float now, int w, int h, int rot, bool swap)
-    {
-        if (!cameraTexture.didUpdateThisFrame || now - sent < (guiding ? .25f : .062f) || !tracker.Call<bool>("ready")) return;
+        if (HandsReady && (angle != pendingAngle || flip != pendingFlip)) ResetGuide();
         sent = now;
-        if (pixels == null || pixels.Length != w*h) { colors = new Color32[w*h]; pixels = new int[w*h]; }
+        pendingAngle = angle;
+        pendingFlip = flip;
+        pendingLeft = LeftHanded;
+        aspect = angle == 90 || angle == 270 ? (float)h/w : (float)w/h;
         cameraTexture.GetPixels32(colors);
         MemoryMarshal.Cast<Color32,int>(colors.AsSpan()).CopyTo(pixels);
-        aspect = swap ? (float)h/w : (float)w/h;
-        previewPending = guiding;
-        tracker.Call("submit", pixels, w, h, rot, cameraTexture.videoVerticallyMirrored, LeftHanded, !guiding);
+        tracker.Call("submit", pixels, w, h, angle, flip, pendingLeft, true);
+    }
+
+    // Paint the exact submitted frame beneath its landmarks. The live texture may
+    // already be several frames ahead by the time the inference thread returns.
+    void ShowFrame(float[] hands)
+    {
+        snapshot.SetPixels32(colors);
+        snapshot.Apply(false);
+        preview.texture = snapshot;
+        preview.enabled = true;
+        var rect = preview.rectTransform;
+        var lens = rect.parent.GetComponent<RectTransform>();
+        int w = snapshot.width, h = snapshot.height;
+        bool swap = pendingAngle == 90 || pendingAngle == 270;
+        float scale = Mathf.Min(lens.rect.width / (swap ? h : w), lens.rect.height / (swap ? w : h));
+        rect.sizeDelta = new Vector2(w * scale, h * scale);
+        rect.localRotation = Quaternion.Euler(0, 0, -pendingAngle);
+        preview.uvRect = pendingFlip ? new Rect(0, 1, 1, -1) : new Rect(0, 0, 1, 1);
+        if (!skeleton) skeleton = HandSkeleton.Create(lens);
+        skeleton.Show(hands, (swap ? h : w)*scale, (swap ? w : h)*scale, pendingLeft);
+    }
+
+    // Match the two raised hands to different body wrists, in either detection order.
+    bool BothRaised(float[] hands, float[] pose)
+    {
+        if (DetectedHands!=2) return false;
+        float dx=(pose[44]-pose[48])*aspect, dy=pose[45]-pose[49];
+        float span=Mathf.Sqrt(dx*dx+dy*dy);
+        float limit=(pose[45]+pose[49])*.5f+span;
+        if (pose[61]>=limit || pose[65]>=limit || hands[4]>=limit || hands[69]>=limit) return false;
+        if (Mathf.Abs(hands[3]-hands[68])+Mathf.Abs(hands[4]-hands[69])<=.06f) return false;
+        bool AtWrist(int hand,int wrist)
+        {
+            float x=(hands[hand]-pose[wrist])*aspect, y=hands[hand+1]-pose[wrist+1];
+            return x*x+y*y < .62f*.62f*span*span;
+        }
+        return (AtWrist(3,60) && AtWrist(68,64)) || (AtWrist(3,64) && AtWrist(68,60));
+    }
+
+    void Observe(float[] hands, float[] pose, float now)
+    {
+        DetectedHands = (int)hands[0];
+        bool visible = pose.Length > 0 && pose[47] >= .5f && pose[51] >= .5f;
+        if (!HandsReady)
+        {
+            bool both = visible && BothRaised(hands,pose);
+            stable = both ? stable+1 : 0;
+            if (stable >= 3)
+            {
+                HandsReady = true;
+                lastPerson = now;
+                Debug.Log("SYFANYI HANDS_READY");
+                status("已识别双手，请先放下双手");
+                return;
+            }
+            string hint = both ? "已看到双手，请保持" : FramingHint(pose, aspect);
+            if (!both) hint = (DetectedHands == 1 ? "还差一只手，请举起双手" : ShowHands)
+                + (hint == "距离合适，保持头部和双手入镜" ? "" : "\n" + hint);
+            if (hint == lastHint) status(hint);
+            lastHint = hint;
+            return;
+        }
+        if (!visible)
+        {
+            if (now-lastPerson > 1) ResetGuide();
+            else if (Recording) receivedFrames++;
+            return;
+        }
+        lastPerson = now;
+        float dx = (pose[44] - pose[48]) * aspect, dy = pose[45] - pose[49];
+        float span = Mathf.Sqrt(dx*dx + dy*dy);
+        float wrist = Mathf.Min(pose[61],pose[65]) - .5f*(pose[45]+pose[49]);
+        if (!Recording)
+        {
+            if (!armed && wrist > span)
+            {
+                armed = true;
+                status("抬手做一个词，做完放下双手");
+            }
+            // Retain the approach to the .82 shoulder-width crossing used by SignRecognizer.
+            if (!armed) return;
+            if (wrist > .92f * span)
+            {
+                if (lead.Count == 4) lead.Dequeue();
+                lead.Enqueue((hands, pose));
+                return;
+            }
+            result(null,0,null);
+            recognizer.Reset();
+            foreach (var frame in lead) recognizer.Add(frame.hands, frame.pose, aspect);
+            receivedFrames = goodFrames = lead.Count;
+            lead.Clear();
+            started = lastRaised = now;
+            Recording = true;
+            Debug.Log("SYFANYI CAPTURE_STARTED");
+            status("正在识别，做完请放下双手");
+        }
+        recognizer.Add(hands, pose, aspect);
+        receivedFrames++;
+        goodFrames++;
+        if (wrist <= span) lastRaised = now;
+        if (now-started < Duration && (now-lastRaised < .24f || goodFrames < 8)) return;
+        Recording = false;
+        armed = wrist > span;
+        string retry = CaptureHint(receivedFrames, goodFrames);
+        if (retry != null)
+        {
+            Debug.Log($"SYFANYI CAPTURE_INSUFFICIENT {receivedFrames} {goodFrames}");
+            status(retry);
+            return;
+        }
+        string id = recognizer.Predict(out float score, out string guidance);
+        Debug.Log("SYFANYI CAPTURE_DONE");
+        if (id != null) { result(id, score, recognizer.GreetingTerm); return; }
+        status(guidance);
+        if (recognizer.Comparison.Length > 0) compare(recognizer.Comparison);
+        else if (recognizer.PartialGreeting)
+        {
+            // QuickHello and ContainsHello only test for 你好.
+            if (recognizer.PartialTerm == null) partialGreeting("你好");
+            else partialGreeting(recognizer.PartialTerm);
+        }
+        else if (recognizer.Suggestion != null) suggest(recognizer.Suggestion);
+        else if (recognizer.PartialWord != null) partialWord(recognizer.PartialWord);
     }
 
     void OnError(AndroidJavaException ex)
@@ -238,7 +354,11 @@ public sealed class SignCamera : MonoBehaviour
     public void Close()
     {
         bool wasReady = Ready;
-        accepting = Recording = Ready = guiding = previewPending = preparing = false;
+        accepting = Recording = Ready = HandsReady = armed = CanSwitchCamera = false;
+        DetectedHands = stable = 0;
+        lead.Clear();
+        if (skeleton) skeleton.enabled = false;
+        if (snapshot) { Destroy(snapshot); snapshot = null; }
         lastHint = null;
         if (preview) { preview.texture = null; preview.enabled = false; }
         if (cameraTexture) { cameraTexture.Stop(); Destroy(cameraTexture); cameraTexture = null; }
