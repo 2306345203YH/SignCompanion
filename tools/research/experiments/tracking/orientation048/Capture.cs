@@ -193,14 +193,16 @@ class Tests {
     }
     static void Sequence() {
         var reports=new System.Collections.Generic.List<string>();
+        var candidates=new System.Collections.Generic.List<string>();
         var cam=new SignCamera { status=_=>{},result=(id,_,_)=>{if(id!=null)reports.Add(id);},
-            compare=_=>{},suggest=_=>{},partialWord=_=>{},partialGreeting=_=>{} };
+            compare=_=>{},suggest=candidates.Add,partialWord=_=>{},partialGreeting=_=>{} };
         cam.preview=new RawImage{rectTransform=new RectTransform{parent=new RectTransform{rect=new Rect(0,0,310,430)}}};
         void Check(bool condition,string message){if (!condition) throw new Exception(message);}
+        float interval=.1f;
         void Frame(float[] hands,float[] pose) {
             var tracker=Get<AndroidJavaObject>(cam,"tracker");
             tracker.pose=pose;tracker.hands=hands;
-            Time.unscaledTime+=.1f;
+            Time.unscaledTime+=interval;
             typeof(SignCamera).GetMethod("Tick",flags).Invoke(cam,null);
         }
         var empty=Array.Empty<float>();
@@ -248,6 +250,14 @@ class Tests {
         Check(front.name=="front"&&cam.FrontFacing&&cam.CanSwitchCamera,"Front camera expected");
         Frame(one,torso);
         Check(cam.Recording,"No automatic start");
+        // A result still in flight after a frozen frame must not reappear or finish a word.
+        interval=1.2f;
+        Frame(both,torso);
+        Check(!cam.HandsReady && !cam.Recording && cam.DetectedHands==0 &&
+              !Get<HandSkeleton>(cam,"skeleton").enabled,"Stale frame after stalled preview");
+        interval=.1f;
+        Calibrate();
+        Frame(one,torso);
         cam.SwitchCamera();
         var rear=Get<WebCamTexture>(cam,"cameraTexture");
         Check(!cam.HandsReady&&!cam.Recording&&!cam.FrontFacing&&rear.name=="rear"&&rear.playing&&
@@ -261,6 +271,8 @@ class Tests {
             using var output=new StreamWriter("results.txt");
             while(reader.BaseStream.Position<reader.BaseStream.Length) {
                 reports.Clear();
+                candidates.Clear();
+                interval=reader.ReadSingle();
                 int count=reader.ReadInt32();
                 for(int i=0;i<count;i++) {
                     float[] row=new float[262];
@@ -271,9 +283,10 @@ class Tests {
                     Frame(hand,row[130..]);
                 }
                 for(int i=0;i<8;i++)Frame(none,relaxed);
-                output.WriteLine(string.Join(' ',reports));
+                output.WriteLine(string.Join(' ',reports)+"|"+string.Join(' ',candidates));
             }
         }
+        interval=.1f;
         for(int i=0;i<13;i++)Frame(none,empty);
         Check(!cam.HandsReady&&!cam.Recording,"Person lost");
         cam.SwitchCamera();

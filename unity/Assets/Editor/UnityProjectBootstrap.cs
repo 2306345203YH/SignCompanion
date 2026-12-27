@@ -45,8 +45,8 @@ public static class UnityProjectBootstrap
         EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTargetGroup.Android, BuildTarget.Android);
         PlayerSettings.companyName = "SYFANYI";
         PlayerSettings.productName = "手语随行";
-        PlayerSettings.bundleVersion = "0.6.1";
-        PlayerSettings.Android.bundleVersionCode = 29;
+        PlayerSettings.bundleVersion = "0.6.2";
+        PlayerSettings.Android.bundleVersionCode = 30;
         PlayerSettings.allowedAutorotateToPortrait = true;
         PlayerSettings.allowedAutorotateToPortraitUpsideDown = false;
         PlayerSettings.allowedAutorotateToLandscapeLeft = false;

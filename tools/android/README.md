@@ -1,6 +1,6 @@
 # Android 手机验收
 
-适用于手语随行 0.6.1 本地人物版。手机自动验收和人物画面回放需要事先[准备本地角色](../character/README.md)。使用本项目的 Unity Android SDK、JDK、Python、OpenCV 和 NumPy。请在项目根目录执行命令。
+适用于手语随行 0.6.2 本地人物版。手机自动验收和人物画面回放需要事先[准备本地角色](../character/README.md)。使用本项目的 Unity Android SDK、JDK、Python、OpenCV 和 NumPy。请在项目根目录执行命令。
 
 ## 只在电脑上检查
 
@@ -16,9 +16,11 @@ python -X utf8 -B tools/research/experiments/tracking/orientation048/check.py
 - 第一条用模拟设备验证手机脚本。覆盖四组竖屏尺寸、安全区、人物动作检测、[真人问候取景](../../content/official/lingua046.md)、镜头顺序与截屏范围。若本机有 Unity 导出的 `.work/phrase060/phrase{1,4,8}.jpg`，还会检查三张实际人物帧。
 - 第二条运行[包内资源检查](../check_apk.py)，核对签名、应用标识、启动入口、相机权限、ARM64 和流程事件。APK 需按[Unity 说明](../../unity/README.md)构建。
 - 第三条编译播报插件，模拟缺中文引擎、仅在线语音、初始化、播放、出错、停止和关闭。它不能验证手机是否发声。
-- 最后三条验证 Java 裁剪、线程生命周期、Unity 预览方向、骨架投影、双手校准与镜头切换。若本机有 9、10 号关键点缓存，最后一条还会用 10 Hz 输入连续回放 604 段动作，每段后添加 8 帧放手。缺缓存时明确打印跳过。详见[方向测试](../research/experiments/tracking/orientation048/README.md)。
+- 最后三条验证 Java 裁剪、线程生命周期、Unity 预览方向、骨架投影、双手校准与镜头切换。若本机有 9、10 号关键点缓存，最后一条还会用 10 Hz 输入连续回放 604 段动作，每段后添加 8 帧放手，并检查两组 5 Hz 的隔帧采样。缺缓存时明确打印跳过。详见[方向测试](../research/experiments/tracking/orientation048/README.md)。
 
 ## Unity 画面回放
+
+使用仓库自带的三段视频可复测竖屏流程。运行 `python -B tools/android/prepare_portrait.py`，再用 Unity Android 批处理入口 `SignConversationCheck.RunPortrait`，不要加 `-quit`。脚本使用 MediaPipe 0.10.35、NumPy 和 OpenCV，连续处理 70 帧，保留同一姿态检测器的跟踪状态。Unity 接收横向图像和 90° 旋转参数，检查校准、双手骨架、放手及「谢谢」「帮助」「你好」字幕。每词只允许一次播报请求。截图在 `.work/phrase060/portrait`。这是已收录示范的回放，未接入设备摄像头或扬声器。
 
 已有 09 号 `csl` 原图压缩包和 `pose`、`upper_hands` 关键点缓存时，先执行 `python tools/android/prepare_replay.py`，再用 Unity 安卓编辑器批处理入口 `SignConversationCheck.Run`。缓存与截图位于被忽略的 `.work`，不会装进应用。该测试把先前检测的关键点与对应的图像送入实际预览和分类代码，检查输入后自动演示、双手校准、骨架渲染像素、连续两个词以及字幕和发声请求。它不经过物理摄像头和系统扬声器。
 

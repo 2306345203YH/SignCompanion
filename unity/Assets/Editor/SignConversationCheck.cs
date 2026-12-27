@@ -11,8 +11,9 @@ using UnityEngine.UI;
 public static class SignConversationCheck
 {
     const string Pending="SignConversationCheck";
-    static readonly string Folder=Path.GetFullPath("../.work/phrase060/");
-    static int stage;
+    static bool Portrait => SessionState.GetBool("SignConversationPortrait",false);
+    static string Folder => Path.GetFullPath(Portrait ? "../.work/phrase060/portrait/" : "../.work/phrase060/");
+    static int stage, requests;
     static double deadline;
     static Camera display;
     static float now=1;
@@ -23,14 +24,24 @@ public static class SignConversationCheck
     {
         if (SessionState.GetBool(Pending,false)) Watch();
     }
+    static void CountRequest(string line,string stack,LogType type)
+    {
+        if(line=="SYFANYI SPEECH_REQUEST") requests++;
+    }
+
     static void Watch()
     {
+        Application.logMessageReceived-=CountRequest;
+        Application.logMessageReceived+=CountRequest;
         deadline=EditorApplication.timeSinceStartup+75;
         EditorApplication.update-=Check;
         EditorApplication.update+=Check;
     }
-    public static void Run()
+    public static void Run() => Begin(false);
+    public static void RunPortrait() => Begin(true);
+    static void Begin(bool portrait)
     {
+        SessionState.SetBool("SignConversationPortrait",portrait);
         EditorSceneManager.OpenScene("Assets/Scenes/Main.unity");
         SessionState.SetBool(Pending,true);
         Watch();
@@ -75,11 +86,11 @@ public static class SignConversationCheck
         hands[0]=count;
         Array.Copy(row,0,hands,1,65*count);
         var image=new Texture2D(2,2,TextureFormat.RGB24,false);
-        Require(image.LoadImage(File.ReadAllBytes(Path.Combine(Folder,id+"-"+n+".jpg"))),"Missing image");
+        Require(image.LoadImage(File.ReadAllBytes(Path.Combine(Folder,id+"-"+n+(Portrait ? ".png" : ".jpg")))),"Missing image");
         Set("colors",image.GetPixels32());
         UnityEngine.Object.Destroy(image);
         Invoke("ShowFrame",hands);
-        now+=.1f;
+        now+=Portrait ? 1f/6 : .1f;
         Invoke("Observe",hands,row[130..],now);
         var graph=UnityEngine.Object.FindAnyObjectByType<HandSkeleton>();
         Require(graph && graph.enabled==(count>0),"Skeleton visibility");
@@ -129,15 +140,18 @@ public static class SignConversationCheck
             {
                 capture=app.GetComponent<SignCamera>();
                 Set("recognizer",new SignRecognizer(Resources.Load<TextAsset>("SignModel").bytes));
-                Set("snapshot",new Texture2D(256,256,TextureFormat.RGBA32,false));
-                Set("aspect",1f);
+                Set("snapshot",new Texture2D(Portrait ? 640 : 256,Portrait ? 480 : 256,TextureFormat.RGBA32,false));
+                Set("aspect",Portrait ? .75f : 1f);
+                Set("pendingAngle",Portrait ? 90 : 0);
                 Set("<Ready>k__BackingField",true);
                 Set("<CanSwitchCamera>k__BackingField",true);
                 capture.GetType().GetProperty("FrontFacing").SetValue(capture,false);
                 Invoke("ResetGuide");
-                Frame("1325",4);
+                if (Portrait) for (int i=0;i<4;i++) Frame("calibrate",i);
+                else Frame("1325",4);
                 Require(!capture.HandsReady && !capture.Recording,"Single hand started recognition");
-                for(int i=6;i<=8;i++) Frame("5094",i);
+                if (Portrait) for (int i=4;i<=8;i++) Frame("calibrate",i);
+                else for(int i=6;i<=8;i++) Frame("5094",i);
                 Require(capture.HandsReady && !capture.Recording,"Calibration failed");
                 stage++;
                 return;
@@ -150,26 +164,60 @@ public static class SignConversationCheck
                 var mesh=graph.canvasRenderer.GetMesh();
                 Debug.Log($"SKELETON pos={graph.rectTransform.position} size={graph.rectTransform.rect} renderer={graph.canvasRenderer.cull} alpha={graph.canvasRenderer.GetAlpha()} depth={graph.depth} mesh={(mesh ? mesh.vertexCount : -1)} bounds={(mesh ? mesh.bounds.center : Vector3.zero)} raw={image.rectTransform.position} size={image.rectTransform.rect} depth={image.depth}");
                 Draw("skeleton-screen");
-                Frame("5094",0);
-                for(int i=0;i<12;i++) Frame("1325",i);
-                for(int i=0;i<8;i++) Frame("1325",11);
+                if (Portrait)
+                {
+                    Require(mesh && mesh.vertexCount==1092,"Missing second skeleton");
+                    for (int i=0;i<7;i++) Frame("rest",i);
+                    Require(!graph.enabled && !capture.Recording && app.SpokenText==null,"Stale calibration result");
+                    for (int i=0;i<20;i++) Frame("thanks",i);
+                }
+                else
+                {
+                    Frame("5094",0);
+                    for(int i=0;i<12;i++) Frame("1325",i);
+                    for(int i=0;i<8;i++) Frame("1325",11);
+                }
                 Require(app.SpokenText=="谢谢","First caption "+app.SpokenText);
                 stage++;
                 return;
             }
             if(stage==4)
             {
-                if (GameObject.Find("Recognition").GetComponentsInChildren<Text>().Any(t=>t.text=="谢谢" && t.canvasRenderer.GetAlpha()<.99f)) return;
+                var label=GameObject.Find("Recognition").GetComponentsInChildren<Text>().Single(t=>t.text=="谢谢" && t.fontSize==24);
+                if (label.canvasRenderer.GetAlpha()<.99f) return;
+                Require(requests==1,"Expected one speech request for thanks");
                 Draw("thanks-screen");
-                for(int i=0;i<14;i++) Frame("5094",i);
-                for(int i=0;i<8;i++) Frame("5094",13);
+                if (Portrait) for (int i=0;i<15;i++) Frame("help",i);
+                else
+                {
+                    for(int i=0;i<14;i++) Frame("5094",i);
+                    for(int i=0;i<8;i++) Frame("5094",13);
+                }
                 Require(app.SpokenText=="帮助","Second caption "+app.SpokenText);
                 stage++;
                 return;
             }
+            if (stage==6)
+            {
+                var label=GameObject.Find("Recognition").GetComponentsInChildren<Text>().Single(t=>t.text=="你好" && t.fontSize==24);
+                if (label.canvasRenderer.GetAlpha()<.99f) return;
+                Require(requests==3,"Expected one speech request for greeting");
+                Draw("hello-screen");
+                Debug.Log("PORTRAIT PASS 70 frames, two hands and three sequential captions with voice requests");
+                Finish(0);
+                return;
+            }
             if (GameObject.Find("Recognition").GetComponentsInChildren<Text>().Any(t=>t.text=="帮助" && t.canvasRenderer.GetAlpha()<.99f)) return;
+            Require(requests==2,"Expected one speech request for help");
             Draw("help-screen");
             Require(GameObject.Find("Recognition").GetComponentsInChildren<Text>().Any(t=>t.text=="帮助" && t.fontSize==24),"Missing caption");
+            if (Portrait)
+            {
+                for(int i=0;i<19;i++) Frame("hello",i);
+                Require(app.SpokenText=="你好","Greeting caption "+app.SpokenText);
+                stage++;
+                return;
+            }
             Debug.Log("CONVERSATION PASS two hands, skeleton, sequential thanks/help captions and voice request");
             Finish(0);
         }
@@ -181,7 +229,9 @@ public static class SignConversationCheck
     }
     static void Finish(int exit)
     {
+        Application.logMessageReceived-=CountRequest;
         SessionState.EraseBool(Pending);
+        SessionState.EraseBool("SignConversationPortrait");
         EditorApplication.update-=Check;
         EditorApplication.Exit(exit);
     }

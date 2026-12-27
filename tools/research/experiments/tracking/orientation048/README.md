@@ -8,8 +8,21 @@
 python -B -X utf8 tools/research/experiments/tracking/orientation048/check.py
 ```
 
-1. [Capture.cs](Capture.cs)用桌面替身模拟 Unity 接口，在预览和录制阶段分别执行原版 [SignCamera.cs](../../../../../unity/Assets/Scripts/SignCamera.cs) 的 `Tick`、`Submit`，核对传给 Java 的方向、翻转标志、宽高比、预览边界和录制状态。每个像素携带唯一序号，宽高取 47×32、33×59、640×480，组合四个直角方向、竖直翻转开关、左手模式开关。
+1. [Capture.cs](Capture.cs)用桌面替身模拟 Unity 接口，在预览和录制阶段分别执行原版 [SignCamera.cs](../../../../../unity/Assets/Scripts/SignCamera.cs) 的 `Tick` 和预览回调，核对传给 Java 的方向、翻转标志、宽高比、预览边界和录制状态。每个像素携带唯一序号，宽高取 47×32、33×59、640×480，组合四个直角方向、竖直翻转开关、左手模式开关。
 2. [Orient.java](Orient.java)使用录制时提交的像素和参数，直接调用 [HandTracker.orient](../../../../../unity/Assets/Plugins/Android/HandTracker.java)。脚本另核对 `submit` 转发参数的顺序。
 3. [check.py](check.py)从预览像素中心反推 Unity 旋转前的纹理坐标，按 `RawImage.uvRect` 取样，再与独立的数组旋转、翻转结果逐像素比较。最后按惯用手设置核对 Java 输出。
 
 前提是设备给出的相机纹理符合 [Unity 旋转角定义](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/WebCamTexture-videoRotationAngle.html)及上下翻转标志。桌面测试没有调用手机相机、Unity 渲染器、真实 JNI 或 MediaPipe 推理。前摄若在交付纹理时已额外左右翻转，预览和识别可能同时反向。请在实机用带可读文字的卡片和单手动作核对方向。
+
+## 0.6.2 掉帧与过期结果
+
+桌面相机测试先模拟连续举手、单手、双手校准、垂手和相机切换。录制中模拟 1.2 秒的卡顿，要求忽略旧识别结果、隐藏骨架、停止当前录制并重新校准。0.6.1 未通过此用例。
+
+已有 9、10 号 `pose` 和 `upper_hands` 数据时，按 [evaluation.csv](../../../evaluation.csv) 的顺序连续回放 604 段，分别以 10 Hz 和隔帧得到的两种 5 Hz 相位采样。每段后加 8 帧放手。检查正式返回的动作编号。待确认、对照和重做均不计为正式返回。实际发声还受静音、问候歧义、中文语音可用性等条件影响。
+
+| 采样 | 总回放次数 | 0.6.1 正确直答 | 0.6.2 正确直答 | 0.6.1 误答 | 0.6.2 误答 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 10 Hz | 604 | 312 | 312 | 2 | 2 |
+| 5 Hz，两相位合计 | 1,208 | 338 | 241 | 7 | 2 |
+
+当采集期间双肩可见帧的平均间隔超过 180 毫秒，抬手时检测到手的帧数小于 3，且匹配分低于 0.55 时，将直接返回改为待确认示范。起手前的缓存不参与计数。旧版在 5 Hz 偶数帧回放时把「八」「容易」「需要」识别为其他词，脚本检查这些结果只作为候选。该条件根据本组数据选择，误答减少的同时也有 97 次正确直答转入核对。这些重复回放不代表日常会话中的命中率。

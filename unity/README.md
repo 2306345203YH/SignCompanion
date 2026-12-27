@@ -1,8 +1,8 @@
 # Unity Android 应用
 
-## 0.6.1 本地人物版
+## 0.6.2 本地人物版
 
-版本号 29。先按[角色说明](../tools/character/README.md)从本地 PMX 导出角色，再打开 Unity 并运行 `Sign Companion → Configure Android and Build APK`。导出的模型和贴图被 Git 忽略。缺少角色时只能查看真人参考。含角色的安装包禁止再分发。
+版本号 30。先按[角色说明](../tools/character/README.md)从本地 PMX 导出角色，再打开 Unity 并运行 `Sign Companion → Configure Android and Build APK`。导出的模型和贴图被 Git 忽略。缺少角色时只能查看真人参考。含角色的安装包禁止再分发。
 
 在[原有构建命令](#构建和复测)中使用 `SignAvatarCheck.Run` 或 `SignPlaybackCheck.Run` 作为入口、移除 `-quit`，可分别验收人物和真人演示。相机、骨架和播报的测试见[新版手机验收](../tools/android/README.md)。人物版首次启动演示“你叫什么名字”。识别页在双手校准后自动采集单词，已替代旧版手动录制。
 
@@ -38,7 +38,7 @@ Select-String -Path unity-playback.log -Pattern 'Verified local playback|Verifie
 
 ## 真机验收
 
-0.6.1 请按[人物版验收流程](../tools/android/README.md)验证自动分段、双手校准、前后镜头、骨架和语音回调。以下保留视频版验收记录，旧版的手动开始及倒计时不适用于 0.6.1。
+0.6.2 请按[人物版验收流程](../tools/android/README.md)验证自动分段、双手校准、前后镜头、骨架和语音回调。以下保留视频版验收记录，旧版的手动开始及倒计时不适用于 0.6.2。
 
 ### 0.5.4 旧版流程
 

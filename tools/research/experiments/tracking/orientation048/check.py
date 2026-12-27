@@ -25,13 +25,18 @@ def capture(path):
     assert len(rows) == 604
     if all((work/folder/r['subject']/(r['reference']+'.npy')).exists()
            for folder in ('pose','upper_hands') for r in rows):
+        clips = []
+        for r in rows:
+            who,term = r['subject'],r['reference']
+            hands,pose = (np.load(work/f'{kind}/{who}/{term}.npy') for kind in ('upper_hands','pose'))
+            clips.append(np.hstack([hands.reshape(-1,130),pose.reshape(-1,132)]).astype('<f4'))
+        # Reuse the same clips for two 5 Hz sampling phases, not a new test set.
         with (path/'words.bin').open('wb') as output:
-            for r in rows:
-                who,term = r['subject'],r['reference']
-                hands,pose = (np.load(work/f'{kind}/{who}/{term}.npy') for kind in ('upper_hands','pose'))
-                frames = np.hstack([hands.reshape(-1,130),pose.reshape(-1,132)])
-                output.write(struct.pack('<i', len(frames)))
-                output.write(frames.astype('<f4').tobytes())
+            for step,phase in [(1,0),(2,0),(2,1)]:
+                for clip in clips:
+                    frames = clip[phase::step]
+                    output.write(struct.pack('<fi', step*.1, len(frames)))
+                    output.write(frames.tobytes())
     else:
         print('SKIP continuous replay: local landmark cache missing')
     (path/'Capture.csproj').write_text('<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup>'
@@ -39,8 +44,18 @@ def capture(path):
         '<OutputType>Exe</OutputType></PropertyGroup></Project>')
     run(['dotnet','run','-c','Release'],cwd=path,check=True)
     if (path/'words.bin').exists():
-        predictions = (path/'results.txt').read_text().splitlines()
-        results = list(zip(rows,predictions,strict=True))
+        parsed = [s.split('|') for s in (path/'results.txt').read_text().splitlines()]
+        slow = rows * 2
+        assert len(parsed) == len(rows) + len(slow)
+        results = list(zip(rows,[p for p,_ in parsed[:len(rows)]],strict=True))
+        delayed = list(zip(slow,parsed[len(rows):],strict=True))
+        correct = sum(p == r['reference'] for r,(p,_) in delayed)
+        wrong = sum(bool(p) and r['reference'] != p for r,(p,_) in delayed)
+        print('5 Hz hits',correct,'wrong',wrong)
+        assert correct >= 241 and wrong <= 2
+        for who,word,guess in [('9','5575','6450'),('10','0963','1931'),('10','5610','0317')]:
+            i = next(i for i,r in enumerate(rows) if (r['subject'],r['reference'])==(who,word))
+            assert delayed[i][1] == ['',guess], (who,word,delayed[i][1])
         for kind in ('isolated','known_negative','out_of_vocab'):
             group = [(r['reference'],p) for r,p in results if r['kind']==kind]
             hit = sum(ref == p for ref,p in group)

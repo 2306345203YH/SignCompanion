@@ -43,6 +43,7 @@ public sealed class SignCamera : MonoBehaviour
     float opened, started, sent, aspect, lastFrame, lastPerson, lastRaised;
     bool accepting, leftHanded, armed, pendingLeft, pendingFlip;
     int stable, receivedFrames, goodFrames, pendingAngle;
+    int activeFrames, handFrames;
     string lastHint;
     const float Duration = 3.6f;
     const string ShowHands = "请举起双手，掌心朝向镜头";
@@ -182,11 +183,13 @@ public sealed class SignCamera : MonoBehaviour
             status(ShowHands);
         }
         var hands = tracker.Call<float[]>("poll");
-        if (hands.Length > 0)
+        // Discard late replies before they can revive an old skeleton or finish a word.
+        if (hands.Length > 0 && now - sent <= .5f)
         {
             lastFrame = now;
             var pose = tracker.Call<float[]>("pose");
-            if (pendingLeft == LeftHanded)
+            if (pendingLeft == LeftHanded && pendingAngle == cameraTexture.videoRotationAngle &&
+                pendingFlip == cameraTexture.videoVerticallyMirrored)
             {
                 ShowFrame(hands);
                 Observe(hands, pose, sent);
@@ -310,6 +313,7 @@ public sealed class SignCamera : MonoBehaviour
             foreach (var frame in lead) recognizer.Add(frame.hands, frame.pose, aspect);
             receivedFrames = goodFrames = lead.Count;
             lead.Clear();
+            activeFrames = handFrames = 0;
             started = lastRaised = now;
             Recording = true;
             Debug.Log("SYFANYI CAPTURE_STARTED");
@@ -318,7 +322,12 @@ public sealed class SignCamera : MonoBehaviour
         recognizer.Add(hands, pose, aspect);
         receivedFrames++;
         goodFrames++;
-        if (wrist <= span) lastRaised = now;
+        activeFrames++;
+        if (wrist <= span)
+        {
+            lastRaised = now;
+            if (DetectedHands > 0) handFrames++;
+        }
         if (now-started < Duration && (now-lastRaised < .24f || goodFrames < 8)) return;
         Recording = false;
         armed = wrist > span;
@@ -331,6 +340,14 @@ public sealed class SignCamera : MonoBehaviour
         }
         string id = recognizer.Predict(out float score, out string guidance);
         Debug.Log("SYFANYI CAPTURE_DONE");
+        // Pre-roll and lowered hands cannot supply a missing handshape. At a slow
+        // sample rate keep a weak match for comparison only, without speaking it.
+        if (id != null && handFrames < 3 && score < .55f && now-started > (activeFrames-1)*.18f)
+        {
+            suggest(id);
+            status("手形画面较少，结果未确认\n请放慢动作再做一次");
+            return;
+        }
         if (id != null) { result(id, score, recognizer.GreetingTerm); return; }
         status(guidance);
         if (recognizer.Comparison.Length > 0) compare(recognizer.Comparison);
